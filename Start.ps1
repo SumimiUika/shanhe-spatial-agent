@@ -40,12 +40,18 @@ function Find-AppPython {
     $Launcher = Get-Command py.exe -CommandType Application -ErrorAction SilentlyContinue
     if ($Launcher) {
         foreach ($Version in '-3.13', '-3.12', '-3.11', '-3') {
-            $Candidate = & $Launcher.Source $Version -c 'import sys; assert sys.version_info >= (3, 11); print(sys.executable)' 2>$null
+            try {
+                $Candidate = & $Launcher.Source $Version -c 'import sys; assert sys.version_info >= (3, 11); print(sys.executable)' 2>$null
+            }
+            catch {
+                continue
+            }
             if ($LASTEXITCODE -eq 0 -and $Candidate) { return $Candidate }
         }
     }
-    $PathPython = Get-Command python.exe -CommandType Application -ErrorAction SilentlyContinue
-    if ($PathPython -and $PathPython.Source -notlike '*\WindowsApps\python.exe') {
+    $Candidates = Get-Command python.exe -All -CommandType Application -ErrorAction SilentlyContinue |
+        Where-Object { $_.Source -notlike '*\WindowsApps\python.exe' }
+    foreach ($PathPython in $Candidates) {
         & $PathPython.Source -c 'import sys; sys.exit(sys.version_info < (3, 11))'
         if ($LASTEXITCODE -eq 0) { return $PathPython.Source }
     }
@@ -161,6 +167,7 @@ try {
         }
         $Settings.SHANHE_OLLAMA_URL = $Endpoint
         $Settings.SHANHE_LARGE_MODEL = $Model
+        $Settings.SHANHE_DEMO_ONLY = '0'
         Write-Host "Ollama ready ($Model)."
     }
 

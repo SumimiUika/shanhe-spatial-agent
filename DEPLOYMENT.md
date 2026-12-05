@@ -1,12 +1,12 @@
 # 山河有迹部署与接手指南
 
-所有命令从仓库根目录执行。应用、模型推理和训练使用独立环境，按需要安装。工作台默认监听本机的 `127.0.0.1:8765`，训练状态页使用 `8766`，本地 Ollama 示例使用 `11435`。
+所有命令从仓库根目录执行。应用、模型推理和训练使用独立环境，按需要安装。工作台默认监听本机的 `127.0.0.1:8765`，训练状态页使用 `8766`。下面的模型接入示例使用 Ollama 常见的默认端口 `11434`。
 
 ## 运行与核对
 
 1. 新克隆后按 [无模型演示](README.md#无模型演示) 在自己电脑启动。浏览器访问 `/api/health` 应看到 `data: true` 和 `demo_only: true`。从「游记对读」检索「天都峰」，点原文出处并定位地图。
 2. 从「实测回放」打开「黄山重游」，依次看分派、RAG、工具和核验。桂林和大理的影像和高程随仓库提供，`/api/artifacts/guilin-hillshade` 应返回影像。在大理回放中可点九种智能体，检查调用与交接的记录。
-3. 启用 Ollama 后，健康接口的 `model_available` 应为 `true`。发起实测问题可使用 `python -m shanhe.live_demo --case huangshan`。页面展示实时交接，命令打印运行 ID，访问 `/api/runs/<运行ID>/replay` 可取得可重放记录。
+3. 启用 Ollama 后，健康接口的 `model_available` 应为 `true`。发起实测问题可使用 `python -m shanhe.live_demo --case huangshan`。工作台改过端口时，加 `--url http://127.0.0.1:8767` 并替换为实际端口。页面展示实时交接，命令打印运行 ID，访问 `/api/runs/<运行ID>/replay` 可取得可重放记录。
 
 Windows 的应用解释器可通过 `-Python` 指定。Linux 和 macOS 用虚拟环境启动 FastAPI，必要时设置 `SHANHE_PORT`。浏览器交互和回放所需的历史资料从 `xuxiake-data/` 加载。工作台把新生成的记录、缓存、索引和影像工件写入 `shanhe/runtime/`。
 
@@ -69,36 +69,32 @@ WGS84 边界为 `[110.19, 25.20, 110.35, 25.34]`，依次是西、南、东、�
 
 ### Ollama 与设备
 
-使用系统对应的 Ollama 版本。Windows 和 Linux 可用 Ollama 支持的 GPU 后端，macOS 可用本机的设备加速。已有本地归档可将 `OLLAMA_MODELS` 指向原目录。新设备可运行 `ollama pull qwen3.5:9b-q4_K_M` 下载与实测同名的量化模型。运行速度和可用上下文随显存、内存及模型格式变化。[Ollama 标签与型号](https://ollama.com/library/qwen3.5:9b-q4_K_M)
+先按 [README](README.md#无模型演示) 在自己的电脑上安装应用依赖。有 Ollama 在运行时，直接用 `ollama list` 查看已安装的模型标签。还没启动时，先打开 Ollama 桌面应用，或在终端运行 `ollama serve` 并保持运行。使用自定义端口时，在运行 `ollama list` 或 `ollama pull` 的终端设置 `OLLAMA_HOST`，并把同一个端口传给工作台。`http://127.0.0.1:11434/api/tags` 可以查看默认服务返回的模型列表。[Ollama 服务端口与平台配置](https://docs.ollama.com/faq) · [模型列表接口](https://docs.ollama.com/api/tags)
 
-在第一个终端启动模型服务。
+可选用自己已安装的模型。要复用项目实测的量化模型，在 Ollama 启动后执行 `ollama pull qwen3.5:9b-q4_K_M`。以下命令里的标签替换成 `ollama list` 中的准确名称。自备模型要支持 JSON Schema 结构化输出，跑图像案例还需要图像输入能力。运行速度和可用上下文取决于设备与模型。[实测模型](https://ollama.com/library/qwen3.5:9b-q4_K_M) · [结构化输出接口](https://docs.ollama.com/capabilities/structured-outputs)
 
-```powershell
-$env:OLLAMA_HOST = '127.0.0.1:11435'
-$env:OLLAMA_NO_CLOUD = '1'
-$env:OLLAMA_MAX_LOADED_MODELS = '1'
-ollama serve
-```
-
-在第二个终端启动工作台。Windows 先用 `-Check` 验证所选标签与设备，再执行启动命令。
+**Windows** 在另一个终端从仓库根目录执行。第一条检查 Python 环境、Ollama 地址和模型标签，第二条启动工作台。
 
 ```powershell
-pwsh -File .\Start.ps1 -Model 'qwen3.5:9b-q4_K_M' -OllamaUrl 'http://127.0.0.1:11435' -Check
-pwsh -File .\Start.ps1 -Model 'qwen3.5:9b-q4_K_M' -OllamaUrl 'http://127.0.0.1:11435'
+$model = 'qwen3.5:9b-q4_K_M'
+$ollama = 'http://127.0.0.1:11434'
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start.ps1 -Model $model -OllamaUrl $ollama -Check
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start.ps1 -Model $model -OllamaUrl $ollama
 ```
 
-在 macOS 或 Linux，启动 Ollama 前设 `export OLLAMA_HOST=127.0.0.1:11435`。使用本地归档时可另设 `OLLAMA_MODELS`。应用使用相同的地址和模型标签。
+**macOS / Linux** 用 README 创建好的 `.venv`，从仓库根目录执行。
 
 ```bash
-SHANHE_OLLAMA_URL=http://127.0.0.1:11435 SHANHE_LARGE_MODEL=qwen3.5:9b-q4_K_M \
+SHANHE_DEMO_ONLY=0 SHANHE_OLLAMA_URL=http://127.0.0.1:11434 \
+  SHANHE_LARGE_MODEL=qwen3.5:9b-q4_K_M \
   ./.venv/bin/python -m shanhe.app.server
 ```
 
-如已有 Ollama 服务，可沿用其端口并在工作台填写对应地址。使用自备模型时先核对标签、图片输入与结构化 JSON 输出。复现实测流程用 `qwen3.5:9b-q4_K_M`。归档的 `mimo-v2.6:latest` 可用于独立视觉对照。支持 CUDA 和 BF16 的设备可再接入训练过的 Qwen3.5-4B，简单任务在 4B 进程内执行，复杂任务交给 Ollama 中的 9B。
+如果之前开着无模型演示，先停掉它，再用上面的命令启动。打开 [工作台健康接口](http://127.0.0.1:8765/api/health)，确认 `model_available: true`，回到页面发一个新的短问题检查推理。用单个 Ollama 模型就可以发起新分析，基础检索仍可用。需要轻量模型分流时，可在 Windows 加 `-SmallModel`，macOS 或 Linux 设 `SHANHE_SMALL_MODEL`，值也取自 `ollama list`。支持 CUDA 和 BF16 的设备还可接入自己训练的 4B 适配器。
 
 ### 检索与遥感数据
 
-- 基础游记检索使用 BM25、图谱及空间和时间过滤。启用神经检索时另建 Python 环境，安装 PyTorch、TorchVision、Transformers、Sentence Transformers 和 Pillow。用 `python -m shanhe.neural_retrieval --download shanhe/runtime/retrieval-models` 拉取代码中固定版本的四种模型。项目实测 Sentence Transformers 5.7.0 与 Transformers 5.20.2。以 `-RetrievalPython` 指向该环境的解释器，以 `-RetrievalModels` 指向权重。直接启动应用时用 `SHANHE_RETRIEVAL_PYTHON` 和 `SHANHE_RETRIEVAL_MODELS`。配置后检查运行事件里的检索模式和返回证据。
+- 基础游记检索使用 BM25、图谱及空间和时间过滤。要加稠密检索、重排和图文检索，另建 Python 环境，安装 PyTorch、TorchVision、Transformers、Sentence Transformers 和 Pillow。用这个环境的 Python 执行 `python -m shanhe.neural_retrieval --download shanhe/runtime/retrieval-models`，取得固定版本的 BGE-M3、BGE 重排器和两种 Qwen 图文检索模型。项目实测 Sentence Transformers 5.7.0 与 Transformers 5.20.2。已有这几种模型时，可按 [代码里的目录名](shanhe/neural_retrieval.py) 放到自己的模型目录。Windows 在 Ollama 启动命令的工作台一侧加 `-RetrievalPython <环境里的 python.exe> -RetrievalModels <模型目录>`，macOS 或 Linux 在应用启动命令前设 `SHANHE_RETRIEVAL_PYTHON` 和 `SHANHE_RETRIEVAL_MODELS`。发起新问题，检查运行事件中记录的检索模式和证据。
 - 案例栅格位于 `shanhe/runtime/geo`。重建候选地图用 `python -m shanhe.geo.prepare`。从公开目录重采桂林影像和桂林、大理高程用 `python -m shanhe.geo.prepare --download --training-dem`。复算优先使用仓库附带的资产，原始产品、投影、范围和参数见 [GIS 工具说明](shanhe/geo/README.md)。
 
 ## 训练与留出评测
@@ -124,7 +120,7 @@ $base = 'models-ready/training/Qwen3.5-4B'
 Windows 下接入已训练的 4B 路由，先按前节启动 Ollama，再将 `-Adapter` 指向自己持有的适配器目录。下面用下一节的训练产物演示。应用健康接口应显示 `adapter_ready: true`。
 
 ```powershell
-pwsh -File .\Start.ps1 -Model 'qwen3.5:9b-q4_K_M' -OllamaUrl 'http://127.0.0.1:11435' -TrainingPython .\.venv-cuda\Scripts\python.exe -Base models-ready/training/Qwen3.5-4B -Variant qwen35 -Adapter shanhe/runtime/local-batch01/checkpoint-000015
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start.ps1 -Model 'qwen3.5:9b-q4_K_M' -OllamaUrl 'http://127.0.0.1:11434' -TrainingPython .\.venv-cuda\Scripts\python.exe -Base models-ready/training/Qwen3.5-4B -Variant qwen35 -Adapter shanhe/runtime/local-batch01/checkpoint-000015
 ```
 
 ### 重跑与续训
