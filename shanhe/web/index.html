@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b19">
+  <meta name="description" content="徐霞客游记与历史地理舆图，支持史料对读和多智能体协作分析。">
+  <title>山河有迹｜徐霞客行旅档案</title>
+  <link rel="stylesheet" href="/web/style.css">
+  <script defer src="/atlas/basemap.js"></script>
+  <script defer src="/atlas/journey.js"></script>
+  <script defer src="/web/workbench.js"></script>
+</head>
+<body>
+  <a href="#main-title" class="skip-link">跳到主要内容</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="/"><span class="seal">霞</span> 山河有迹</a>
+      <nav aria-label="页面导航">
+        <a href="#atlas">行旅地图</a>
+        <a href="#workbench">协作工作台</a>
+        <a href="#reader">游记对读</a>
+        <a href="/atlas" target="_blank" rel="noopener">原版地图 ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="main-title">
+      <div>
+        <p class="eyebrow">徐霞客 · 1607—1640</p>
+        <h1 id="main-title">山河有迹</h1>
+        <p class="subtitle">徐霞客行旅舆图与多智能体地理考察</p>
+      </div>
+      <div class="hero-cases" aria-label="示例问题">
+        <button id="guilin" type="button" class="case-button">桂林岩溶 <span>↗</span></button>
+        <button id="huangshan" type="button" class="case-button">黄山重游 <span>↗</span></button>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <section class="atlas card" id="atlas" aria-labelledby="map-title">
+        <div class="section-head">
+          <div><h2 id="map-title">行旅舆图</h2><p>沿时间轴观察行程，点地名回查史料</p></div>
+          <div class="toolbar">
+            <button id="show-all" type="button" class="plain">全图</button>
+            <button id="choose-region" type="button" class="plain" aria-pressed="false">框选研究区</button>
+          </div>
+        </div>
+        <div class="map-view">
+          <svg id="map" viewBox="44 95 1150 755" role="group" aria-label="行旅地图，点击地点查看史料">
+            <defs>
+              <pattern id="grid" width="68" height="78" patternUnits="userSpaceOnUse">
+                <path d="M68 0H0V78" fill="none" stroke="#57746c" stroke-opacity=".28" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect x="-500" y="-500" width="2400" height="2300" fill="#112e2f"/>
+            <g id="terrain"></g>
+            <rect x="-500" y="-500" width="2400" height="2300" fill="url(#grid)"/>
+            <g id="route-lines"></g>
+            <g id="dots"></g>
+            <g id="scope"></g>
+          </svg>
+          <header class="map-story" id="map-story" hidden>
+            <p id="map-story-date"></p>
+            <h3 id="map-story-title"></h3>
+          </header>
+          <div class="north" aria-hidden="true"><span>↑</span> N</div>
+          <div class="map-legend" aria-label="地点图例">
+            <span><i class="pin original"></i>原作选编</span>
+            <span title="据原文地名与资料推定今地"><i class="pin mention"></i>游记提及</span>
+            <span><i class="pin linked"></i>当前证据</span>
+          </div>
+          <figure class="imagery-preview" id="imagery-preview" hidden>
+            <figcaption><span id="imagery-caption">影像预览</span><button id="imagery-close" type="button" class="plain" aria-label="关闭影像预览">×</button></figcaption>
+            <img id="imagery-image" alt="分析使用的真实影像">
+          </figure>
+        </div>
+        <div class="playback">
+          <select id="phase" aria-label="游记分组"><option value="">全卷总览</option></select>
+          <button id="play" type="button" aria-pressed="false" disabled>▶ 播放</button>
+          <input id="day" type="range" min="0" max="0" value="0" aria-label="游记日序" disabled>
+          <output id="day-label">全卷总览</output>
+        </div>
+        <div id="journey-stops" class="journey-stops" aria-label="行旅阶段"></div>
+        <aside id="map-evidence" class="map-evidence" aria-live="polite">
+          <div><h3>地点与史料</h3><p>点击地图上的圆点，打开地点档案及原文出处。</p></div>
+        </aside>
+      </section>
+
+      <section class="card panel workbench" id="workbench" aria-labelledby="workbench-title">
+        <div class="section-head">
+          <div><h2 id="workbench-title">多智能体协作</h2><p id="health">连接本地模型…</p></div>
+          <output class="flow-state" id="flow-state">待运行</output>
+        </div>
+        <div id="role-flow" class="role-flow" aria-label="智能体任务流程"></div>
+        <section id="rag-flow" class="rag-flow" aria-labelledby="rag-title">
+          <h3 id="rag-title">检索与证据交接</h3>
+          <ol id="rag-stages">
+            <li><button data-stage="plan" type="button" disabled>分派</button></li>
+            <li><button data-stage="retrieval" type="button" disabled>RAG 检索</button></li>
+            <li><button data-stage="tools" type="button" disabled>工具执行</button></li>
+            <li><button data-stage="review" type="button" disabled>核验</button></li>
+          </ol>
+          <p id="handoff-line" class="handoff-line">运行案例后，点击智能体即可查看任务、交接证据和工具产物。</p>
+          <div id="event-evidence" class="event-evidence" hidden></div>
+          <button id="inspect-event" class="plain" type="button" hidden>查看这一步记录</button>
+        </section>
+        <div class="replay-progress" id="replay-progress" hidden>
+          <progress id="replay-meter" value="0" max="1" aria-label="案例回放进度"></progress>
+          <output id="replay-step"></output>
+          <button id="replay-pause" type="button" class="plain" aria-pressed="false" hidden>暂停回放</button>
+        </div>
+        <div class="replay-controls" aria-label="实测回放">
+          <strong>实测回放</strong>
+          <button id="replay-guilin" data-replay="guilin" type="button" class="plain">桂林岩溶</button>
+          <button id="replay-huangshan" data-replay="huangshan" type="button" class="plain">黄山重游</button>
+          <button id="replay-dali" data-replay="dali" type="button" class="plain">大理廊道</button>
+        </div>
+        <form id="run-form">
+          <label class="sr" for="prompt">历史地理问题</label>
+          <textarea id="prompt" required rows="3" maxlength="1400" placeholder="输入历史地理问题，或从图上框选研究区。"></textarea>
+          <div class="form-line">
+            <label class="attachment"><span>＋ 添加图像</span><input id="upload" type="file" accept="image/*"><small id="attachment-name"></small></label>
+            <button id="start">开始分析 <span aria-hidden="true">↗</span></button>
+            <button id="cancel" type="button" class="plain" hidden>取消</button>
+          </div>
+          <p id="run-status" class="status" role="status"></p>
+        </form>
+        <div id="report" aria-live="polite"></div>
+        <details id="trace">
+          <summary>运行记录 <span id="trace-count"></span></summary>
+          <ol id="events" class="panel-scroll"></ol>
+        </details>
+      </section>
+    </div>
+
+    <section class="card panel reader" id="reader" aria-labelledby="reader-title">
+      <div class="section-head"><div><h2 id="reader-title">游记对读</h2><p>原文、译文与史料来源</p></div></div>
+      <div class="reader-options">
+        <form class="inline" id="text-search">
+          <label class="sr" for="query">搜原文</label>
+          <input id="query" placeholder="搜地名、篇章或原句" maxlength="200" required><button>检索</button>
+        </form>
+        <label class="chapter-label">篇章 <select id="chapter"><option value="">选择一篇游记</option></select></label>
+      </div>
+      <p id="search-summary" class="status" role="status"></p>
+      <div id="reading" class="panel-scroll" aria-live="polite"></div>
+    </section>
+    <footer><span>山河有迹 · 历史地理工作台</span><a href="http://127.0.0.1:8766/" target="_blank" rel="noopener">本地训练状态 ↗</a><a href="/atlas" target="_blank" rel="noopener">原版与制图说明 ↗</a></footer>
+  </main>
+</body>
+</html>

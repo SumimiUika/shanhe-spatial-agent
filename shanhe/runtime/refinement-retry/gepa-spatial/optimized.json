@@ -1,0 +1,28 @@
+{
+  "decision": {
+    "traces": [],
+    "train": [],
+    "demos": [],
+    "signature": {
+      "instructions": "Choose the correct geographic tool and arguments given the available evidence. Use meters for distance.",
+      "fields": [
+        {
+          "prefix": "Request:",
+          "description": "${request}"
+        },
+        {
+          "prefix": "Action:",
+          "description": "One JSON object with fields tool and arguments"
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.2.1",
+      "cloudpickle": "3.1"
+    }
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "title": "徐霞客行迹站点｜江山时序",
+    "sourceProject": "DeanChensj/jiangshan-map",
+    "upstreamLicense": "GPL-3.0",
+    "upstreamCommit": "cdab98818826fd4306473e3ed7e4f5a773d87b00",
+    "sourceRouteUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1027-L1039",
+    "sourceCitationsUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/data/sources/journeys.json",
+    "overviewUrl": "https://deanchen.me/jiangshan-map/topics/journey-xuxiake.html",
+    "personSourceUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_core.js#L907",
+    "pointCount": 11,
+    "uniqueCoordinateCount": 10,
+    "approximateViaCount": 8,
+    "coordinateOrder": "longitude, latitude",
+    "phases": [
+      {
+        "id": "early-journeys",
+        "name": "早期名山游历",
+        "startYear": 1613,
+        "endYear": 1633
+      },
+      {
+        "id": "southwest-expedition",
+        "name": "万里遐征",
+        "startYear": 1636,
+        "endYear": 1640
+      }
+    ],
+    "notes": [
+      "阶段为导出时按年份加入的展示分组。",
+      "sourceMonth 仅保存原仓库的月份值，历法口径以引文为准。",
+      "approximateViaFromPrevious 对应原仓库的 via，表示从上一站连线使用的示意控制点。",
+      "完整地点说明和引文见各站的 sourceRowUrl；各站顺序沿用原仓库。",
+      "timelineEvents 来自明代地标事件表，相关站点仅供对照；天台山两条记录坐标有差异，江阴去世为独立的 1641 年事件。",
+      "displayTitle 是为前端卡片添加的短标题，可按需要修改。"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1613",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.03,
+          29.15
+        ]
+      },
+      "properties": {
+        "order": 1,
+        "phaseId": "early-journeys",
+        "year": 1613,
+        "sourceMonth": null,
+        "eraZh": "万历四十一年",
+        "ancientName": "天台山",
+        "modernName": "浙江天台",
+        "approximateViaFromPrevious": [],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "游天台山日记 万历四十一年癸丑三月晦",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/遊天台山日記"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1029",
+        "displayTitle": "天台游记开篇"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1618",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.17,
+          30.13
+        ]
+      },
+      "properties": {
+        "order": 2,
+        "phaseId": "early-journeys",
+        "year": 1618,
+        "sourceMonth": null,
+        "eraZh": "万历四十六年",
+        "ancientName": "黄山",
+        "modernName": "安徽黄山",
+        "approximateViaFromPrevious": [],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "游黄山日记后 万历四十六年戊午九月",
+            "url": "https://zh.wikisource.org/zh-hant/徐霞客遊記/後遊黃山日記",
+            "upstreamUrl": "https://zh.wikisource.org/wiki/徐霞客遊記/遊黃山日記後"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1030",
+        "displayTitle": "再访黄山"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1623",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.08,
+          34.48
+        ]
+      },
+      "properties": {
+        "order": 3,
+        "phaseId": "early-journeys",
+        "year": 1623,
+        "sourceMonth": null,
+        "eraZh": "天启三年",
+        "ancientName": "华山",
+        "modernName": "陕西华阴",
+        "approximateViaFromPrevious": [
+          [
+            114.2,
+            33.4
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "游太华山日记 天启三年癸亥二月晦、三月",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/遊太華山日記"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1031",
+        "displayTitle": "登华山"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1633",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.73,
+          39.67
+        ]
+      },
+      "properties": {
+        "order": 4,
+        "phaseId": "early-journeys",
+        "year": 1633,
+        "sourceMonth": null,
+        "eraZh": "崇祯六年",
+        "ancientName": "恒山",
+        "modernName": "山西大同浑源",
+        "approximateViaFromPrevious": [
+          [
+            112.4,
+            37.2
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "游恒山日记 崇祯六年癸酉八月",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/遊恒山日記"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1032",
+        "displayTitle": "登北岳恒山"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1636",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.28,
+          31.92
+        ]
+      },
+      "properties": {
+        "order": 5,
+        "phaseId": "southwest-expedition",
+        "year": 1636,
+        "sourceMonth": null,
+        "eraZh": "崇祯九年",
+        "ancientName": "江阴",
+        "modernName": "江苏江阴",
+        "approximateViaFromPrevious": [
+          [
+            117.8,
+            35.8
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "附钱谦益《徐霞客传》 崇祯九年丙子九月",
+            "url": "https://zh.wikisource.org/zh-hans/徐霞客傳",
+            "upstreamUrl": "https://zh.wikisource.org/wiki/徐霞客傳_(錢謙益)"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1033",
+        "displayTitle": "从江阴启程"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1637",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.69,
+          27.29
+        ]
+      },
+      "properties": {
+        "order": 6,
+        "phaseId": "southwest-expedition",
+        "year": 1637,
+        "sourceMonth": 1,
+        "eraZh": "崇祯十年",
+        "ancientName": "衡山",
+        "modernName": "湖南衡阳南岳",
+        "approximateViaFromPrevious": [
+          [
+            116.5,
+            29.3
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "楚游日记及附钱谦益《徐霞客传》 崇祯十年丁丑正月",
+            "url": "https://zh.wikisource.org/zh-hans/徐霞客傳",
+            "upstreamUrl": "https://zh.wikisource.org/wiki/徐霞客傳_(錢謙益)"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1034",
+        "displayTitle": "考察南岳衡山"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1637-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.29,
+          25.27
+        ]
+      },
+      "properties": {
+        "order": 7,
+        "phaseId": "southwest-expedition",
+        "year": 1637,
+        "sourceMonth": 5,
+        "eraZh": "崇祯十年",
+        "ancientName": "桂林",
+        "modernName": "广西桂林",
+        "approximateViaFromPrevious": [],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "粤西游日记一 崇祯十年丁丑",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/粵西遊日記一"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1035",
+        "displayTitle": "考察桂林岩溶"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1638",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.95,
+          26.25
+        ]
+      },
+      "properties": {
+        "order": 8,
+        "phaseId": "southwest-expedition",
+        "year": 1638,
+        "sourceMonth": null,
+        "eraZh": "崇祯十一年",
+        "ancientName": "安顺",
+        "modernName": "贵州安顺",
+        "approximateViaFromPrevious": [
+          [
+            108.1,
+            25.6
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "黔游日记一 崇祯十一年戊寅四月",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/黔遊日記一"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1036",
+        "displayTitle": "记录白水河瀑布"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1639",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.23,
+          26.87
+        ]
+      },
+      "properties": {
+        "order": 9,
+        "phaseId": "southwest-expedition",
+        "year": 1639,
+        "sourceMonth": 1,
+        "eraZh": "崇祯十二年",
+        "ancientName": "丽江",
+        "modernName": "云南丽江",
+        "approximateViaFromPrevious": [
+          [
+            102.9,
+            25.5
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "溯江纪源 崇祯十二年己卯",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/溯江紀源"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1037",
+        "displayTitle": "在丽江考察山川"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1639-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.49,
+          25.02
+        ]
+      },
+      "properties": {
+        "order": 10,
+        "phaseId": "southwest-expedition",
+        "year": 1639,
+        "sourceMonth": 4,
+        "eraZh": "崇祯十二年",
+        "ancientName": "腾越",
+        "modernName": "云南腾冲",
+        "approximateViaFromPrevious": [],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "滇游日记九 崇祯十二年己卯四月",
+            "url": "https://zh.wikisource.org/wiki/徐霞客遊記/滇遊日記九"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1038",
+        "displayTitle": "考察腾越火山与热泉"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "journey:xuxiake:1640",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.28,
+          31.92
+        ]
+      },
+      "properties": {
+        "order": 11,
+        "phaseId": "southwest-expedition",
+        "year": 1640,
+        "sourceMonth": null,
+        "eraZh": "崇祯十三年",
+        "ancientName": "江阴",
+        "modernName": "江苏江阴",
+        "approximateViaFromPrevious": [
+          [
+            108.2,
+            29.2
+          ],
+          [
+            115.2,
+            30.6
+          ]
+        ],
+        "citations": [
+          {
+            "workId": "xuxiakeyouji",
+            "location": "附钱谦益《徐霞客传》 崇祯十三年庚辰",
+            "url": "https://zh.wikisource.org/zh-hans/徐霞客傳",
+            "upstreamUrl": "https://zh.wikisource.org/wiki/徐霞客傳_(錢謙益)"
+          }
+        ],
+        "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1039",
+        "displayTitle": "回到江阴故乡"
+      }
+    }
+  ],
+  "timelineEvents": [
+    {
+      "id": "ming:1613",
+      "year": 1613,
+      "sourceMonth": 5,
+      "placeName": "天台山",
+      "coordinates": [
+        121.1,
+        29.25
+      ],
+      "relatedRouteStopId": "journey:xuxiake:1613",
+      "eventType": "journey-context",
+      "citations": [],
+      "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L554",
+      "displayTitle": "天台游记开篇"
+    },
+    {
+      "id": "ming:1618",
+      "year": 1618,
+      "sourceMonth": 9,
+      "placeName": "黄山",
+      "coordinates": [
+        118.17,
+        30.13
+      ],
+      "relatedRouteStopId": "journey:xuxiake:1618",
+      "eventType": "journey-context",
+      "citations": [],
+      "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L555",
+      "displayTitle": "黄山再游"
+    },
+    {
+      "id": "ming:1639",
+      "year": 1639,
+      "sourceMonth": 4,
+      "placeName": "腾越（腾冲）",
+      "coordinates": [
+        98.49,
+        25.02
+      ],
+      "relatedRouteStopId": "journey:xuxiake:1639-2",
+      "eventType": "journey-context",
+      "citations": [],
+      "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L556",
+      "displayTitle": "抵达腾越"
+    },
+    {
+      "id": "ming:1641",
+      "year": 1641,
+      "sourceMonth": 3,
+      "placeName": "江阴",
+      "coordinates": [
+        120.28,
+        31.92
+      ],
+      "relatedRouteStopId": "journey:xuxiake:1640",
+      "eventType": "death",
+      "citations": [],
+      "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L557",
+      "displayTitle": "在江阴病逝"
+    },
+    {
+      "id": "ming:1639b",
+      "year": 1639,
+      "sourceMonth": null,
+      "placeName": "丽江木府",
+      "coordinates": [
+        100.23,
+        26.87
+      ],
+      "relatedRouteStopId": "journey:xuxiake:1639",
+      "eventType": "journey-context",
+      "citations": [
+        {
+          "workId": "xuxiakeyouji",
+          "location": "滇游日记七 崇祯十二年正月至二月驻丽江",
+          "url": "https://zh.wikisource.org/wiki/徐霞客遊記/滇遊日記七"
+        }
+      ],
+      "sourceRowUrl": "https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L855",
+      "displayTitle": "留驻丽江木府"
+    }
+  ]
+}

@@ -1,0 +1,976 @@
+﻿order,chapterId,chapter,group,year,sourceDateLabel,sourceUrl,mapCandidateIds
+1,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 三月 晦,https://www.xuxiake.wiki/chapters/tiantai#d-0,tiantai:0:宁海
+2,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初一日,https://www.xuxiake.wiki/chapters/tiantai#d-1,
+3,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初二日,https://www.xuxiake.wiki/chapters/tiantai#d-2,
+4,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初三日,https://www.xuxiake.wiki/chapters/tiantai#d-3,
+5,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初四日,https://www.xuxiake.wiki/chapters/tiantai#d-5,tiantai:59:桃源
+6,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初五日,https://www.xuxiake.wiki/chapters/tiantai#d-6,tiantai:64:东阳
+7,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初六日,https://www.xuxiake.wiki/chapters/tiantai#d-7,tiantai:87:桃源
+8,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初七日,https://www.xuxiake.wiki/chapters/tiantai#d-8,
+9,tiantai,游天台山日记,名山游记,1613,癸丑(1613) 四月 初八日,https://www.xuxiake.wiki/chapters/tiantai#d-9,
+10,yandang,游雁宕山日记,名山游记,1613,癸丑(1613) 十一日,https://www.xuxiake.wiki/chapters/yandang#d-1,
+11,yandang,游雁宕山日记,名山游记,1613,癸丑(1613) 十二日,https://www.xuxiake.wiki/chapters/yandang#d-2,
+12,yandang,游雁宕山日记,名山游记,1613,癸丑(1613) 十三日,https://www.xuxiake.wiki/chapters/yandang#d-3,
+13,yandang,游雁宕山日记,名山游记,1613,癸丑(1613) 十四日,https://www.xuxiake.wiki/chapters/yandang#d-4,
+14,yandang,游雁宕山日记,名山游记,1613,癸丑(1613) 十五日,https://www.xuxiake.wiki/chapters/yandang#d-6,
+15,baiyue,游白岳山日记,名山游记,1616,丙辰(1616) 正月 二十六日,https://www.xuxiake.wiki/chapters/baiyue#d-0,
+16,baiyue,游白岳山日记,名山游记,1616,丙辰(1616) 正月 二十七日,https://www.xuxiake.wiki/chapters/baiyue#d-1,
+17,baiyue,游白岳山日记,名山游记,1616,丙辰(1616) 正月 二十八日,https://www.xuxiake.wiki/chapters/baiyue#d-3,
+18,baiyue,游白岳山日记,名山游记,1616,丙辰(1616) 正月 二十九日,https://www.xuxiake.wiki/chapters/baiyue#d-5,
+19,baiyue,游白岳山日记,名山游记,1616,丙辰(1616) 正月 三十日,https://www.xuxiake.wiki/chapters/baiyue#d-6,
+20,baiyue,游白岳山日记,名山游记,1616,丙辰(1616) 二月 初一日,https://www.xuxiake.wiki/chapters/baiyue#d-7,
+21,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初二日,https://www.xuxiake.wiki/chapters/huangshan#d-0,
+22,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初三日,https://www.xuxiake.wiki/chapters/huangshan#d-1,
+23,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初四日,https://www.xuxiake.wiki/chapters/huangshan#d-2,
+24,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初五日,https://www.xuxiake.wiki/chapters/huangshan#d-3,
+25,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初六日,https://www.xuxiake.wiki/chapters/huangshan#d-4,
+26,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初七日,https://www.xuxiake.wiki/chapters/huangshan#d-8,
+27,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初八日,https://www.xuxiake.wiki/chapters/huangshan#d-11,
+28,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初九日,https://www.xuxiake.wiki/chapters/huangshan#d-12,
+29,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 初十日,https://www.xuxiake.wiki/chapters/huangshan#d-13,
+30,huangshan,游黄山日记,名山游记,1616,丙辰(1616) 十一日,https://www.xuxiake.wiki/chapters/huangshan#d-14,
+31,wuyi,游武彝山日记,名山游记,1616,丙辰(1616) 二月 二十一日,https://www.xuxiake.wiki/chapters/wuyi#d-0,wuyi:0:崇安
+32,wuyi,游武彝山日记,名山游记,1616,丙辰(1616) 二月 二十二日,https://www.xuxiake.wiki/chapters/wuyi#d-3,
+33,wuyi,游武彝山日记,名山游记,1616,丙辰(1616) 二月 二十三日,https://www.xuxiake.wiki/chapters/wuyi#d-7,wuyi:125:赤石街 | wuyi:155:崇安
+34,lushan,游庐山日记,名山游记,1618,戊午(1618) 八月 十八日,https://www.xuxiake.wiki/chapters/lushan#d-0,lushan:0:九江 | lushan:5:建昌 | lushan:5:九江
+35,lushan,游庐山日记,名山游记,1618,戊午(1618) 八月 十九日,https://www.xuxiake.wiki/chapters/lushan#d-1,
+36,lushan,游庐山日记,名山游记,1618,戊午(1618) 八月 二十日,https://www.xuxiake.wiki/chapters/lushan#d-3,
+37,lushan,游庐山日记,名山游记,1618,戊午(1618) 八月 二十一日,https://www.xuxiake.wiki/chapters/lushan#d-5,lushan:74:建昌 | lushan:74:湖口
+38,lushan,游庐山日记,名山游记,1618,戊午(1618) 八月 二十二日,https://www.xuxiake.wiki/chapters/lushan#d-7,
+39,lushan,游庐山日记,名山游记,1618,戊午(1618) 八月 二十三日,https://www.xuxiake.wiki/chapters/lushan#d-8,
+40,huangshan-2,后游黄山日记,名山游记,1618,戊午(1618) 九月 初三日,https://www.xuxiake.wiki/chapters/huangshan-2#d-0,
+41,huangshan-2,后游黄山日记,名山游记,1618,戊午(1618) 九月 初四日,https://www.xuxiake.wiki/chapters/huangshan-2#d-1,huangshan-2:3:汤口
+42,huangshan-2,后游黄山日记,名山游记,1618,戊午(1618) 九月 初五日,https://www.xuxiake.wiki/chapters/huangshan-2#d-3,
+43,huangshan-2,后游黄山日记,名山游记,1618,戊午(1618) 九月 初六日,https://www.xuxiake.wiki/chapters/huangshan-2#d-5,huangshan-2:85:太平县
+44,jiulihu,游九鲤湖日记,名山游记,1620,庚申(1620) 五月 二十三日,https://www.xuxiake.wiki/chapters/jiulihu#d-1,jiulihu:5:江山
+45,jiulihu,游九鲤湖日记,名山游记,1620,庚申(1620) 六月 初七日,https://www.xuxiake.wiki/chapters/jiulihu#d-2,
+46,jiulihu,游九鲤湖日记,名山游记,1620,庚申(1620) 六月 初八日,https://www.xuxiake.wiki/chapters/jiulihu#d-3,
+47,jiulihu,游九鲤湖日记,名山游记,1620,庚申(1620) 六月 初九日,https://www.xuxiake.wiki/chapters/jiulihu#d-4,jiulihu:45:莆田
+48,jiulihu,游九鲤湖日记,名山游记,1620,庚申(1620) 六月 初十日,https://www.xuxiake.wiki/chapters/jiulihu#d-8,
+49,jiulihu,游九鲤湖日记,名山游记,1620,庚申(1620) 六月 十一日,https://www.xuxiake.wiki/chapters/jiulihu#d-9,
+50,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 十九日,https://www.xuxiake.wiki/chapters/songshan#d-0,
+51,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 二十日,https://www.xuxiake.wiki/chapters/songshan#d-1,
+52,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 二十一日,https://www.xuxiake.wiki/chapters/songshan#d-3,
+53,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 二十二日,https://www.xuxiake.wiki/chapters/songshan#d-7,
+54,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 二十三日,https://www.xuxiake.wiki/chapters/songshan#d-9,
+55,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 二十四日,https://www.xuxiake.wiki/chapters/songshan#d-11,
+56,songshan,游嵩山日记,名山游记,1623,癸亥(1623) 二十五日,https://www.xuxiake.wiki/chapters/songshan#d-12,
+57,taihua,游太华山日记,名山游记,1623,癸亥(1623) 二月 晦,https://www.xuxiake.wiki/chapters/taihua#d-0,taihua:0:潼关 | taihua:3:武关
+58,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初一日,https://www.xuxiake.wiki/chapters/taihua#d-1,taihua:13:青柯坪
+59,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初二日,https://www.xuxiake.wiki/chapters/taihua#d-3,taihua:33:莎萝坪 | taihua:34:青柯坪
+60,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初三日,https://www.xuxiake.wiki/chapters/taihua#d-4,taihua:37:华阴 | taihua:37:泓峪
+61,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初四日,https://www.xuxiake.wiki/chapters/taihua#d-5,taihua:49:洛南 | taihua:49:华阴
+62,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初五日,https://www.xuxiake.wiki/chapters/taihua#d-6,taihua:54:洛南
+63,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初六日,https://www.xuxiake.wiki/chapters/taihua#d-8,taihua:69:商州 | taihua:69:洛南
+64,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初七日,https://www.xuxiake.wiki/chapters/taihua#d-9,taihua:76:武关 | taihua:76:商州 | taihua:78:武关 | taihua:78:商州 | taihua:78:胡村
+65,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初八日,https://www.xuxiake.wiki/chapters/taihua#d-10,
+66,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初九日,https://www.xuxiake.wiki/chapters/taihua#d-11,taihua:85:武关 | taihua:86:商州
+67,taihua,游太华山日记,名山游记,1623,癸亥(1623) 三月 初十日,https://www.xuxiake.wiki/chapters/taihua#d-12,taihua:93:淅川 | taihua:94:胡村 | taihua:96:均州
+68,taihe,游太和山日记,名山游记,1623,癸亥(1623) 十一日,https://www.xuxiake.wiki/chapters/taihe#d-0,
+69,taihe,游太和山日记,名山游记,1623,癸亥(1623) 十二日,https://www.xuxiake.wiki/chapters/taihe#d-1,
+70,taihe,游太和山日记,名山游记,1623,癸亥(1623) 十三日,https://www.xuxiake.wiki/chapters/taihe#d-2,
+71,taihe,游太和山日记,名山游记,1623,癸亥(1623) 十四日,https://www.xuxiake.wiki/chapters/taihe#d-5,
+72,taihe,游太和山日记,名山游记,1623,癸亥(1623) 十五日,https://www.xuxiake.wiki/chapters/taihe#d-6,
+73,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十一日,https://www.xuxiake.wiki/chapters/min#d-1,min:2:江山
+74,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十二日,https://www.xuxiake.wiki/chapters/min#d-2,min:8:永丰
+75,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十三日,https://www.xuxiake.wiki/chapters/min#d-3,min:13:浦城 | min:14:永安 | min:14:延平
+76,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十四日,https://www.xuxiake.wiki/chapters/min#d-4,
+77,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十五日,https://www.xuxiake.wiki/chapters/min#d-5,
+78,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十六日,https://www.xuxiake.wiki/chapters/min#d-6,
+79,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十七日,https://www.xuxiake.wiki/chapters/min#d-7,
+80,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十八日,https://www.xuxiake.wiki/chapters/min#d-8,min:34:永安 | min:34:沙县 | min:36:延平 | min:36:将乐 | min:36:沙县 | min:37:南平 | min:37:顺昌
+81,min,闽游日记,名山游记,1628,戊辰(1628) 三月 十九日,https://www.xuxiake.wiki/chapters/min#d-9,min:43:将乐
+82,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十日,https://www.xuxiake.wiki/chapters/min#d-10,
+83,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十一日,https://www.xuxiake.wiki/chapters/min#d-11,
+84,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十四日,https://www.xuxiake.wiki/chapters/min#d-12,min:87:永安
+85,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十五日,https://www.xuxiake.wiki/chapters/min#d-13,min:89:顺昌
+86,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十六日,https://www.xuxiake.wiki/chapters/min#d-14,
+87,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十七日,https://www.xuxiake.wiki/chapters/min#d-15,min:105:永安 | min:105:延平 | min:105:漳州 | min:107:延平
+88,min,闽游日记,名山游记,1628,戊辰(1628) 三月 二十八日,https://www.xuxiake.wiki/chapters/min#d-16,
+89,min,闽游日记,名山游记,1628,戊辰(1628) 四月 初一日,https://www.xuxiake.wiki/chapters/min#d-17,min:120:漳平 | min:128:海澄 | min:129:延平
+90,min,闽游日记,名山游记,1628,戊辰(1628) 四月 初二日,https://www.xuxiake.wiki/chapters/min#d-19,
+91,min,闽游日记,名山游记,1628,戊辰(1628) 四月 初三日,https://www.xuxiake.wiki/chapters/min#d-20,min:142:海澄
+92,min,闽游日记,名山游记,1628,戊辰(1628) 四月 初四日,https://www.xuxiake.wiki/chapters/min#d-21,min:144:南靖
+93,min,闽游日记,名山游记,1628,戊辰(1628) 四月 初五日,https://www.xuxiake.wiki/chapters/min#d-22,min:147:南平 | min:147:海澄
+94,min-2,后闽游日记,名山游记,1630,庚午(1630) 三十日,https://www.xuxiake.wiki/chapters/min-2#d-1,
+95,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 初一日,https://www.xuxiake.wiki/chapters/min-2#d-2,
+96,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 初二日,https://www.xuxiake.wiki/chapters/min-2#d-3,min-2:17:二十八都 | min-2:38:浦城
+97,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 初四日,https://www.xuxiake.wiki/chapters/min-2#d-4,
+98,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 初五日,https://www.xuxiake.wiki/chapters/min-2#d-6,
+99,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 初十日,https://www.xuxiake.wiki/chapters/min-2#d-7,min-2:90:沙县 | min-2:90:南平 | min-2:91:永安 | min-2:91:浦城
+100,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十一日,https://www.xuxiake.wiki/chapters/min-2#d-8,
+101,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十二日,https://www.xuxiake.wiki/chapters/min-2#d-9,min-2:96:沙县
+102,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十三日,https://www.xuxiake.wiki/chapters/min-2#d-10,min-2:109:永安
+103,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十四日,https://www.xuxiake.wiki/chapters/min-2#d-11,
+104,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十五日,https://www.xuxiake.wiki/chapters/min-2#d-12,
+105,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十六日,https://www.xuxiake.wiki/chapters/min-2#d-13,
+106,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十七日,https://www.xuxiake.wiki/chapters/min-2#d-14,
+107,min-2,后闽游日记,名山游记,1630,庚午(1630) 八月 十八日,https://www.xuxiake.wiki/chapters/min-2#d-15,min-2:186:漳州
+108,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十四日,https://www.xuxiake.wiki/chapters/tiantai-2#d-0,
+109,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十五日,https://www.xuxiake.wiki/chapters/tiantai-2#d-1,
+110,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十六日,https://www.xuxiake.wiki/chapters/tiantai-2#d-2,
+111,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十七日,https://www.xuxiake.wiki/chapters/tiantai-2#d-3,
+112,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十八日,https://www.xuxiake.wiki/chapters/tiantai-2#d-4,
+113,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 二十日,https://www.xuxiake.wiki/chapters/tiantai-2#d-5,
+114,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十七日,https://www.xuxiake.wiki/chapters/tiantai-2#d-7,
+115,tiantai-2,后游天台山日记,名山游记,1632,壬申(1632) 三月 十八日,https://www.xuxiake.wiki/chapters/tiantai-2#d-8,
+116,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 四月 二十八日,https://www.xuxiake.wiki/chapters/yandang-2#d-0,yandang-2:1:黄岩 | yandang-2:3:乐清
+117,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 四月 二十九日,https://www.xuxiake.wiki/chapters/yandang-2#d-1,
+118,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 四月 三十日,https://www.xuxiake.wiki/chapters/yandang-2#d-2,
+119,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 朔,https://www.xuxiake.wiki/chapters/yandang-2#d-3,
+120,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初二日,https://www.xuxiake.wiki/chapters/yandang-2#d-4,
+121,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初三日,https://www.xuxiake.wiki/chapters/yandang-2#d-5,
+122,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初四日,https://www.xuxiake.wiki/chapters/yandang-2#d-6,
+123,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初五日,https://www.xuxiake.wiki/chapters/yandang-2#d-7,
+124,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初六日,https://www.xuxiake.wiki/chapters/yandang-2#d-8,
+125,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初七日,https://www.xuxiake.wiki/chapters/yandang-2#d-9,
+126,yandang-2,后游雁宕山日记,名山游记,1632,壬申(1632) 五月 初八日,https://www.xuxiake.wiki/chapters/yandang-2#d-10,
+127,wutai,游五台山日记,名山游记,1633,癸酉(1633) 七月 二十八日,https://www.xuxiake.wiki/chapters/wutai#d-0,
+128,wutai,游五台山日记,名山游记,1633,癸酉(1633) 七月 初四日,https://www.xuxiake.wiki/chapters/wutai#d-1,
+129,wutai,游五台山日记,名山游记,1633,癸酉(1633) 七月 初五日,https://www.xuxiake.wiki/chapters/wutai#d-2,
+130,wutai,游五台山日记,名山游记,1633,癸酉(1633) 七月 初六日,https://www.xuxiake.wiki/chapters/wutai#d-3,
+131,wutai,游五台山日记,名山游记,1633,癸酉(1633) 七月 初七日,https://www.xuxiake.wiki/chapters/wutai#d-4,
+132,wutai,游五台山日记,名山游记,1633,癸酉(1633) 七月 初八日,https://www.xuxiake.wiki/chapters/wutai#d-5,
+133,hengshan,游恒山日记,名山游记,1633,癸酉(1633) 初九日,https://www.xuxiake.wiki/chapters/hengshan#d-1,
+134,hengshan,游恒山日记,名山游记,1633,癸酉(1633) 初十日,https://www.xuxiake.wiki/chapters/hengshan#d-2,
+135,hengshan,游恒山日记,名山游记,1633,癸酉(1633) 十一日,https://www.xuxiake.wiki/chapters/hengshan#d-3,
+136,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 十九日,https://www.xuxiake.wiki/chapters/zhe#d-0,
+137,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十日,https://www.xuxiake.wiki/chapters/zhe#d-1,
+138,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十一日,https://www.xuxiake.wiki/chapters/zhe#d-2,zhe:12:半塘
+139,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十二日,https://www.xuxiake.wiki/chapters/zhe#d-3,
+140,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十三日,https://www.xuxiake.wiki/chapters/zhe#d-4,
+141,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十四日,https://www.xuxiake.wiki/chapters/zhe#d-5,
+142,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十五日,https://www.xuxiake.wiki/chapters/zhe#d-6,
+143,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十六日,https://www.xuxiake.wiki/chapters/zhe#d-7,zhe:49:西塘 | zhe:54:乌镇
+144,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十七日,https://www.xuxiake.wiki/chapters/zhe#d-8,
+145,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十八日,https://www.xuxiake.wiki/chapters/zhe#d-9,zhe:65:杭城
+146,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 二十九日,https://www.xuxiake.wiki/chapters/zhe#d-10,
+147,zhe,浙游日记,浙游日记,1636,丙子(1636) 九月 三十日,https://www.xuxiake.wiki/chapters/zhe#d-11,
+148,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初一日,https://www.xuxiake.wiki/chapters/zhe#d-12,
+149,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初二日,https://www.xuxiake.wiki/chapters/zhe#d-13,zhe:100:余杭
+150,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初三日,https://www.xuxiake.wiki/chapters/zhe#d-14,zhe:104:临安 | zhe:104:余杭 | zhe:108:临安 | zhe:108:於潜 | zhe:110:临安 | zhe:113:於潜 | zhe:118:分水 | zhe:120:余杭
+151,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初四日,https://www.xuxiake.wiki/chapters/zhe#d-16,zhe:124:於潜
+152,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初五日,https://www.xuxiake.wiki/chapters/zhe#d-17,zhe:177:桐庐 | zhe:180:分水
+153,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初六日,https://www.xuxiake.wiki/chapters/zhe#d-18,
+154,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初七日,https://www.xuxiake.wiki/chapters/zhe#d-19,zhe:199:兰溪
+155,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初八日,https://www.xuxiake.wiki/chapters/zhe#d-20,zhe:201:金华 | zhe:202:郡城 | zhe:202:兰溪 | zhe:202:义乌 | zhe:202:浦江 | zhe:203:兰溪 | zhe:203:永康 | zhe:209:郡城
+156,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初九日,https://www.xuxiake.wiki/chapters/zhe#d-21,zhe:215:兰溪 | zhe:242:郡城 | zhe:252:兰溪 | zhe:252:金华 | zhe:252:义乌 | zhe:252:浦江
+157,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 初十日,https://www.xuxiake.wiki/chapters/zhe#d-25,zhe:271:金华
+158,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 十一日,https://www.xuxiake.wiki/chapters/zhe#d-31,zhe:365:兰溪 | zhe:365:金华 | zhe:369:兰溪
+159,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 十二日,https://www.xuxiake.wiki/chapters/zhe#d-35,
+160,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 十三日,https://www.xuxiake.wiki/chapters/zhe#d-36,zhe:381:龙游
+161,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 十四日,https://www.xuxiake.wiki/chapters/zhe#d-37,
+162,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 十五日,https://www.xuxiake.wiki/chapters/zhe#d-38,
+163,zhe,浙游日记,浙游日记,1636,丙子(1636) 十月 十六日,https://www.xuxiake.wiki/chapters/zhe#d-39,zhe:403:常山
+164,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 十七日,https://www.xuxiake.wiki/chapters/jiangyou#d-0,jiangyou:24:广信
+165,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 十八日,https://www.xuxiake.wiki/chapters/jiangyou#d-1,jiangyou:26:河口 | jiangyou:28:广信 | jiangyou:36:河口
+166,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 十九日,https://www.xuxiake.wiki/chapters/jiangyou#d-2,jiangyou:38:贵溪 | jiangyou:48:兴安 | jiangyou:55:弋阳 | jiangyou:57:贵溪 | jiangyou:58:弋阳
+167,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十日,https://www.xuxiake.wiki/chapters/jiangyou#d-3,
+168,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十一日,https://www.xuxiake.wiki/chapters/jiangyou#d-4,
+169,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十二日,https://www.xuxiake.wiki/chapters/jiangyou#d-14,jiangyou:159:贵溪 | jiangyou:160:弋阳
+170,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十三日,https://www.xuxiake.wiki/chapters/jiangyou#d-16,jiangyou:161:贵溪 | jiangyou:194:弋阳
+171,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十四日,https://www.xuxiake.wiki/chapters/jiangyou#d-19,jiangyou:235:上清
+172,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十五日,https://www.xuxiake.wiki/chapters/jiangyou#d-21,jiangyou:245:桃源
+173,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十六日,https://www.xuxiake.wiki/chapters/jiangyou#d-22,jiangyou:287:贵溪
+174,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十七日,https://www.xuxiake.wiki/chapters/jiangyou#d-23,jiangyou:298:抚州
+175,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十八日,https://www.xuxiake.wiki/chapters/jiangyou#d-24,
+176,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十月 二十九日,https://www.xuxiake.wiki/chapters/jiangyou#d-25,jiangyou:325:建昌
+177,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初二日,https://www.xuxiake.wiki/chapters/jiangyou#d-26,
+178,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初三日,https://www.xuxiake.wiki/chapters/jiangyou#d-27,
+179,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初四日,https://www.xuxiake.wiki/chapters/jiangyou#d-28,
+180,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初五日,https://www.xuxiake.wiki/chapters/jiangyou#d-30,
+181,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初六日,https://www.xuxiake.wiki/chapters/jiangyou#d-31,
+182,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初七日,https://www.xuxiake.wiki/chapters/jiangyou#d-32,
+183,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初九日,https://www.xuxiake.wiki/chapters/jiangyou#d-33,jiangyou:443:邵武
+184,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 初十日,https://www.xuxiake.wiki/chapters/jiangyou#d-34,
+185,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十一日,https://www.xuxiake.wiki/chapters/jiangyou#d-35,jiangyou:462:南丰 | jiangyou:463:永丰 | jiangyou:484:南丰 | jiangyou:489:三江口
+186,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十二日,https://www.xuxiake.wiki/chapters/jiangyou#d-36,jiangyou:513:宜黄 | jiangyou:514:进贤 | jiangyou:520:建昌
+187,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十三日,https://www.xuxiake.wiki/chapters/jiangyou#d-37,jiangyou:524:宜黄 | jiangyou:538:南丰 | jiangyou:541:宜黄 | jiangyou:541:七里坑
+188,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十四日,https://www.xuxiake.wiki/chapters/jiangyou#d-38,jiangyou:550:宜黄 | jiangyou:551:南城
+189,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十五日,https://www.xuxiake.wiki/chapters/jiangyou#d-39,
+190,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十六日,https://www.xuxiake.wiki/chapters/jiangyou#d-40,
+191,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十七日,https://www.xuxiake.wiki/chapters/jiangyou#d-41,jiangyou:581:宜黄
+192,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十八日,https://www.xuxiake.wiki/chapters/jiangyou#d-42,jiangyou:594:南城 | jiangyou:594:临川 | jiangyou:596:南城 | jiangyou:596:临川 | jiangyou:597:宜黄
+193,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 十九日,https://www.xuxiake.wiki/chapters/jiangyou#d-43,jiangyou:617:车上
+194,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十日,https://www.xuxiake.wiki/chapters/jiangyou#d-44,jiangyou:627:抚州
+195,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十一日,https://www.xuxiake.wiki/chapters/jiangyou#d-46,jiangyou:646:贵溪
+196,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十二日,https://www.xuxiake.wiki/chapters/jiangyou#d-47,jiangyou:680:乐安 | jiangyou:680:流坑 | jiangyou:684:宜黄
+197,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十三日,https://www.xuxiake.wiki/chapters/jiangyou#d-48,jiangyou:698:崇仁
+198,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十四日,https://www.xuxiake.wiki/chapters/jiangyou#d-49,jiangyou:723:乐安 | jiangyou:723:进贤 | jiangyou:724:永丰 | jiangyou:724:崇仁 | jiangyou:724:吉水 | jiangyou:725:乐安 | jiangyou:725:永丰 | jiangyou:725:崇仁 | jiangyou:737:宜黄 | jiangyou:737:乐安 | jiangyou:737:崇仁 | jiangyou:738:宜黄 | jiangyou:738:建昌 | jiangyou:741:乐安
+199,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十五日,https://www.xuxiake.wiki/chapters/jiangyou#d-50,jiangyou:760:流坑 | jiangyou:762:永丰 | jiangyou:762:宁都 | jiangyou:763:流坑 | jiangyou:763:茶园
+200,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十六日,https://www.xuxiake.wiki/chapters/jiangyou#d-51,jiangyou:770:乐安 | jiangyou:772:永丰 | jiangyou:772:宁都 | jiangyou:774:乐安 | jiangyou:777:茶园
+201,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十七日,https://www.xuxiake.wiki/chapters/jiangyou#d-52,
+202,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十八日,https://www.xuxiake.wiki/chapters/jiangyou#d-53,jiangyou:781:永丰
+203,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 二十九日,https://www.xuxiake.wiki/chapters/jiangyou#d-54,
+204,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十一月 三十日,https://www.xuxiake.wiki/chapters/jiangyou#d-55,jiangyou:789:吉水
+205,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初一日,https://www.xuxiake.wiki/chapters/jiangyou#d-56,jiangyou:807:吉郡 | jiangyou:810:吉水
+206,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初二日,https://www.xuxiake.wiki/chapters/jiangyou#d-58,jiangyou:827:白鹭洲
+207,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初三日,https://www.xuxiake.wiki/chapters/jiangyou#d-59,
+208,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初四日,https://www.xuxiake.wiki/chapters/jiangyou#d-60,
+209,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初五日,https://www.xuxiake.wiki/chapters/jiangyou#d-61,
+210,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初六日,https://www.xuxiake.wiki/chapters/jiangyou#d-62,
+211,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初七日,https://www.xuxiake.wiki/chapters/jiangyou#d-63,
+212,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初八日,https://www.xuxiake.wiki/chapters/jiangyou#d-64,
+213,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初九日,https://www.xuxiake.wiki/chapters/jiangyou#d-65,
+214,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 初十日,https://www.xuxiake.wiki/chapters/jiangyou#d-66,
+215,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十一日,https://www.xuxiake.wiki/chapters/jiangyou#d-67,
+216,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十二日,https://www.xuxiake.wiki/chapters/jiangyou#d-68,jiangyou:862:水北
+217,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十三日,https://www.xuxiake.wiki/chapters/jiangyou#d-69,
+218,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十四日,https://www.xuxiake.wiki/chapters/jiangyou#d-70,
+219,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十五日,https://www.xuxiake.wiki/chapters/jiangyou#d-71,
+220,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十六日,https://www.xuxiake.wiki/chapters/jiangyou#d-72,
+221,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十七日,https://www.xuxiake.wiki/chapters/jiangyou#d-73,
+222,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十八日,https://www.xuxiake.wiki/chapters/jiangyou#d-74,
+223,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 十九日,https://www.xuxiake.wiki/chapters/jiangyou#d-75,jiangyou:887:白鹭 | jiangyou:906:白鹭洲
+224,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十日,https://www.xuxiake.wiki/chapters/jiangyou#d-76,jiangyou:912:白鹭
+225,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十一日,https://www.xuxiake.wiki/chapters/jiangyou#d-77,jiangyou:915:永新 | jiangyou:915:安福 | jiangyou:918:白鹭 | jiangyou:919:白鹭洲
+226,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十三日,https://www.xuxiake.wiki/chapters/jiangyou#d-79,
+227,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十四日,https://www.xuxiake.wiki/chapters/jiangyou#d-80,
+228,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十五日,https://www.xuxiake.wiki/chapters/jiangyou#d-81,
+229,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十六日,https://www.xuxiake.wiki/chapters/jiangyou#d-82,
+230,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十七日,https://www.xuxiake.wiki/chapters/jiangyou#d-83,jiangyou:942:庐陵 | jiangyou:942:泰和 | jiangyou:944:庐陵 | jiangyou:947:永新 | jiangyou:948:茶陵
+231,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十八日,https://www.xuxiake.wiki/chapters/jiangyou#d-85,jiangyou:960:永新 | jiangyou:960:庐陵
+232,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 二十九日,https://www.xuxiake.wiki/chapters/jiangyou#d-86,jiangyou:967:永新 | jiangyou:1002:泰和 | jiangyou:1003:茶陵州 | jiangyou:1005:永新 | jiangyou:1005:麻田
+233,jiangyou,江右游日记,江右游日记,1636,丙子(1636) 十二月 三十日,https://www.xuxiake.wiki/chapters/jiangyou#d-91,jiangyou:1007:永新
+234,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初一日,https://www.xuxiake.wiki/chapters/jiangyou#d-92,jiangyou:1048:安福
+235,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初二日,https://www.xuxiake.wiki/chapters/jiangyou#d-93,
+236,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初三日,https://www.xuxiake.wiki/chapters/jiangyou#d-94,
+237,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初四日,https://www.xuxiake.wiki/chapters/jiangyou#d-95,
+238,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初五日,https://www.xuxiake.wiki/chapters/jiangyou#d-97,jiangyou:1153:永新 | jiangyou:1153:安福
+239,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初六日,https://www.xuxiake.wiki/chapters/jiangyou#d-99,
+240,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初七日,https://www.xuxiake.wiki/chapters/jiangyou#d-100,jiangyou:1187:白沙
+241,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初八日,https://www.xuxiake.wiki/chapters/jiangyou#d-101,jiangyou:1200:永新 | jiangyou:1204:西塘
+242,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初九日,https://www.xuxiake.wiki/chapters/jiangyou#d-102,
+243,jiangyou,江右游日记,江右游日记,1637,丁丑(1637) 正月 初十日,https://www.xuxiake.wiki/chapters/jiangyou#d-103,jiangyou:1227:永新 | jiangyou:1227:桥头 | jiangyou:1228:茶陵 | jiangyou:1232:永新 | jiangyou:1235:茶陵 | jiangyou:1246:高陇
+244,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十一日,https://www.xuxiake.wiki/chapters/chu#d-0,chu:1:茶陵 | chu:1:衡州 | chu:1:攸县 | chu:4:高陇 | chu:6:茶陵
+245,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十二日,https://www.xuxiake.wiki/chapters/chu#d-1,chu:33:欧江
+246,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十三日,https://www.xuxiake.wiki/chapters/chu#d-12,chu:66:茶陵 | chu:66:欧江 | chu:67:茶陵 | chu:67:欧江 | chu:70:攸县 | chu:88:茶陵州
+247,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十四日,https://www.xuxiake.wiki/chapters/chu#d-13,
+248,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十五日,https://www.xuxiake.wiki/chapters/chu#d-14,chu:145:茶陵
+249,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十六日,https://www.xuxiake.wiki/chapters/chu#d-15,
+250,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十七日,https://www.xuxiake.wiki/chapters/chu#d-16,
+251,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十八日,https://www.xuxiake.wiki/chapters/chu#d-19,chu:271:攸县 | chu:276:茶陵 | chu:276:安福
+252,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 十九日,https://www.xuxiake.wiki/chapters/chu#d-20,chu:280:攸县 | chu:289:衡山县 | chu:295:湘潭 | chu:299:攸县
+253,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十日,https://www.xuxiake.wiki/chapters/chu#d-21,
+254,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十一日,https://www.xuxiake.wiki/chapters/chu#d-22,chu:312:衡山县 | chu:326:湘潭
+255,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十二日,https://www.xuxiake.wiki/chapters/chu#d-23,
+256,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十三日,https://www.xuxiake.wiki/chapters/chu#d-24,
+257,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十四日,https://www.xuxiake.wiki/chapters/chu#d-25,
+258,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十五日,https://www.xuxiake.wiki/chapters/chu#d-26,
+259,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十六日,https://www.xuxiake.wiki/chapters/chu#d-27,
+260,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十七日,https://www.xuxiake.wiki/chapters/chu#d-28,
+261,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十八日,https://www.xuxiake.wiki/chapters/chu#d-30,chu:394:衡阳 | chu:412:衡州
+262,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 二十九日,https://www.xuxiake.wiki/chapters/chu#d-33,chu:422:古太坪 | chu:426:桂林
+263,chu,楚游日记,楚游日记,1637,丁丑(1637) 正月 三十日,https://www.xuxiake.wiki/chapters/chu#d-35,
+264,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初一日,https://www.xuxiake.wiki/chapters/chu#d-36,chu:439:衡城 | chu:443:北门 | chu:448:衡城 | chu:449:白鹭 | chu:464:衡阳 | chu:467:耒阳 | chu:467:郴州 | chu:467:永兴 | chu:470:宜章 | chu:470:郴州 | chu:474:常宁
+265,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初二日,https://www.xuxiake.wiki/chapters/chu#d-43,
+266,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初三日,https://www.xuxiake.wiki/chapters/chu#d-44,
+267,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初四日,https://www.xuxiake.wiki/chapters/chu#d-45,
+268,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初五日,https://www.xuxiake.wiki/chapters/chu#d-46,chu:487:永州
+269,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初六日,https://www.xuxiake.wiki/chapters/chu#d-47,
+270,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初七日,https://www.xuxiake.wiki/chapters/chu#d-48,chu:494:桃花源 | chu:495:桃花冲 | chu:495:桃花源 | chu:498:桃花冲
+271,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初八日,https://www.xuxiake.wiki/chapters/chu#d-50,chu:524:衡州
+272,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初九日,https://www.xuxiake.wiki/chapters/chu#d-52,
+273,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 初十日,https://www.xuxiake.wiki/chapters/chu#d-53,
+274,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 十一日,https://www.xuxiake.wiki/chapters/chu#d-54,chu:546:衡郡
+275,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 十二日,https://www.xuxiake.wiki/chapters/chu#d-55,chu:600:衡州 | chu:610:丽江
+276,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 十三日,https://www.xuxiake.wiki/chapters/chu#d-58,
+277,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 十六日,https://www.xuxiake.wiki/chapters/chu#d-60,
+278,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 十九日,https://www.xuxiake.wiki/chapters/chu#d-62,
+279,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十日,https://www.xuxiake.wiki/chapters/chu#d-63,chu:654:桃花冲 | chu:655:祁阳 | chu:655:东安
+280,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十一日,https://www.xuxiake.wiki/chapters/chu#d-64,
+281,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十二日,https://www.xuxiake.wiki/chapters/chu#d-65,
+282,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十三日,https://www.xuxiake.wiki/chapters/chu#d-66,chu:684:桃花冲
+283,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十四日,https://www.xuxiake.wiki/chapters/chu#d-67,
+284,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十五日,https://www.xuxiake.wiki/chapters/chu#d-68,chu:705:衡城
+285,chu,楚游日记,楚游日记,1637,丁丑(1637) 二月 二十六日,https://www.xuxiake.wiki/chapters/chu#d-70,
+286,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初一日,https://www.xuxiake.wiki/chapters/chu#d-72,chu:713:桃花冲 | chu:717:道州
+287,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初二日,https://www.xuxiake.wiki/chapters/chu#d-73,
+288,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初三日,https://www.xuxiake.wiki/chapters/chu#d-74,
+289,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初四日,https://www.xuxiake.wiki/chapters/chu#d-75,
+290,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初五日,https://www.xuxiake.wiki/chapters/chu#d-76,
+291,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初六日,https://www.xuxiake.wiki/chapters/chu#d-77,
+292,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初七日,https://www.xuxiake.wiki/chapters/chu#d-78,chu:744:衡阳 | chu:745:祁阳 | chu:745:常宁 | chu:746:祁阳
+293,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初八日,https://www.xuxiake.wiki/chapters/chu#d-79,
+294,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初九日,https://www.xuxiake.wiki/chapters/chu#d-80,
+295,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 初十日,https://www.xuxiake.wiki/chapters/chu#d-81,
+296,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十一日,https://www.xuxiake.wiki/chapters/chu#d-82,
+297,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十二日,https://www.xuxiake.wiki/chapters/chu#d-83,
+298,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十三日,https://www.xuxiake.wiki/chapters/chu#d-84,chu:807:道州
+299,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十四日,https://www.xuxiake.wiki/chapters/chu#d-85,chu:876:永州
+300,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十五日,https://www.xuxiake.wiki/chapters/chu#d-89,chu:882:双牌 | chu:883:永州 | chu:883:双牌 | chu:884:永州 | chu:885:双牌 | chu:925:零陵 | chu:927:道州 | chu:928:零陵 | chu:930:永州
+301,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十六日,https://www.xuxiake.wiki/chapters/chu#d-91,chu:934:道州 | chu:934:零陵
+302,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十七日,https://www.xuxiake.wiki/chapters/chu#d-92,chu:946:道州 | chu:948:三江口 | chu:950:道州 | chu:954:江华 | chu:954:永明 | chu:959:道州
+303,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十八日,https://www.xuxiake.wiki/chapters/chu#d-99,
+304,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 十九日,https://www.xuxiake.wiki/chapters/chu#d-103,chu:1013:永明
+305,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十日,https://www.xuxiake.wiki/chapters/chu#d-104,chu:1018:江华 | chu:1019:道州 | chu:1019:江华 | chu:1020:道州 | chu:1020:江华 | chu:1020:营上 | chu:1032:江华 | chu:1039:贺县
+306,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十一日,https://www.xuxiake.wiki/chapters/chu#d-105,
+307,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十二日,https://www.xuxiake.wiki/chapters/chu#d-106,chu:1058:界牌
+308,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十三日,https://www.xuxiake.wiki/chapters/chu#d-107,chu:1072:永州 | chu:1079:道州 | chu:1079:宁远 | chu:1087:车头 | chu:1094:宁远
+309,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十四日,https://www.xuxiake.wiki/chapters/chu#d-108,chu:1128:车头 | chu:1129:宁远
+310,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十五日,https://www.xuxiake.wiki/chapters/chu#d-113,
+311,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十六日,https://www.xuxiake.wiki/chapters/chu#d-114,chu:1215:道州
+312,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十七日,https://www.xuxiake.wiki/chapters/chu#d-115,
+313,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十八日,https://www.xuxiake.wiki/chapters/chu#d-116,
+314,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 二十九日,https://www.xuxiake.wiki/chapters/chu#d-117,
+315,chu,楚游日记,楚游日记,1637,丁丑(1637) 三月 三十日,https://www.xuxiake.wiki/chapters/chu#d-118,chu:1313:江华 | chu:1314:广西 | chu:1317:蓝山县 | chu:1318:江华 | chu:1320:广西 | chu:1320:贺县 | chu:1321:宁远 | chu:1322:永州
+316,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初一日,https://www.xuxiake.wiki/chapters/chu#d-122,chu:1353:宁远 | chu:1357:永州
+317,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初二日,https://www.xuxiake.wiki/chapters/chu#d-123,chu:1378:蓝山县
+318,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初三日,https://www.xuxiake.wiki/chapters/chu#d-124,chu:1403:苍梧 | chu:1407:临武
+319,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初四日,https://www.xuxiake.wiki/chapters/chu#d-125,chu:1437:北门
+320,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初五日,https://www.xuxiake.wiki/chapters/chu#d-126,chu:1456:临武
+321,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初六日,https://www.xuxiake.wiki/chapters/chu#d-128,chu:1462:宜章 | chu:1462:桂阳 | chu:1469:临武 | chu:1469:桂阳 | chu:1476:水下 | chu:1479:临武 | chu:1479:宜章 | chu:1482:锁石
+322,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初七日,https://www.xuxiake.wiki/chapters/chu#d-135,
+323,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初八日,https://www.xuxiake.wiki/chapters/chu#d-136,chu:1559:宜章
+324,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初九日,https://www.xuxiake.wiki/chapters/chu#d-137,
+325,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 初十日,https://www.xuxiake.wiki/chapters/chu#d-138,chu:1621:郴州
+326,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十一日,https://www.xuxiake.wiki/chapters/chu#d-139,chu:1678:郴口
+327,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十二日,https://www.xuxiake.wiki/chapters/chu#d-141,chu:1690:茶陵
+328,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十三日,https://www.xuxiake.wiki/chapters/chu#d-142,chu:1714:耒阳
+329,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十四日,https://www.xuxiake.wiki/chapters/chu#d-143,chu:1728:衡州 | chu:1729:耒阳 | chu:1729:衡阳
+330,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十五日,https://www.xuxiake.wiki/chapters/chu#d-144,chu:1746:永州 | chu:1746:柳州 | chu:1747:永州 | chu:1755:道州 | chu:1755:九江 | chu:1757:永州
+331,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十六日,https://www.xuxiake.wiki/chapters/chu#d-149,
+332,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十七日,https://www.xuxiake.wiki/chapters/chu#d-150,
+333,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十八日,https://www.xuxiake.wiki/chapters/chu#d-151,
+334,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 十九日,https://www.xuxiake.wiki/chapters/chu#d-152,
+335,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十日,https://www.xuxiake.wiki/chapters/chu#d-153,
+336,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十一日,https://www.xuxiake.wiki/chapters/chu#d-154,
+337,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十二日,https://www.xuxiake.wiki/chapters/chu#d-155,chu:1828:归阳
+338,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十三日,https://www.xuxiake.wiki/chapters/chu#d-156,
+339,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十四日,https://www.xuxiake.wiki/chapters/chu#d-157,
+340,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十五日,https://www.xuxiake.wiki/chapters/chu#d-158,chu:1855:祁阳
+341,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十六日,https://www.xuxiake.wiki/chapters/chu#d-159,
+342,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十七日,https://www.xuxiake.wiki/chapters/chu#d-160,chu:1888:衡州
+343,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十八日,https://www.xuxiake.wiki/chapters/chu#d-161,chu:1900:祁阳 | chu:1900:衡郡
+344,chu,楚游日记,楚游日记,1637,丁丑(1637) 四月 二十九日,https://www.xuxiake.wiki/chapters/chu#d-163,chu:1908:零陵 | chu:1909:祁阳 | chu:1909:东安
+345,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初一日,https://www.xuxiake.wiki/chapters/chu#d-165,
+346,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初二日,https://www.xuxiake.wiki/chapters/chu#d-166,chu:1928:祁阳
+347,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初三日,https://www.xuxiake.wiki/chapters/chu#d-167,
+348,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初四日,https://www.xuxiake.wiki/chapters/chu#d-168,chu:1950:东安 | chu:1952:零陵 | chu:1954:东安 | chu:1955:石期
+349,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初五日,https://www.xuxiake.wiki/chapters/chu#d-169,
+350,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初六日,https://www.xuxiake.wiki/chapters/chu#d-170,
+351,chu,楚游日记,楚游日记,1637,丁丑(1637) 闰四月 初七日,https://www.xuxiake.wiki/chapters/chu#d-171,
+352,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 初八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-0,
+353,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 初九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-1,
+354,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 初十日,https://www.xuxiake.wiki/chapters/yuexi-1#d-2,yuexi-1:24:全州 | yuexi-1:25:兴安
+355,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-3,
+356,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十二日,https://www.xuxiake.wiki/chapters/yuexi-1#d-4,
+357,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十三日,https://www.xuxiake.wiki/chapters/yuexi-1#d-5,
+358,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十四日,https://www.xuxiake.wiki/chapters/yuexi-1#d-6,
+359,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十五日,https://www.xuxiake.wiki/chapters/yuexi-1#d-7,
+360,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十六日,https://www.xuxiake.wiki/chapters/yuexi-1#d-8,
+361,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十七日,https://www.xuxiake.wiki/chapters/yuexi-1#d-9,
+362,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-10,
+363,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 十九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-11,yuexi-1:127:全州 | yuexi-1:127:界首
+364,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十日,https://www.xuxiake.wiki/chapters/yuexi-1#d-12,yuexi-1:131:桂林 | yuexi-1:132:兴安 | yuexi-1:133:全州 | yuexi-1:136:兴安
+365,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-13,
+366,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-1#d-14,
+367,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-1#d-15,
+368,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-1#d-16,
+369,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-1#d-17,
+370,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-1#d-18,
+371,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-1#d-19,
+372,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-21,
+373,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 闰四月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-22,
+374,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-23,
+375,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初二日,https://www.xuxiake.wiki/chapters/yuexi-1#d-26,yuexi-1:477:衡州 | yuexi-1:477:桂林
+376,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初三日,https://www.xuxiake.wiki/chapters/yuexi-1#d-32,
+377,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初四日,https://www.xuxiake.wiki/chapters/yuexi-1#d-33,yuexi-1:487:永州 | yuexi-1:509:按察司 | yuexi-1:516:武胜门
+378,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初五日,https://www.xuxiake.wiki/chapters/yuexi-1#d-38,
+379,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初六日,https://www.xuxiake.wiki/chapters/yuexi-1#d-40,
+380,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初七日,https://www.xuxiake.wiki/chapters/yuexi-1#d-42,
+381,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-45,yuexi-1:631:按察司 | yuexi-1:653:北门
+382,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-48,
+383,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 初十日,https://www.xuxiake.wiki/chapters/yuexi-1#d-50,
+384,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-51,
+385,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十二日,https://www.xuxiake.wiki/chapters/yuexi-1#d-54,
+386,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十三日,https://www.xuxiake.wiki/chapters/yuexi-1#d-58,
+387,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十四日,https://www.xuxiake.wiki/chapters/yuexi-1#d-62,
+388,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十五日,https://www.xuxiake.wiki/chapters/yuexi-1#d-66,
+389,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十六日,https://www.xuxiake.wiki/chapters/yuexi-1#d-70,
+390,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十七日,https://www.xuxiake.wiki/chapters/yuexi-1#d-71,
+391,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-72,
+392,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 十九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-73,yuexi-1:1083:阳朔
+393,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十日,https://www.xuxiake.wiki/chapters/yuexi-1#d-74,
+394,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-75,yuexi-1:1119:恭城
+395,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-1#d-76,yuexi-1:1128:阳朔县 | yuexi-1:1130:平乐
+396,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-1#d-80,yuexi-1:1182:恭城 | yuexi-1:1182:平乐 | yuexi-1:1189:桂林 | yuexi-1:1190:平乐
+397,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-1#d-82,yuexi-1:1192:白沙 | yuexi-1:1280:北门 | yuexi-1:1282:阳朔县 | yuexi-1:1284:北门
+398,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-1#d-87,yuexi-1:1304:阳朔 | yuexi-1:1321:恭城
+399,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-1#d-88,
+400,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-1#d-91,
+401,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-92,
+402,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-93,yuexi-1:1387:柳州
+403,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 五月 三十日,https://www.xuxiake.wiki/chapters/yuexi-1#d-94,
+404,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-95,
+405,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初二日,https://www.xuxiake.wiki/chapters/yuexi-1#d-96,
+406,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初三日,https://www.xuxiake.wiki/chapters/yuexi-1#d-98,
+407,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初四日,https://www.xuxiake.wiki/chapters/yuexi-1#d-99,
+408,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初五日,https://www.xuxiake.wiki/chapters/yuexi-1#d-100,yuexi-1:1484:西清门 | yuexi-1:1597:北门
+409,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初六日,https://www.xuxiake.wiki/chapters/yuexi-1#d-109,
+410,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初七日,https://www.xuxiake.wiki/chapters/yuexi-1#d-110,
+411,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初八日,https://www.xuxiake.wiki/chapters/yuexi-1#d-111,
+412,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初九日,https://www.xuxiake.wiki/chapters/yuexi-1#d-112,
+413,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 初十日,https://www.xuxiake.wiki/chapters/yuexi-1#d-113,
+414,yuexi-1,粤西游日记一,粤西游日记,1637,丁丑(1637) 六月 十一日,https://www.xuxiake.wiki/chapters/yuexi-1#d-116,
+415,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-0,
+416,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-1,yuexi-2:8:柳州
+417,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十四日,https://www.xuxiake.wiki/chapters/yuexi-2#d-2,
+418,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-5,
+419,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-6,
+420,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-7,yuexi-2:160:融县
+421,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 十九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-12,yuexi-2:198:北门
+422,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十日,https://www.xuxiake.wiki/chapters/yuexi-2#d-13,yuexi-2:208:融县 | yuexi-2:208:柳城 | yuexi-2:210:柳州府 | yuexi-2:211:桂林 | yuexi-2:211:阳朔 | yuexi-2:214:柳城
+423,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-17,yuexi-2:217:柳城县 | yuexi-2:223:象州 | yuexi-2:223:柳州府 | yuexi-2:224:南宁 | yuexi-2:224:庆远 | yuexi-2:224:太平 | yuexi-2:224:浔州 | yuexi-2:224:思恩 | yuexi-2:225:南宁 | yuexi-2:225:富州 | yuexi-2:226:南宁 | yuexi-2:226:田州 | yuexi-2:226:富州 | yuexi-2:227:普安 | yuexi-2:227:庆远 | yuexi-2:227:忻城 | yuexi-2:228:浔州
+424,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-21,
+425,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-22,yuexi-2:239:融县
+426,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-2#d-23,yuexi-2:259:东阳
+427,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-24,
+428,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-27,
+429,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-41,
+430,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-2#d-42,yuexi-2:427:罗城
+431,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 六月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-43,yuexi-2:481:桂林
+432,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-46,
+433,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-47,
+434,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-48,
+435,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-50,
+436,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-52,
+437,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-53,yuexi-2:627:城南
+438,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初八日,https://www.xuxiake.wiki/chapters/yuexi-2#d-54,
+439,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-55,
+440,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 初十日,https://www.xuxiake.wiki/chapters/yuexi-2#d-56,yuexi-2:662:柳城县 | yuexi-2:663:庆远 | yuexi-2:676:柳州府
+441,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-57,
+442,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-58,yuexi-2:681:浔州
+443,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-59,
+444,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十四日,https://www.xuxiake.wiki/chapters/yuexi-2#d-62,
+445,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-63,
+446,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-64,
+447,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-65,
+448,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十八日,https://www.xuxiake.wiki/chapters/yuexi-2#d-66,yuexi-2:797:三江口
+449,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 十九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-67,yuexi-2:801:宾江 | yuexi-2:803:象州 | yuexi-2:804:宾江 | yuexi-2:805:象州 | yuexi-2:819:宾州 | yuexi-2:819:普安 | yuexi-2:819:泗城 | yuexi-2:819:迁江 | yuexi-2:822:庆远 | yuexi-2:822:忻城 | yuexi-2:823:迁江 | yuexi-2:824:忻城 | yuexi-2:824:迁江 | yuexi-2:825:忻城
+450,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十日,https://www.xuxiake.wiki/chapters/yuexi-2#d-69,yuexi-2:829:象州 | yuexi-2:833:浔州 | yuexi-2:847:道州
+451,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-70,yuexi-2:857:浔州 | yuexi-2:861:平南 | yuexi-2:863:苍梧
+452,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-71,
+453,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-73,yuexi-2:939:浔州 | yuexi-2:956:平南
+454,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-2#d-74,yuexi-2:959:郁林
+455,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-75,yuexi-2:1003:浔州
+456,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-77,yuexi-2:1043:兴业 | yuexi-2:1043:灵山 | yuexi-2:1046:兴业 | yuexi-2:1052:陆川 | yuexi-2:1053:北流
+457,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-81,yuexi-2:1058:廉州 | yuexi-2:1060:郁林 | yuexi-2:1064:苍梧 | yuexi-2:1073:廉州 | yuexi-2:1074:陆川
+458,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-2#d-84,
+459,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 七月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-85,yuexi-2:1141:北流 | yuexi-2:1141:横林 | yuexi-2:1144:北流 | yuexi-2:1145:横林 | yuexi-2:1146:北流 | yuexi-2:1172:郁林 | yuexi-2:1172:廉州 | yuexi-2:1173:北流 | yuexi-2:1174:郁林 | yuexi-2:1175:北流
+460,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-90,
+461,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-93,
+462,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-94,yuexi-2:1321:容县 | yuexi-2:1324:北流 | yuexi-2:1324:高州
+463,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初四日,https://www.xuxiake.wiki/chapters/yuexi-2#d-95,
+464,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-96,
+465,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-97,
+466,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-98,yuexi-2:1459:武林
+467,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初八日,https://www.xuxiake.wiki/chapters/yuexi-2#d-99,
+468,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-100,yuexi-2:1476:横州 | yuexi-2:1480:兴业 | yuexi-2:1480:灵山 | yuexi-2:1481:北流县 | yuexi-2:1481:高州 | yuexi-2:1486:横林 | yuexi-2:1487:北流 | yuexi-2:1488:横林
+469,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 初十日,https://www.xuxiake.wiki/chapters/yuexi-2#d-102,
+470,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-103,yuexi-2:1497:白沙 | yuexi-2:1518:贵县 | yuexi-2:1522:浔州 | yuexi-2:1522:容县 | yuexi-2:1523:北流县
+471,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-107,yuexi-2:1530:贵县
+472,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-108,
+473,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十四日,https://www.xuxiake.wiki/chapters/yuexi-2#d-109,yuexi-2:1582:横州 | yuexi-2:1589:贵县 | yuexi-2:1596:横州 | yuexi-2:1598:贵县 | yuexi-2:1603:横州
+474,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十五日,https://www.xuxiake.wiki/chapters/yuexi-2#d-111,yuexi-2:1620:衡州 | yuexi-2:1624:南宁
+475,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十六日,https://www.xuxiake.wiki/chapters/yuexi-2#d-113,
+476,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十七日,https://www.xuxiake.wiki/chapters/yuexi-2#d-114,
+477,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十八日,https://www.xuxiake.wiki/chapters/yuexi-2#d-115,
+478,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 十九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-116,yuexi-2:1679:永淳
+479,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 二十日,https://www.xuxiake.wiki/chapters/yuexi-2#d-118,
+480,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-2#d-119,
+481,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-2#d-120,yuexi-2:1703:南宁
+482,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 八月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-2#d-121,
+483,yuexi-2,粤西游日记二,粤西游日记,1637,丁丑(1637) 九月 初九日,https://www.xuxiake.wiki/chapters/yuexi-2#d-122,yuexi-2:1717:思恩 | yuexi-2:1720:武缘道 | yuexi-2:1724:宾州 | yuexi-2:1725:南宁 | yuexi-2:1725:思恩 | yuexi-2:1728:武缘 | yuexi-2:1729:武缘道
+484,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-0,
+485,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-1,
+486,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-3,
+487,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-4,yuexi-3:41:杨美
+488,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-5,yuexi-3:68:思明 | yuexi-3:71:宣化 | yuexi-3:82:南宁 | yuexi-3:82:杨美
+489,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-9,yuexi-3:98:江州
+490,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-12,yuexi-3:170:太平
+491,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 九月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-13,yuexi-3:179:驮卢 | yuexi-3:180:崇善
+492,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-14,yuexi-3:184:驮卢
+493,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-15,yuexi-3:211:江州 | yuexi-3:215:南宁 | yuexi-3:228:太平 | yuexi-3:228:思明 | yuexi-3:228:左州 | yuexi-3:230:归顺 | yuexi-3:231:富州 | yuexi-3:234:驮卢 | yuexi-3:235:龙州 | yuexi-3:235:驮卢 | yuexi-3:235:左州 | yuexi-3:236:太平 | yuexi-3:236:崇善 | yuexi-3:237:太平 | yuexi-3:237:龙州 | yuexi-3:239:思明 | yuexi-3:240:南宁 | yuexi-3:240:思明
+494,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-21,yuexi-3:248:崇善 | yuexi-3:248:左州 | yuexi-3:268:太平 | yuexi-3:269:龙州
+495,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-26,
+496,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-27,
+497,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-28,
+498,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-29,
+499,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-30,
+500,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 初十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-31,
+501,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-32,
+502,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-33,
+503,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-34,
+504,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-35,
+505,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-36,
+506,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-37,
+507,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-38,
+508,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-39,yuexi-3:387:崇善
+509,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 十九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-40,
+510,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-41,
+511,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-42,yuexi-3:438:下雷 | yuexi-3:438:安平 | yuexi-3:439:下雷 | yuexi-3:439:安平 | yuexi-3:441:下雷 | yuexi-3:443:崇善 | yuexi-3:448:安平
+512,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-43,
+513,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-44,yuexi-3:512:下雷 | yuexi-3:525:南宁 | yuexi-3:526:归顺 | yuexi-3:527:镇安 | yuexi-3:527:田州 | yuexi-3:527:下雷 | yuexi-3:529:归顺 | yuexi-3:530:镇安 | yuexi-3:536:归顺 | yuexi-3:536:镇安 | yuexi-3:537:归顺 | yuexi-3:538:田州 | yuexi-3:539:归顺 | yuexi-3:540:镇安 | yuexi-3:541:归顺 | yuexi-3:541:镇安 | yuexi-3:542:下雷
+514,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-51,yuexi-3:549:镇安 | yuexi-3:551:归顺 | yuexi-3:551:镇安 | yuexi-3:552:归顺 | yuexi-3:553:镇安
+515,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-53,
+516,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-54,yuexi-3:620:安平 | yuexi-3:622:下雷 | yuexi-3:622:安平
+517,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-57,yuexi-3:653:下雷 | yuexi-3:665:安平 | yuexi-3:666:归顺 | yuexi-3:671:安平 | yuexi-3:672:镇安 | yuexi-3:673:归顺 | yuexi-3:673:镇安 | yuexi-3:673:田州 | yuexi-3:674:归顺 | yuexi-3:674:镇安 | yuexi-3:674:田州 | yuexi-3:675:归顺 | yuexi-3:675:镇安
+518,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-65,yuexi-3:680:归顺 | yuexi-3:681:富州 | yuexi-3:684:下雷 | yuexi-3:685:莆田 | yuexi-3:693:下雷 | yuexi-3:697:安平 | yuexi-3:699:南宁 | yuexi-3:700:田州 | yuexi-3:702:镇安 | yuexi-3:703:田州 | yuexi-3:704:归顺 | yuexi-3:704:镇安 | yuexi-3:704:田州 | yuexi-3:720:归顺 | yuexi-3:720:镇安
+519,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-68,yuexi-3:724:归顺 | yuexi-3:725:镇安 | yuexi-3:725:下雷 | yuexi-3:726:归顺 | yuexi-3:726:龙州 | yuexi-3:727:南宁 | yuexi-3:727:下雷 | yuexi-3:728:归顺 | yuexi-3:728:镇安 | yuexi-3:728:田州 | yuexi-3:728:思恩府 | yuexi-3:729:镇安 | yuexi-3:729:南宁 | yuexi-3:729:田州 | yuexi-3:729:下雷 | yuexi-3:729:思恩府 | yuexi-3:731:归顺 | yuexi-3:731:镇安 | yuexi-3:731:富州 | yuexi-3:733:归顺 | yuexi-3:733:镇安 | yuexi-3:733:田州 | yuexi-3:733:富州 | yuexi-3:733:云南
+520,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十月 三十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-72,yuexi-3:737:归顺 | yuexi-3:741:下雷 | yuexi-3:750:镇安 | yuexi-3:751:归顺 | yuexi-3:763:南宁 | yuexi-3:763:太平 | yuexi-3:764:镇安
+521,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-74,
+522,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-75,
+523,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-76,yuexi-3:850:向武州
+524,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-77,
+525,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-78,
+526,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-79,
+527,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-80,
+528,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-81,
+529,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-82,yuexi-3:904:归顺 | yuexi-3:904:镇安 | yuexi-3:905:归顺 | yuexi-3:905:南宁 | yuexi-3:905:下雷 | yuexi-3:906:归顺 | yuexi-3:906:镇安 | yuexi-3:907:宾州 | yuexi-3:908:归顺 | yuexi-3:908:镇安 | yuexi-3:909:田州 | yuexi-3:909:泗城 | yuexi-3:910:归顺 | yuexi-3:910:富州 | yuexi-3:910:广南 | yuexi-3:911:富州 | yuexi-3:914:归顺 | yuexi-3:916:镇安 | yuexi-3:932:归顺 | yuexi-3:936:镇安 | yuexi-3:939:田州 | yuexi-3:939:泗城
+530,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 初十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-86,yuexi-3:943:归顺 | yuexi-3:943:富州 | yuexi-3:944:南丹 | yuexi-3:945:归顺 | yuexi-3:945:田州 | yuexi-3:945:泗城 | yuexi-3:946:田州
+531,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-87,
+532,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-88,
+533,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-89,
+534,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-90,
+535,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-91,
+536,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-92,
+537,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-93,
+538,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-94,yuexi-3:1013:土上林 | yuexi-3:1014:向武州
+539,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 十九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-103,yuexi-3:1168:镇安 | yuexi-3:1168:永康
+540,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-105,yuexi-3:1188:镇安 | yuexi-3:1188:下雷 | yuexi-3:1191:土上林
+541,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-108,
+542,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-110,yuexi-3:1230:果化
+543,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-111,
+544,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-112,
+545,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-113,
+546,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-114,
+547,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-115,
+548,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-116,
+549,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-117,
+550,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十一月 三十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-118,
+551,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初一日,https://www.xuxiake.wiki/chapters/yuexi-3#d-119,
+552,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初二日,https://www.xuxiake.wiki/chapters/yuexi-3#d-120,yuexi-3:1433:南宁 | yuexi-3:1433:太平 | yuexi-3:1433:隆安
+553,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初三日,https://www.xuxiake.wiki/chapters/yuexi-3#d-121,
+554,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初四日,https://www.xuxiake.wiki/chapters/yuexi-3#d-123,yuexi-3:1466:南宁
+555,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初五日,https://www.xuxiake.wiki/chapters/yuexi-3#d-124,yuexi-3:1475:太平 | yuexi-3:1475:隆安 | yuexi-3:1477:归顺 | yuexi-3:1477:镇安 | yuexi-3:1477:宣化 | yuexi-3:1479:上林 | yuexi-3:1479:隆安 | yuexi-3:1481:武缘 | yuexi-3:1481:隆安 | yuexi-3:1481:宣化 | yuexi-3:1501:南宁
+556,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初六日,https://www.xuxiake.wiki/chapters/yuexi-3#d-131,
+557,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初七日,https://www.xuxiake.wiki/chapters/yuexi-3#d-132,
+558,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初八日,https://www.xuxiake.wiki/chapters/yuexi-3#d-133,yuexi-3:1572:杨美
+559,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初九日,https://www.xuxiake.wiki/chapters/yuexi-3#d-134,yuexi-3:1591:南宁 | yuexi-3:1591:隆安
+560,yuexi-3,粤西游日记三,粤西游日记,1637,丁丑(1637) 十二月 初十日,https://www.xuxiake.wiki/chapters/yuexi-3#d-136,
+561,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-0,
+562,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-1,
+563,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-2,
+564,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-3,yuexi-4:23:武缘 | yuexi-4:27:南宁 | yuexi-4:27:太平 | yuexi-4:30:南宁
+565,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-6,
+566,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-7,yuexi-4:39:思恩 | yuexi-4:43:南宁
+567,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-8,
+568,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十八日,https://www.xuxiake.wiki/chapters/yuexi-4#d-9,
+569,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 十九日,https://www.xuxiake.wiki/chapters/yuexi-4#d-10,
+570,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十日,https://www.xuxiake.wiki/chapters/yuexi-4#d-11,yuexi-4:99:宾州 | yuexi-4:102:南宁 | yuexi-4:102:宾州 | yuexi-4:105:南宁 | yuexi-4:113:武缘
+571,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-12,yuexi-4:126:南宁 | yuexi-4:133:武缘 | yuexi-4:140:上林县 | yuexi-4:141:宾州 | yuexi-4:143:南宁 | yuexi-4:144:宾州 | yuexi-4:144:上林县 | yuexi-4:150:宾州 | yuexi-4:151:上林 | yuexi-4:153:宾州
+572,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-16,yuexi-4:189:隆安 | yuexi-4:193:上林 | yuexi-4:193:武缘 | yuexi-4:194:上林 | yuexi-4:194:武缘 | yuexi-4:195:宾州 | yuexi-4:197:上林 | yuexi-4:201:迁江 | yuexi-4:201:上林 | yuexi-4:213:三里城 | yuexi-4:214:南丹卫
+573,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-17,
+574,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-18,
+575,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-19,
+576,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-20,
+577,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-21,
+578,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-4#d-22,
+579,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-4#d-23,
+580,yuexi-4,粤西游日记四,粤西游日记,1637,丁丑(1637) 十二月 三十日,https://www.xuxiake.wiki/chapters/yuexi-4#d-24,
+581,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 正月 初一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-25,
+582,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 正月 十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-26,
+583,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 正月 十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-27,
+584,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 正月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-28,
+585,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 正月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-4#d-29,
+586,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 初一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-31,
+587,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 初二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-32,
+588,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 初三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-33,
+589,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-34,
+590,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-35,
+591,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-36,yuexi-4:312:上林县 | yuexi-4:313:洋渡 | yuexi-4:313:上林县 | yuexi-4:320:洋渡 | yuexi-4:432:上林 | yuexi-4:491:迁江 | yuexi-4:508:周安 | yuexi-4:524:泗城
+592,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-66,yuexi-4:542:迁江 | yuexi-4:557:周安 | yuexi-4:570:宾州 | yuexi-4:570:周安 | yuexi-4:574:上林县 | yuexi-4:576:宾州 | yuexi-4:577:周安 | yuexi-4:582:宾州 | yuexi-4:582:周安 | yuexi-4:582:南丹卫 | yuexi-4:584:上林县 | yuexi-4:590:周安
+593,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-68,yuexi-4:599:普安 | yuexi-4:599:沾益 | yuexi-4:600:阿迷 | yuexi-4:600:弥勒 | yuexi-4:604:庆远 | yuexi-4:604:忻城 | yuexi-4:608:龙头村 | yuexi-4:616:庆远 | yuexi-4:616:忻城
+594,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-69,yuexi-4:620:龙头村 | yuexi-4:622:忻城
+595,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-70,yuexi-4:663:庆远
+596,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十八日,https://www.xuxiake.wiki/chapters/yuexi-4#d-71,
+597,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 十九日,https://www.xuxiake.wiki/chapters/yuexi-4#d-72,
+598,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十日,https://www.xuxiake.wiki/chapters/yuexi-4#d-73,
+599,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-75,
+600,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-76,
+601,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-77,
+602,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-78,
+603,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-81,
+604,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十八日,https://www.xuxiake.wiki/chapters/yuexi-4#d-83,yuexi-4:853:全州
+605,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 二月 二十九日,https://www.xuxiake.wiki/chapters/yuexi-4#d-84,
+606,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-90,
+607,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-91,
+608,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-92,yuexi-4:1014:河池所
+609,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-93,
+610,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-94,
+611,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-95,yuexi-4:1036:南丹 | yuexi-4:1036:思恩
+612,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-96,yuexi-4:1039:阿迷州
+613,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初九日,https://www.xuxiake.wiki/chapters/yuexi-4#d-97,yuexi-4:1053:庆远 | yuexi-4:1055:怀远镇 | yuexi-4:1064:柳州 | yuexi-4:1168:郡城 | yuexi-4:1272:宜山县 | yuexi-4:1279:南丹 | yuexi-4:1279:象州
+614,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 初十日,https://www.xuxiake.wiki/chapters/yuexi-4#d-126,yuexi-4:1316:怀远镇 | yuexi-4:1318:庆远 | yuexi-4:1318:怀远镇
+615,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-127,yuexi-4:1338:河池所
+616,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-128,
+617,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-131,yuexi-4:1408:南丹 | yuexi-4:1408:荔波 | yuexi-4:1409:思恩 | yuexi-4:1411:荔波 | yuexi-4:1419:南丹
+618,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-132,yuexi-4:1423:荔波 | yuexi-4:1451:南丹
+619,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-134,
+620,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-135,yuexi-4:1486:怀远镇 | yuexi-4:1487:河池州 | yuexi-4:1487:宜山县 | yuexi-4:1490:南丹 | yuexi-4:1509:河池
+621,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-136,yuexi-4:1537:河池州 | yuexi-4:1537:河池 | yuexi-4:1539:河池州
+622,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十八日,https://www.xuxiake.wiki/chapters/yuexi-4#d-138,yuexi-4:1556:南丹 | yuexi-4:1556:河池 | yuexi-4:1561:南丹
+623,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 十九日,https://www.xuxiake.wiki/chapters/yuexi-4#d-139,
+624,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十日,https://www.xuxiake.wiki/chapters/yuexi-4#d-140,
+625,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十一日,https://www.xuxiake.wiki/chapters/yuexi-4#d-144,
+626,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十二日,https://www.xuxiake.wiki/chapters/yuexi-4#d-145,yuexi-4:1678:河池州
+627,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十三日,https://www.xuxiake.wiki/chapters/yuexi-4#d-147,yuexi-4:1690:泗城 | yuexi-4:1692:河池州
+628,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十四日,https://www.xuxiake.wiki/chapters/yuexi-4#d-151,yuexi-4:1707:南丹
+629,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十五日,https://www.xuxiake.wiki/chapters/yuexi-4#d-152,yuexi-4:1738:芒场 | yuexi-4:1740:南丹 | yuexi-4:1743:芒场
+630,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十六日,https://www.xuxiake.wiki/chapters/yuexi-4#d-153,
+631,yuexi-4,粤西游日记四,粤西游日记,1638,戊寅(1638) 三月 二十七日,https://www.xuxiake.wiki/chapters/yuexi-4#d-154,yuexi-4:1824:南丹
+632,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 三月 二十七日,https://www.xuxiake.wiki/chapters/qian-1#d-0,
+633,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 三月 二十八日,https://www.xuxiake.wiki/chapters/qian-1#d-4,qian-1:63:都匀 | qian-1:84:南丹 | qian-1:98:荔波 | qian-1:98:上司
+634,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 三月 二十九日,https://www.xuxiake.wiki/chapters/qian-1#d-7,qian-1:106:独山州 | qian-1:106:上司 | qian-1:117:独山州 | qian-1:118:荔波 | qian-1:130:独山州
+635,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 三月 三十日,https://www.xuxiake.wiki/chapters/qian-1#d-9,qian-1:146:荔波 | qian-1:146:罗城 | qian-1:166:独山州
+636,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初一日,https://www.xuxiake.wiki/chapters/qian-1#d-10,qian-1:206:兴安 | qian-1:206:包阳 | qian-1:224:都匀郡城
+637,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初二日,https://www.xuxiake.wiki/chapters/qian-1#d-11,
+638,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初三日,https://www.xuxiake.wiki/chapters/qian-1#d-15,qian-1:250:都匀
+639,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初四日,https://www.xuxiake.wiki/chapters/qian-1#d-16,
+640,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初五日,https://www.xuxiake.wiki/chapters/qian-1#d-17,
+641,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初六日,https://www.xuxiake.wiki/chapters/qian-1#d-18,
+642,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初七日,https://www.xuxiake.wiki/chapters/qian-1#d-19,
+643,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初八日,https://www.xuxiake.wiki/chapters/qian-1#d-20,qian-1:258:贵州
+644,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初九日,https://www.xuxiake.wiki/chapters/qian-1#d-21,
+645,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 初十日,https://www.xuxiake.wiki/chapters/qian-1#d-22,qian-1:260:龙里
+646,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十一日,https://www.xuxiake.wiki/chapters/qian-1#d-23,qian-1:262:贵州
+647,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十二日,https://www.xuxiake.wiki/chapters/qian-1#d-24,
+648,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十三日,https://www.xuxiake.wiki/chapters/qian-1#d-25,
+649,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十四日,https://www.xuxiake.wiki/chapters/qian-1#d-26,qian-1:288:泗城 | qian-1:288:定番州 | qian-1:292:广顺州 | qian-1:293:定番州 | qian-1:293:广顺州 | qian-1:293:龙里
+650,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十五日,https://www.xuxiake.wiki/chapters/qian-1#d-28,qian-1:296:青崖 | qian-1:310:定番州 | qian-1:310:青崖 | qian-1:313:广顺 | qian-1:314:定番州 | qian-1:314:广顺州
+651,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十六日,https://www.xuxiake.wiki/chapters/qian-1#d-30,qian-1:364:龙里
+652,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十七日,https://www.xuxiake.wiki/chapters/qian-1#d-31,qian-1:382:青崖 | qian-1:384:定番州 | qian-1:384:青崖 | qian-1:384:广顺 | qian-1:387:青崖 | qian-1:388:定番州 | qian-1:391:泗城 | qian-1:391:龙里 | qian-1:393:独山州 | qian-1:393:兴安 | qian-1:393:龙里 | qian-1:393:广顺 | qian-1:394:贵州
+653,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十八日,https://www.xuxiake.wiki/chapters/qian-1#d-39,qian-1:399:广顺州 | qian-1:400:普定 | qian-1:400:广顺 | qian-1:400:安顺 | qian-1:401:普安 | qian-1:401:平坝 | qian-1:402:普安 | qian-1:410:广顺州 | qian-1:432:平坝 | qian-1:457:省城
+654,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 十九日,https://www.xuxiake.wiki/chapters/qian-1#d-44,qian-1:482:靖州 | qian-1:483:庆远 | qian-1:495:贵州 | qian-1:499:平坝
+655,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 二十日,https://www.xuxiake.wiki/chapters/qian-1#d-49,qian-1:579:普定
+656,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 二十一日,https://www.xuxiake.wiki/chapters/qian-1#d-50,qian-1:598:安顺
+657,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 二十二日,https://www.xuxiake.wiki/chapters/qian-1#d-54,
+658,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 二十三日,https://www.xuxiake.wiki/chapters/qian-1#d-55,
+659,qian-1,黔游日记一,黔游日记,1638,戊寅(1638) 四月 二十四日,https://www.xuxiake.wiki/chapters/qian-1#d-57,qian-1:711:查城 | qian-1:716:独山州 | qian-1:716:都匀 | qian-1:719:查城 | qian-1:721:田州 | qian-1:721:普安 | qian-1:721:广西 | qian-1:722:普安 | qian-1:722:广西 | qian-1:722:安隆 | qian-1:723:查城
+660,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 四月 二十五日,https://www.xuxiake.wiki/chapters/qian-2#d-0,qian-2:13:阿迷 | qian-2:41:丽江
+661,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 四月 二十六日,https://www.xuxiake.wiki/chapters/qian-2#d-4,
+662,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 四月 二十七日,https://www.xuxiake.wiki/chapters/qian-2#d-5,qian-2:175:普安
+663,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 四月 二十九日,https://www.xuxiake.wiki/chapters/qian-2#d-10,qian-2:232:黄草坝 | qian-2:238:普安城
+664,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初一日,https://www.xuxiake.wiki/chapters/qian-2#d-19,qian-2:274:普安 | qian-2:282:黄草坝
+665,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初二日,https://www.xuxiake.wiki/chapters/qian-2#d-22,qian-2:328:普安城 | qian-2:333:黄草坝 | qian-2:333:泗城
+666,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初三日,https://www.xuxiake.wiki/chapters/qian-2#d-23,qian-2:378:北门
+667,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初四日,https://www.xuxiake.wiki/chapters/qian-2#d-24,
+668,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初五日,https://www.xuxiake.wiki/chapters/qian-2#d-25,
+669,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初六日,https://www.xuxiake.wiki/chapters/qian-2#d-27,
+670,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初七日,https://www.xuxiake.wiki/chapters/qian-2#d-28,
+671,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初八日,https://www.xuxiake.wiki/chapters/qian-2#d-29,
+672,qian-2,黔游日记二,黔游日记,1638,戊寅(1638) 五月 初九日,https://www.xuxiake.wiki/chapters/qian-2#d-30,qian-2:398:普安 | qian-2:434:火烧铺
+673,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 初七日,https://www.xuxiake.wiki/chapters/dian-2#d-0,
+674,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 初八日,https://www.xuxiake.wiki/chapters/dian-2#d-1,
+675,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 初九日,https://www.xuxiake.wiki/chapters/dian-2#d-2,
+676,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 初十日,https://www.xuxiake.wiki/chapters/dian-2#d-3,dian-2:8:广西府
+677,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十一日,https://www.xuxiake.wiki/chapters/dian-2#d-8,
+678,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十二日,https://www.xuxiake.wiki/chapters/dian-2#d-9,dian-2:46:弥勒 | dian-2:47:黄草坝 | dian-2:47:罗平 | dian-2:48:田州 | dian-2:48:广南 | dian-2:49:黄草坝 | dian-2:51:广西府 | dian-2:56:弥勒州
+679,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十三日,https://www.xuxiake.wiki/chapters/dian-2#d-15,dian-2:62:临安 | dian-2:63:石屏州 | dian-2:64:临安 | dian-2:64:阿迷 | dian-2:65:弥勒 | dian-2:66:广西府
+680,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十四日,https://www.xuxiake.wiki/chapters/dian-2#d-17,
+681,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十五日,https://www.xuxiake.wiki/chapters/dian-2#d-18,
+682,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十六日,https://www.xuxiake.wiki/chapters/dian-2#d-20,dian-2:100:师宗 | dian-2:114:路南 | dian-2:121:师宗
+683,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十七日,https://www.xuxiake.wiki/chapters/dian-2#d-23,dian-2:176:罗平 | dian-2:179:师宗 | dian-2:179:罗平 | dian-2:181:师宗 | dian-2:182:罗平
+684,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十八日,https://www.xuxiake.wiki/chapters/dian-2#d-24,dian-2:219:师宗 | dian-2:243:罗平 | dian-2:249:道州 | dian-2:259:罗平 | dian-2:268:田州 | dian-2:268:师宗 | dian-2:268:广西府 | dian-2:271:罗平 | dian-2:272:师宗 | dian-2:276:罗平 | dian-2:281:师宗 | dian-2:293:黄草坝 | dian-2:293:师宗 | dian-2:293:罗平 | dian-2:293:桃源 | dian-2:293:陆凉 | dian-2:294:罗平 | dian-2:294:广西府
+685,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 十九日,https://www.xuxiake.wiki/chapters/dian-2#d-33,
+686,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十日,https://www.xuxiake.wiki/chapters/dian-2#d-34,
+687,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十一日,https://www.xuxiake.wiki/chapters/dian-2#d-35,
+688,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十二日,https://www.xuxiake.wiki/chapters/dian-2#d-36,
+689,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十三日,https://www.xuxiake.wiki/chapters/dian-2#d-37,
+690,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十四日,https://www.xuxiake.wiki/chapters/dian-2#d-38,dian-2:388:啰平 | dian-2:398:师宗 | dian-2:398:陆凉 | dian-2:399:罗平 | dian-2:399:普安 | dian-2:412:黄草坝 | dian-2:412:广南
+691,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十五日,https://www.xuxiake.wiki/chapters/dian-2#d-40,dian-2:417:普安 | dian-2:417:广南 | dian-2:431:黄草坝
+692,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十六日,https://www.xuxiake.wiki/chapters/dian-2#d-41,
+693,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十七日,https://www.xuxiake.wiki/chapters/dian-2#d-42,
+694,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十八日,https://www.xuxiake.wiki/chapters/dian-2#d-43,dian-2:502:广西 | dian-2:502:云南 | dian-2:502:江底 | dian-2:502:广南府 | dian-2:502:罗平州 | dian-2:503:普安 | dian-2:505:田州 | dian-2:505:黄草坝 | dian-2:506:泗城 | dian-2:506:广南 | dian-2:506:安隆 | dian-2:509:泗城 | dian-2:509:迁江 | dian-2:510:泗城 | dian-2:512:富州 | dian-2:512:广南 | dian-2:513:田州 | dian-2:514:广南 | dian-2:517:广西 | dian-2:517:云南 | dian-2:518:临安府 | dian-2:518:阿迷州 | dian-2:519:归顺 | dian-2:519:南宁 | dian-2:519:下雷 | dian-2:519:广西 | dian-2:520:归顺 | dian-2:521:广西 | dian-2:521:庆远 | dian-2:521:独山州 | dian-2:523:南宁 | dian-2:523:田州 | dian-2:523:黄草坝 | dian-2:523:普安 | dian-2:524:田州 | dian-2:527:归顺 | dian-2:527:田州 | dian-2:527:富州 | dian-2:527:广南 | dian-2:531:黄草坝 | dian-2:531:泗城 | dian-2:531:安隆 | dian-2:536:黄草坝 | dian-2:536:广西 | dian-2:536:罗平州 | dian-2:538:广西 | dian-2:538:澂江府 | dian-2:539:广西 | dian-2:539:临安府 | dian-2:540:石屏 | dian-2:540:通海 | dian-2:541:师宗 | dian-2:541:江川 | dian-2:542:黄草坝 | dian-2:542:安隆 | dian-2:548:师宗 | dian-2:548:阿迷 | dian-2:548:江底 | dian-2:548:啰平 | dian-2:548:通海 | dian-2:549:江底
+695,dian-2,滇游日记二,滇游日记,1638,戊寅(1638) 八月 二十九日,https://www.xuxiake.wiki/chapters/dian-2#d-55,dian-2:561:富州 | dian-2:561:杨林 | dian-2:562:庆远 | dian-2:562:重庆 | dian-2:594:归顺 | dian-2:594:黄草坝 | dian-2:594:普安 | dian-2:617:黄草坝
+696,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初一日,https://www.xuxiake.wiki/chapters/dian-3#d-0,
+697,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初二日,https://www.xuxiake.wiki/chapters/dian-3#d-1,dian-3:22:江底 | dian-3:28:黄草坝
+698,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初三日,https://www.xuxiake.wiki/chapters/dian-3#d-6,dian-3:51:江底
+699,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初四日,https://www.xuxiake.wiki/chapters/dian-3#d-8,
+700,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初五日,https://www.xuxiake.wiki/chapters/dian-3#d-9,dian-3:128:罗平
+701,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初六日,https://www.xuxiake.wiki/chapters/dian-3#d-10,dian-3:208:陆凉 | dian-3:215:罗平 | dian-3:215:陆凉 | dian-3:225:越州 | dian-3:226:师宗 | dian-3:226:陆凉 | dian-3:226:弥勒 | dian-3:226:路南 | dian-3:243:曲靖 | dian-3:243:越州 | dian-3:264:曲靖 | dian-3:267:越州 | dian-3:289:曲靖 | dian-3:289:炎方 | dian-3:290:曲靖 | dian-3:290:越州 | dian-3:298:曲靖 | dian-3:298:越州
+702,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初八日,https://www.xuxiake.wiki/chapters/dian-3#d-16,dian-3:306:弥勒 | dian-3:309:曲靖 | dian-3:309:南城 | dian-3:323:沾益州
+703,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初九日,https://www.xuxiake.wiki/chapters/dian-3#d-18,
+704,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 初十日,https://www.xuxiake.wiki/chapters/dian-3#d-19,
+705,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十一日,https://www.xuxiake.wiki/chapters/dian-3#d-20,dian-3:335:寻甸
+706,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十二日,https://www.xuxiake.wiki/chapters/dian-3#d-21,dian-3:345:曲靖 | dian-3:348:沾益州 | dian-3:348:宜良 | dian-3:348:炎方 | dian-3:349:浔州 | dian-3:349:火烧铺 | dian-3:350:曲靖 | dian-3:351:寻甸 | dian-3:352:曲靖 | dian-3:352:炎方 | dian-3:358:曲靖 | dian-3:388:姚安 | dian-3:400:曲靖 | dian-3:400:马龙
+707,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十四日,https://www.xuxiake.wiki/chapters/dian-3#d-25,dian-3:408:曲靖 | dian-3:408:马龙 | dian-3:410:河南 | dian-3:413:曲靖 | dian-3:413:靖州 | dian-3:414:沾益州 | dian-3:418:沾益 | dian-3:437:寻甸 | dian-3:437:马龙 | dian-3:442:寻甸
+708,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十五日,https://www.xuxiake.wiki/chapters/dian-3#d-32,dian-3:455:曲靖 | dian-3:455:沾益 | dian-3:455:炎方 | dian-3:458:丽江 | dian-3:458:嵩明
+709,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十六日,https://www.xuxiake.wiki/chapters/dian-3#d-33,
+710,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十七日,https://www.xuxiake.wiki/chapters/dian-3#d-34,
+711,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十八日,https://www.xuxiake.wiki/chapters/dian-3#d-35,
+712,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 十九日,https://www.xuxiake.wiki/chapters/dian-3#d-36,
+713,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十日,https://www.xuxiake.wiki/chapters/dian-3#d-37,
+714,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十一日,https://www.xuxiake.wiki/chapters/dian-3#d-38,
+715,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十二日,https://www.xuxiake.wiki/chapters/dian-3#d-39,dian-3:492:寻甸 | dian-3:492:东川 | dian-3:516:桃源 | dian-3:535:平彞 | dian-3:536:南宁 | dian-3:536:寻甸 | dian-3:536:马龙 | dian-3:536:平彞 | dian-3:537:南宁 | dian-3:537:寻甸 | dian-3:537:曲靖 | dian-3:537:马龙 | dian-3:537:平彞
+716,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十三日,https://www.xuxiake.wiki/chapters/dian-3#d-40,dian-3:560:路南 | dian-3:567:寻甸 | dian-3:567:平彞 | dian-3:575:寻甸 | dian-3:575:平彞 | dian-3:587:寻甸 | dian-3:587:东川 | dian-3:590:寻甸 | dian-3:591:马龙 | dian-3:591:嵩明 | dian-3:591:东川 | dian-3:592:杨林 | dian-3:592:马龙 | dian-3:599:杨林 | dian-3:599:马龙 | dian-3:607:沾益 | dian-3:607:东川 | dian-3:608:沾益 | dian-3:624:杨林 | dian-3:637:寻甸 | dian-3:640:杨林 | dian-3:640:马龙 | dian-3:640:武定 | dian-3:642:寻甸 | dian-3:646:马龙 | dian-3:646:东川 | dian-3:646:元谋 | dian-3:646:河口
+717,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十四日,https://www.xuxiake.wiki/chapters/dian-3#d-46,
+718,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十五日,https://www.xuxiake.wiki/chapters/dian-3#d-47,dian-3:690:杨林 | dian-3:691:羊街子 | dian-3:693:寻甸 | dian-3:693:武定 | dian-3:695:羊街子 | dian-3:696:牛街子
+719,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十六日,https://www.xuxiake.wiki/chapters/dian-3#d-49,dian-3:708:寻甸 | dian-3:708:云南 | dian-3:709:寻甸 | dian-3:709:嵩明
+720,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十七日,https://www.xuxiake.wiki/chapters/dian-3#d-51,
+721,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十八日,https://www.xuxiake.wiki/chapters/dian-3#d-52,dian-3:746:杨林 | dian-3:751:嵩明 | dian-3:754:寻甸 | dian-3:754:邵甸 | dian-3:754:嵩明 | dian-3:755:寻甸 | dian-3:755:富民 | dian-3:755:昆明 | dian-3:756:嵩明 | dian-3:757:杨林 | dian-3:757:邵甸 | dian-3:758:杨林 | dian-3:782:邵甸 | dian-3:783:杨林 | dian-3:783:邵甸
+722,dian-3,滇游日记三,滇游日记,1638,戊寅(1638) 九月 二十九日,https://www.xuxiake.wiki/chapters/dian-3#d-57,dian-3:814:杨林 | dian-3:827:邵甸 | dian-3:834:杨林 | dian-3:834:邵甸 | dian-3:834:宜良 | dian-3:834:澂江府 | dian-3:843:邵甸 | dian-3:853:嵩明州 | dian-3:855:富民县 | dian-3:855:甸尾 | dian-3:856:嵩明 | dian-3:856:昆明 | dian-3:856:甸尾 | dian-3:870:邵甸 | dian-3:879:阿迷 | dian-3:879:昆明
+723,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 初二日,https://www.xuxiake.wiki/chapters/dian-4#d-1,
+724,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 初三日,https://www.xuxiake.wiki/chapters/dian-4#d-2,
+725,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 初四日,https://www.xuxiake.wiki/chapters/dian-4#d-3,
+726,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 初八日,https://www.xuxiake.wiki/chapters/dian-4#d-5,
+727,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 初九日,https://www.xuxiake.wiki/chapters/dian-4#d-6,
+728,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 初十日,https://www.xuxiake.wiki/chapters/dian-4#d-7,
+729,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一日,https://www.xuxiake.wiki/chapters/dian-4#d-8,
+730,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十二日,https://www.xuxiake.wiki/chapters/dian-4#d-9,
+731,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十三日,https://www.xuxiake.wiki/chapters/dian-4#d-10,
+732,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十四日,https://www.xuxiake.wiki/chapters/dian-4#d-11,
+733,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十五日,https://www.xuxiake.wiki/chapters/dian-4#d-12,
+734,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十六日,https://www.xuxiake.wiki/chapters/dian-4#d-13,
+735,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十九日,https://www.xuxiake.wiki/chapters/dian-4#d-15,
+736,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十日,https://www.xuxiake.wiki/chapters/dian-4#d-16,
+737,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十二日,https://www.xuxiake.wiki/chapters/dian-4#d-17,
+738,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十三日,https://www.xuxiake.wiki/chapters/dian-4#d-18,
+739,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十四日,https://www.xuxiake.wiki/chapters/dian-4#d-22,
+740,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十五日,https://www.xuxiake.wiki/chapters/dian-4#d-25,
+741,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十六日,https://www.xuxiake.wiki/chapters/dian-4#d-29,
+742,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十七日,https://www.xuxiake.wiki/chapters/dian-4#d-35,
+743,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十八日,https://www.xuxiake.wiki/chapters/dian-4#d-37,
+744,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 二十九日,https://www.xuxiake.wiki/chapters/dian-4#d-38,
+745,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初一日,https://www.xuxiake.wiki/chapters/dian-4#d-39,
+746,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初二日,https://www.xuxiake.wiki/chapters/dian-4#d-40,
+747,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初三日,https://www.xuxiake.wiki/chapters/dian-4#d-41,dian-4:618:寻甸府
+748,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初四日,https://www.xuxiake.wiki/chapters/dian-4#d-42,dian-4:630:晋宁
+749,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初五日,https://www.xuxiake.wiki/chapters/dian-4#d-43,dian-4:637:永昌 | dian-4:637:腾越 | dian-4:638:宾川 | dian-4:640:晋宁
+750,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初六日,https://www.xuxiake.wiki/chapters/dian-4#d-44,
+751,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初七日,https://www.xuxiake.wiki/chapters/dian-4#d-45,dian-4:661:宾川 | dian-4:665:富民 | dian-4:689:晋宁
+752,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初八日,https://www.xuxiake.wiki/chapters/dian-4#d-47,dian-4:790:富民 | dian-4:793:武定 | dian-4:798:沙朗 | dian-4:815:富民 | dian-4:822:沙朗 | dian-4:823:昆明 | dian-4:830:富民 | dian-4:832:沙朗 | dian-4:861:富民 | dian-4:864:沙朗 | dian-4:906:富民 | dian-4:906:昆明
+753,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 初十日,https://www.xuxiake.wiki/chapters/dian-4#d-53,dian-4:922:桥头 | dian-4:923:富民县 | dian-4:937:安宁 | dian-4:965:桥头 | dian-4:966:富民县 | dian-4:967:武定
+754,dian-4,滇游日记四,滇游日记,1638,戊寅(1638) 十一月 十一日,https://www.xuxiake.wiki/chapters/dian-4#d-56,
+755,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初一日,https://www.xuxiake.wiki/chapters/dian-5#d-0,dian-5:2:姚安府
+756,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初二日,https://www.xuxiake.wiki/chapters/dian-5#d-1,
+757,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初五日,https://www.xuxiake.wiki/chapters/dian-5#d-2,dian-5:7:大姚 | dian-5:7:马街 | dian-5:9:元谋县 | dian-5:9:黄瓜园 | dian-5:11:马街 | dian-5:12:元谋县 | dian-5:13:大姚县 | dian-5:14:嵩明州 | dian-5:18:姚安府 | dian-5:21:黄瓜园 | dian-5:28:大姚县 | dian-5:31:丽江
+758,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初六日,https://www.xuxiake.wiki/chapters/dian-5#d-5,dian-5:70:武定 | dian-5:70:大姚 | dian-5:70:元谋 | dian-5:70:姚安 | dian-5:71:元谋
+759,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初七日,https://www.xuxiake.wiki/chapters/dian-5#d-6,
+760,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初八日,https://www.xuxiake.wiki/chapters/dian-5#d-8,
+761,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初九日,https://www.xuxiake.wiki/chapters/dian-5#d-9,dian-5:158:大姚
+762,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 初十日,https://www.xuxiake.wiki/chapters/dian-5#d-10,dian-5:167:姚安 | dian-5:171:姚安府
+763,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十一日,https://www.xuxiake.wiki/chapters/dian-5#d-11,
+764,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十二日,https://www.xuxiake.wiki/chapters/dian-5#d-12,
+765,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十三日,https://www.xuxiake.wiki/chapters/dian-5#d-13,dian-5:230:镇南州
+766,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十四日,https://www.xuxiake.wiki/chapters/dian-5#d-14,dian-5:242:大姚
+767,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十五日,https://www.xuxiake.wiki/chapters/dian-5#d-15,dian-5:287:普淜 | dian-5:299:云南
+768,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十八日,https://www.xuxiake.wiki/chapters/dian-5#d-19,
+769,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 十九日,https://www.xuxiake.wiki/chapters/dian-5#d-20,
+770,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十日,https://www.xuxiake.wiki/chapters/dian-5#d-21,
+771,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十一日,https://www.xuxiake.wiki/chapters/dian-5#d-22,dian-5:362:宾居 | dian-5:371:牛井街
+772,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十二日,https://www.xuxiake.wiki/chapters/dian-5#d-23,dian-5:381:牛井 | dian-5:381:牛井街 | dian-5:382:牛井
+773,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十三日,https://www.xuxiake.wiki/chapters/dian-5#d-25,
+774,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十四日,https://www.xuxiake.wiki/chapters/dian-5#d-26,
+775,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十五日,https://www.xuxiake.wiki/chapters/dian-5#d-27,
+776,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十六日,https://www.xuxiake.wiki/chapters/dian-5#d-30,
+777,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十七日,https://www.xuxiake.wiki/chapters/dian-5#d-31,dian-5:540:宾川 | dian-5:540:邓川 | dian-5:541:北胜 | dian-5:543:丽江 | dian-5:544:鹤庆 | dian-5:558:丽江府 | dian-5:558:云南县
+778,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十八日,https://www.xuxiake.wiki/chapters/dian-5#d-34,
+779,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 二十九日,https://www.xuxiake.wiki/chapters/dian-5#d-39,
+780,dian-5,滇游日记五,滇游日记,1638,戊寅(1638) 十二月 三十日,https://www.xuxiake.wiki/chapters/dian-5#d-40,
+781,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初一日,https://www.xuxiake.wiki/chapters/dian-6#d-0,
+782,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初二日,https://www.xuxiake.wiki/chapters/dian-6#d-2,
+783,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初三日,https://www.xuxiake.wiki/chapters/dian-6#d-5,
+784,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初四日,https://www.xuxiake.wiki/chapters/dian-6#d-8,
+785,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初五日,https://www.xuxiake.wiki/chapters/dian-6#d-10,
+786,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初六日,https://www.xuxiake.wiki/chapters/dian-6#d-11,
+787,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初七日,https://www.xuxiake.wiki/chapters/dian-6#d-12,
+788,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初八日,https://www.xuxiake.wiki/chapters/dian-6#d-13,
+789,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初九日,https://www.xuxiake.wiki/chapters/dian-6#d-16,
+790,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 初十日,https://www.xuxiake.wiki/chapters/dian-6#d-19,dian-6:245:丽江 | dian-6:283:邓川州
+791,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十一日,https://www.xuxiake.wiki/chapters/dian-6#d-23,
+792,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十二日,https://www.xuxiake.wiki/chapters/dian-6#d-24,
+793,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十三日,https://www.xuxiake.wiki/chapters/dian-6#d-25,
+794,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十四日,https://www.xuxiake.wiki/chapters/dian-6#d-26,
+795,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十五日,https://www.xuxiake.wiki/chapters/dian-6#d-27,
+796,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十六日,https://www.xuxiake.wiki/chapters/dian-6#d-28,
+797,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十七日,https://www.xuxiake.wiki/chapters/dian-6#d-29,
+798,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十八日,https://www.xuxiake.wiki/chapters/dian-6#d-30,dian-6:382:赵州
+799,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 十九日,https://www.xuxiake.wiki/chapters/dian-6#d-31,
+800,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十日,https://www.xuxiake.wiki/chapters/dian-6#d-34,
+801,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十一日,https://www.xuxiake.wiki/chapters/dian-6#d-36,
+802,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十二日,https://www.xuxiake.wiki/chapters/dian-6#d-37,dian-6:463:丽江 | dian-6:463:邓川州 | dian-6:478:大理 | dian-6:494:鹤庆 | dian-6:494:邓川
+803,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十三日,https://www.xuxiake.wiki/chapters/dian-6#d-39,dian-6:499:鹤庆 | dian-6:499:北衙 | dian-6:577:鹤庆
+804,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十四日,https://www.xuxiake.wiki/chapters/dian-6#d-44,
+805,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十五日,https://www.xuxiake.wiki/chapters/dian-6#d-46,dian-6:664:丽江 | dian-6:664:鹤庆 | dian-6:671:丽江
+806,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十六日,https://www.xuxiake.wiki/chapters/dian-6#d-49,
+807,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十七日,https://www.xuxiake.wiki/chapters/dian-6#d-50,
+808,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十八日,https://www.xuxiake.wiki/chapters/dian-6#d-51,
+809,dian-6,滇游日记六,滇游日记,1639,己卯(1639) 正月 二十九日,https://www.xuxiake.wiki/chapters/dian-6#d-52,
+810,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初一日,https://www.xuxiake.wiki/chapters/dian-7#d-0,
+811,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初二日,https://www.xuxiake.wiki/chapters/dian-7#d-1,
+812,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初三日,https://www.xuxiake.wiki/chapters/dian-7#d-2,
+813,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初四日,https://www.xuxiake.wiki/chapters/dian-7#d-3,
+814,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初五日,https://www.xuxiake.wiki/chapters/dian-7#d-4,
+815,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初六日,https://www.xuxiake.wiki/chapters/dian-7#d-5,
+816,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初八日,https://www.xuxiake.wiki/chapters/dian-7#d-7,
+817,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初九日,https://www.xuxiake.wiki/chapters/dian-7#d-9,dian-7:124:丽郡
+818,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 初十日,https://www.xuxiake.wiki/chapters/dian-7#d-10,dian-7:143:鹤庆
+819,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十一日,https://www.xuxiake.wiki/chapters/dian-7#d-12,dian-7:226:丽江 | dian-7:226:鹤庆 | dian-7:227:丽江 | dian-7:227:鹤庆
+820,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十二日,https://www.xuxiake.wiki/chapters/dian-7#d-14,dian-7:320:北门
+821,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十三日,https://www.xuxiake.wiki/chapters/dian-7#d-19,
+822,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十四日,https://www.xuxiake.wiki/chapters/dian-7#d-22,dian-7:404:剑川州 | dian-7:422:丽江 | dian-7:422:鹤庆 | dian-7:422:浪穹 | dian-7:435:金华
+823,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十五日,https://www.xuxiake.wiki/chapters/dian-7#d-27,dian-7:551:鹤庆 | dian-7:551:大理
+824,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十七日,https://www.xuxiake.wiki/chapters/dian-7#d-31,dian-7:601:剑川州 | dian-7:606:永昌 | dian-7:606:云龙州 | dian-7:607:鹤庆 | dian-7:607:大理 | dian-7:607:浪穹
+825,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十八日,https://www.xuxiake.wiki/chapters/dian-7#d-34,dian-7:633:牛街子 | dian-7:635:鹤庆 | dian-7:635:浪穹 | dian-7:639:三营 | dian-7:645:大屯 | dian-7:660:浪穹
+826,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 十九日,https://www.xuxiake.wiki/chapters/dian-7#d-36,
+827,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 二十日,https://www.xuxiake.wiki/chapters/dian-7#d-37,
+828,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 二十一日,https://www.xuxiake.wiki/chapters/dian-7#d-38,
+829,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 二十二日,https://www.xuxiake.wiki/chapters/dian-7#d-39,
+830,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 二十三日,https://www.xuxiake.wiki/chapters/dian-7#d-40,dian-7:708:三营
+831,dian-7,滇游日记七,滇游日记,1639,己卯(1639) 二月 二十四日,https://www.xuxiake.wiki/chapters/dian-7#d-41,
+832,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初一日,https://www.xuxiake.wiki/chapters/dian-8#d-0,dian-8:2:凤羽 | dian-8:7:桃花源 | dian-8:9:凤羽
+833,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初二日,https://www.xuxiake.wiki/chapters/dian-8#d-1,
+834,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初三日,https://www.xuxiake.wiki/chapters/dian-8#d-2,dian-8:26:邓川州 | dian-8:31:茶陵
+835,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初四日,https://www.xuxiake.wiki/chapters/dian-8#d-3,dian-8:59:凤羽
+836,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初五日,https://www.xuxiake.wiki/chapters/dian-8#d-4,
+837,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初六日,https://www.xuxiake.wiki/chapters/dian-8#d-5,
+838,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初七日,https://www.xuxiake.wiki/chapters/dian-8#d-6,
+839,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初八日,https://www.xuxiake.wiki/chapters/dian-8#d-7,dian-8:74:浪穹
+840,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初九日,https://www.xuxiake.wiki/chapters/dian-8#d-8,dian-8:96:邓川 | dian-8:98:邓川州
+841,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 初十日,https://www.xuxiake.wiki/chapters/dian-8#d-9,dian-8:113:凤羽 | dian-8:122:邓川州 | dian-8:155:上关 | dian-8:155:下关 | dian-8:156:上关
+842,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十一日,https://www.xuxiake.wiki/chapters/dian-8#d-10,dian-8:163:凤羽 | dian-8:164:邓川 | dian-8:166:上关 | dian-8:175:三里城
+843,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十二日,https://www.xuxiake.wiki/chapters/dian-8#d-11,dian-8:215:郡城 | dian-8:266:大理
+844,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十三日,https://www.xuxiake.wiki/chapters/dian-8#d-12,dian-8:272:云南 | dian-8:298:大理
+845,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十四日,https://www.xuxiake.wiki/chapters/dian-8#d-13,
+846,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十五日,https://www.xuxiake.wiki/chapters/dian-8#d-14,
+847,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十六日,https://www.xuxiake.wiki/chapters/dian-8#d-15,
+848,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十七日,https://www.xuxiake.wiki/chapters/dian-8#d-16,dian-8:333:永昌
+849,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十八日,https://www.xuxiake.wiki/chapters/dian-8#d-17,
+850,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 十九日,https://www.xuxiake.wiki/chapters/dian-8#d-18,
+851,dian-8,滇游日记八,滇游日记,1639,己卯(1639) 三月 二十日,https://www.xuxiake.wiki/chapters/dian-8#d-19,dian-8:346:赵州
+852,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 初十日,https://www.xuxiake.wiki/chapters/dian-9#d-0,dian-9:48:蒲缥
+853,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十一日,https://www.xuxiake.wiki/chapters/dian-9#d-2,
+854,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十二日,https://www.xuxiake.wiki/chapters/dian-9#d-4,
+855,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十三日,https://www.xuxiake.wiki/chapters/dian-9#d-7,dian-9:177:芹菜塘 | dian-9:193:东街
+856,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十四日,https://www.xuxiake.wiki/chapters/dian-9#d-9,
+857,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十五日,https://www.xuxiake.wiki/chapters/dian-9#d-11,
+858,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十六日,https://www.xuxiake.wiki/chapters/dian-9#d-13,dian-9:217:陇川 | dian-9:218:永昌 | dian-9:230:陇川 | dian-9:230:神护 | dian-9:240:腾越 | dian-9:240:芒市 | dian-9:243:峨昌 | dian-9:245:腾越 | dian-9:245:峨昌 | dian-9:247:陇川 | dian-9:248:腾越 | dian-9:248:芒市 | dian-9:248:峨昌 | dian-9:255:芒市
+859,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十七日,https://www.xuxiake.wiki/chapters/dian-9#d-15,
+860,dian-9,滇游日记九,滇游日记,1639,己卯(1639) 四月 十八日,https://www.xuxiake.wiki/chapters/dian-9#d-17,dian-9:320:神护 | dian-9:376:腾越 | dian-9:376:重庆 | dian-9:382:陇川 | dian-9:416:固栋 | dian-9:500:滇滩 | dian-9:525:明光 | dian-9:532:滇滩 | dian-9:540:固栋 | dian-9:553:滇滩 | dian-9:559:固栋 | dian-9:560:滇滩 | dian-9:561:明光 | dian-9:573:滇滩 | dian-9:588:固栋 | dian-9:647:明光 | dian-9:680:桥头 | dian-9:698:芒市 | dian-9:715:固栋 | dian-9:770:腾越
+861,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初一日,https://www.xuxiake.wiki/chapters/dian-10#d-0,
+862,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初二日,https://www.xuxiake.wiki/chapters/dian-10#d-2,
+863,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初三日,https://www.xuxiake.wiki/chapters/dian-10#d-3,
+864,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初四日,https://www.xuxiake.wiki/chapters/dian-10#d-4,dian-10:26:绮罗 | dian-10:33:永安
+865,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初五日,https://www.xuxiake.wiki/chapters/dian-10#d-9,
+866,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初六日,https://www.xuxiake.wiki/chapters/dian-10#d-12,dian-10:109:南丹
+867,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初七日,https://www.xuxiake.wiki/chapters/dian-10#d-18,dian-10:149:腾越
+868,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初八日,https://www.xuxiake.wiki/chapters/dian-10#d-23,
+869,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初九日,https://www.xuxiake.wiki/chapters/dian-10#d-24,
+870,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 初十日,https://www.xuxiake.wiki/chapters/dian-10#d-25,
+871,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 十一日,https://www.xuxiake.wiki/chapters/dian-10#d-26,
+872,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 十二日,https://www.xuxiake.wiki/chapters/dian-10#d-27,
+873,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 十三日,https://www.xuxiake.wiki/chapters/dian-10#d-28,
+874,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 十九日,https://www.xuxiake.wiki/chapters/dian-10#d-30,dian-10:218:东街 | dian-10:236:芹菜塘
+875,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十日,https://www.xuxiake.wiki/chapters/dian-10#d-32,
+876,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十一日,https://www.xuxiake.wiki/chapters/dian-10#d-33,
+877,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十二日,https://www.xuxiake.wiki/chapters/dian-10#d-34,dian-10:307:蒲缥
+878,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十三日,https://www.xuxiake.wiki/chapters/dian-10#d-35,
+879,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十四日,https://www.xuxiake.wiki/chapters/dian-10#d-36,
+880,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十五日,https://www.xuxiake.wiki/chapters/dian-10#d-39,
+881,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十六日,https://www.xuxiake.wiki/chapters/dian-10#d-40,dian-10:388:丽江
+882,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十七日,https://www.xuxiake.wiki/chapters/dian-10#d-41,
+883,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十八日,https://www.xuxiake.wiki/chapters/dian-10#d-42,
+884,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 二十九日,https://www.xuxiake.wiki/chapters/dian-10#d-43,
+885,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 五月 三十日,https://www.xuxiake.wiki/chapters/dian-10#d-44,dian-10:419:永安
+886,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初一日,https://www.xuxiake.wiki/chapters/dian-10#d-47,
+887,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初二日,https://www.xuxiake.wiki/chapters/dian-10#d-48,dian-10:454:郡城 | dian-10:458:瓦渡
+888,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初三日,https://www.xuxiake.wiki/chapters/dian-10#d-50,dian-10:509:顺宁
+889,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初四日,https://www.xuxiake.wiki/chapters/dian-10#d-55,
+890,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初七日,https://www.xuxiake.wiki/chapters/dian-10#d-57,
+891,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初八日,https://www.xuxiake.wiki/chapters/dian-10#d-58,
+892,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初九日,https://www.xuxiake.wiki/chapters/dian-10#d-59,
+893,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 初十日,https://www.xuxiake.wiki/chapters/dian-10#d-62,
+894,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十一日,https://www.xuxiake.wiki/chapters/dian-10#d-63,
+895,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十二日,https://www.xuxiake.wiki/chapters/dian-10#d-64,
+896,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十三日,https://www.xuxiake.wiki/chapters/dian-10#d-65,
+897,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十四日,https://www.xuxiake.wiki/chapters/dian-10#d-68,dian-10:677:云龙州 | dian-10:704:瓦渡 | dian-10:714:腾越
+898,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十五日,https://www.xuxiake.wiki/chapters/dian-10#d-71,
+899,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十六日,https://www.xuxiake.wiki/chapters/dian-10#d-72,
+900,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十八日,https://www.xuxiake.wiki/chapters/dian-10#d-74,
+901,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 十九日,https://www.xuxiake.wiki/chapters/dian-10#d-75,
+902,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 二十日,https://www.xuxiake.wiki/chapters/dian-10#d-76,
+903,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 二十一日,https://www.xuxiake.wiki/chapters/dian-10#d-77,
+904,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 二十二日,https://www.xuxiake.wiki/chapters/dian-10#d-78,
+905,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 二十三日,https://www.xuxiake.wiki/chapters/dian-10#d-79,
+906,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 二十四日,https://www.xuxiake.wiki/chapters/dian-10#d-80,
+907,dian-10,滇游日记十,滇游日记,1639,己卯(1639) 六月 二十五日,https://www.xuxiake.wiki/chapters/dian-10#d-81,
+908,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初四日,https://www.xuxiake.wiki/chapters/dian-11#d-1,dian-11:6:南城
+909,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初五日,https://www.xuxiake.wiki/chapters/dian-11#d-4,dian-11:46:石甸
+910,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初六日,https://www.xuxiake.wiki/chapters/dian-11#d-17,
+911,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初七日,https://www.xuxiake.wiki/chapters/dian-11#d-37,dian-11:126:永昌 | dian-11:126:云南
+912,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初八日,https://www.xuxiake.wiki/chapters/dian-11#d-38,
+913,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初九日,https://www.xuxiake.wiki/chapters/dian-11#d-48,
+914,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 初十日,https://www.xuxiake.wiki/chapters/dian-11#d-66,dian-11:264:猛赖
+915,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十一日,https://www.xuxiake.wiki/chapters/dian-11#d-80,dian-11:303:麓川
+916,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十二日,https://www.xuxiake.wiki/chapters/dian-11#d-89,
+917,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十三日,https://www.xuxiake.wiki/chapters/dian-11#d-96,
+918,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十四日,https://www.xuxiake.wiki/chapters/dian-11#d-103,
+919,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十五日,https://www.xuxiake.wiki/chapters/dian-11#d-106,dian-11:460:石屏
+920,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十六日,https://www.xuxiake.wiki/chapters/dian-11#d-107,
+921,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十七日,https://www.xuxiake.wiki/chapters/dian-11#d-115,dian-11:494:郡城
+922,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十八日,https://www.xuxiake.wiki/chapters/dian-11#d-117,
+923,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 十九日,https://www.xuxiake.wiki/chapters/dian-11#d-120,
+924,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十日,https://www.xuxiake.wiki/chapters/dian-11#d-121,
+925,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十一日,https://www.xuxiake.wiki/chapters/dian-11#d-122,
+926,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十二日,https://www.xuxiake.wiki/chapters/dian-11#d-123,
+927,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十三日,https://www.xuxiake.wiki/chapters/dian-11#d-124,
+928,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十四日,https://www.xuxiake.wiki/chapters/dian-11#d-126,
+929,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十五日,https://www.xuxiake.wiki/chapters/dian-11#d-129,
+930,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十六日,https://www.xuxiake.wiki/chapters/dian-11#d-131,
+931,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十七日,https://www.xuxiake.wiki/chapters/dian-11#d-135,dian-11:546:顺宁
+932,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十八日,https://www.xuxiake.wiki/chapters/dian-11#d-136,
+933,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 二十九日,https://www.xuxiake.wiki/chapters/dian-11#d-137,dian-11:559:石甸
+934,dian-11,滇游日记十一,滇游日记,1639,己卯(1639) 七月 三十日,https://www.xuxiake.wiki/chapters/dian-11#d-140,dian-11:575:顺宁 | dian-11:626:鸡飞
+935,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初一日,https://www.xuxiake.wiki/chapters/dian-12#d-0,dian-12:1:石甸 | dian-12:2:永昌 | dian-12:4:顺宁 | dian-12:4:永昌 | dian-12:5:顺宁 | dian-12:5:永昌 | dian-12:7:姚关 | dian-12:9:永昌 | dian-12:18:顺宁 | dian-12:18:右甸 | dian-12:24:鸡飞 | dian-12:27:右甸 | dian-12:57:石甸 | dian-12:77:右甸 | dian-12:88:顺宁 | dian-12:88:永昌 | dian-12:88:右甸 | dian-12:89:鸡飞 | dian-12:91:顺宁
+936,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初二日,https://www.xuxiake.wiki/chapters/dian-12#d-20,
+937,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初三日,https://www.xuxiake.wiki/chapters/dian-12#d-21,
+938,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初四日,https://www.xuxiake.wiki/chapters/dian-12#d-23,dian-12:107:右甸
+939,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初五日,https://www.xuxiake.wiki/chapters/dian-12#d-27,dian-12:137:云州 | dian-12:143:顺宁 | dian-12:149:右甸 | dian-12:163:腾越 | dian-12:163:永平
+940,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初六日,https://www.xuxiake.wiki/chapters/dian-12#d-44,dian-12:168:顺宁
+941,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初七日,https://www.xuxiake.wiki/chapters/dian-12#d-45,dian-12:181:右甸 | dian-12:183:云州旧城 | dian-12:193:顺宁 | dian-12:193:永昌 | dian-12:193:鸡飞 | dian-12:208:右甸 | dian-12:210:顺宁 | dian-12:210:右甸 | dian-12:210:云州旧城 | dian-12:212:顺宁 | dian-12:216:云州 | dian-12:217:永昌 | dian-12:217:腾越 | dian-12:218:郡城 | dian-12:222:旧城
+942,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初八日,https://www.xuxiake.wiki/chapters/dian-12#d-57,dian-12:225:蒙化 | dian-12:225:云州 | dian-12:226:顺宁
+943,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初九日,https://www.xuxiake.wiki/chapters/dian-12#d-65,dian-12:260:旧城 | dian-12:306:云州 | dian-12:310:顺宁 | dian-12:311:云州 | dian-12:312:顺宁 | dian-12:313:蒙化 | dian-12:313:云州 | dian-12:313:景东 | dian-12:313:耿马 | dian-12:314:云州 | dian-12:314:景东 | dian-12:316:云州 | dian-12:316:旧城 | dian-12:316:耿马 | dian-12:317:云州
+944,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 初十日,https://www.xuxiake.wiki/chapters/dian-12#d-77,dian-12:323:旧城 | dian-12:328:顺宁 | dian-12:329:云州 | dian-12:329:旧城
+945,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十一日,https://www.xuxiake.wiki/chapters/dian-12#d-84,dian-12:356:顺宁
+946,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十二日,https://www.xuxiake.wiki/chapters/dian-12#d-89,dian-12:363:蒙化
+947,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十三日,https://www.xuxiake.wiki/chapters/dian-12#d-90,
+948,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十四日,https://www.xuxiake.wiki/chapters/dian-12#d-91,dian-12:369:永昌 | dian-12:371:顺宁 | dian-12:372:永昌 | dian-12:372:蒙化 | dian-12:372:永平 | dian-12:376:顺宁 | dian-12:376:云州 | dian-12:377:腾越 | dian-12:389:顺宁 | dian-12:390:右甸 | dian-12:393:顺宁 | dian-12:396:永昌 | dian-12:396:蒙化 | dian-12:396:右甸 | dian-12:396:永平 | dian-12:398:云州 | dian-12:399:顺宁 | dian-12:399:蒙化 | dian-12:399:云州 | dian-12:399:景东 | dian-12:399:公郎
+949,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十五日,https://www.xuxiake.wiki/chapters/dian-12#d-111,
+950,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十六日,https://www.xuxiake.wiki/chapters/dian-12#d-120,dian-12:486:蒙化 | dian-12:499:公郎 | dian-12:510:顺宁 | dian-12:510:蒙化
+951,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十七日,https://www.xuxiake.wiki/chapters/dian-12#d-134,dian-12:538:下关 | dian-12:541:甸尾 | dian-12:542:蒙化 | dian-12:560:大理 | dian-12:561:蒙化 | dian-12:561:景东 | dian-12:562:蒙化 | dian-12:563:永昌 | dian-12:563:蒙化 | dian-12:563:景东 | dian-12:564:蒙化 | dian-12:565:顺宁 | dian-12:565:永昌 | dian-12:565:蒙化 | dian-12:565:临安 | dian-12:565:澂江 | dian-12:565:楚雄 | dian-12:567:寻甸 | dian-12:567:曲靖 | dian-12:567:大理 | dian-12:567:剑川 | dian-12:568:蒙化
+952,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十八日,https://www.xuxiake.wiki/chapters/dian-12#d-146,
+953,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 十九日,https://www.xuxiake.wiki/chapters/dian-12#d-148,dian-12:597:迷渡 | dian-12:608:蒙化 | dian-12:608:迷渡 | dian-12:608:景东 | dian-12:608:威远 | dian-12:613:迷渡 | dian-12:621:大理 | dian-12:625:迷渡 | dian-12:626:旧城 | dian-12:627:蒙化 | dian-12:627:云南县
+954,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 二十日,https://www.xuxiake.wiki/chapters/dian-12#d-155,dian-12:637:迷渡 | dian-12:643:鹤庆 | dian-12:670:宾川
+955,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 二十一日,https://www.xuxiake.wiki/chapters/dian-12#d-168,dian-12:689:宾居 | dian-12:698:大理 | dian-12:698:宾居 | dian-12:700:宾川 | dian-12:711:宾居
+956,dian-12,滇游日记十二,滇游日记,1639,己卯(1639) 八月 二十二日,https://www.xuxiake.wiki/chapters/dian-12#d-176,dian-12:719:宾川 | dian-12:719:牛井街
+957,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十三日,https://www.xuxiake.wiki/chapters/dian-13#d-0,
+958,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十四日,https://www.xuxiake.wiki/chapters/dian-13#d-1,
+959,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十五日,https://www.xuxiake.wiki/chapters/dian-13#d-2,dian-13:4:丽江
+960,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十六日,https://www.xuxiake.wiki/chapters/dian-13#d-5,
+961,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十七日,https://www.xuxiake.wiki/chapters/dian-13#d-6,
+962,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十八日,https://www.xuxiake.wiki/chapters/dian-13#d-8,
+963,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 八月 二十九日,https://www.xuxiake.wiki/chapters/dian-13#d-9,
+964,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初一日,https://www.xuxiake.wiki/chapters/dian-13#d-12,
+965,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初二日,https://www.xuxiake.wiki/chapters/dian-13#d-13,dian-13:29:丽江府
+966,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初三日,https://www.xuxiake.wiki/chapters/dian-13#d-15,
+967,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初五日,https://www.xuxiake.wiki/chapters/dian-13#d-16,
+968,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初六日,https://www.xuxiake.wiki/chapters/dian-13#d-17,dian-13:36:永昌 | dian-13:37:云南 | dian-13:38:片角
+969,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初八日,https://www.xuxiake.wiki/chapters/dian-13#d-19,
+970,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初九日,https://www.xuxiake.wiki/chapters/dian-13#d-20,dian-13:43:大理 | dian-13:44:丽江 | dian-13:51:片角
+971,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 初十日,https://www.xuxiake.wiki/chapters/dian-13#d-34,
+972,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 十一日,https://www.xuxiake.wiki/chapters/dian-13#d-38,dian-13:148:鹤庆
+973,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 十二日,https://www.xuxiake.wiki/chapters/dian-13#d-43,dian-13:180:永昌 | dian-13:190:昆阳 | dian-13:191:迷渡
+974,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 十三日,https://www.xuxiake.wiki/chapters/dian-13#d-51,
+975,dian-13,滇游日记十三,滇游日记,1639,己卯(1639) 九月 十四日,https://www.xuxiake.wiki/chapters/dian-13#d-62,

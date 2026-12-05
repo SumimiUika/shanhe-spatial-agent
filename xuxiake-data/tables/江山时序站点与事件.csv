@@ -1,0 +1,17 @@
+﻿记录ID,类别,原顺序,阶段,年份,原仓库月份,地点,今地,标题,经度,纬度,史料链接,仓库链接
+journey:xuxiake:1613,路线站点,1,早期名山游历,1613,,天台山,浙江天台,天台游记开篇,121.03,29.15,https://zh.wikisource.org/wiki/徐霞客遊記/遊天台山日記,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1029
+journey:xuxiake:1618,路线站点,2,早期名山游历,1618,,黄山,安徽黄山,再访黄山,118.17,30.13,https://zh.wikisource.org/zh-hant/徐霞客遊記/後遊黃山日記,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1030
+journey:xuxiake:1623,路线站点,3,早期名山游历,1623,,华山,陕西华阴,登华山,110.08,34.48,https://zh.wikisource.org/wiki/徐霞客遊記/遊太華山日記,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1031
+journey:xuxiake:1633,路线站点,4,早期名山游历,1633,,恒山,山西大同浑源,登北岳恒山,113.73,39.67,https://zh.wikisource.org/wiki/徐霞客遊記/遊恒山日記,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1032
+journey:xuxiake:1636,路线站点,5,万里遐征,1636,,江阴,江苏江阴,从江阴启程,120.28,31.92,https://zh.wikisource.org/zh-hans/徐霞客傳,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1033
+journey:xuxiake:1637,路线站点,6,万里遐征,1637,1,衡山,湖南衡阳南岳,考察南岳衡山,112.69,27.29,https://zh.wikisource.org/zh-hans/徐霞客傳,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1034
+journey:xuxiake:1637-2,路线站点,7,万里遐征,1637,5,桂林,广西桂林,考察桂林岩溶,110.29,25.27,https://zh.wikisource.org/wiki/徐霞客遊記/粵西遊日記一,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1035
+journey:xuxiake:1638,路线站点,8,万里遐征,1638,,安顺,贵州安顺,记录白水河瀑布,105.95,26.25,https://zh.wikisource.org/wiki/徐霞客遊記/黔遊日記一,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1036
+journey:xuxiake:1639,路线站点,9,万里遐征,1639,1,丽江,云南丽江,在丽江考察山川,100.23,26.87,https://zh.wikisource.org/wiki/徐霞客遊記/溯江紀源,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1037
+journey:xuxiake:1639-2,路线站点,10,万里遐征,1639,4,腾越,云南腾冲,考察腾越火山与热泉,98.49,25.02,https://zh.wikisource.org/wiki/徐霞客遊記/滇遊日記九,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1038
+journey:xuxiake:1640,路线站点,11,万里遐征,1640,,江阴,江苏江阴,回到江阴故乡,120.28,31.92,https://zh.wikisource.org/zh-hans/徐霞客傳,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L1039
+ming:1613,附加事件,,,1613,5,天台山,,天台游记开篇,121.1,29.25,,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L554
+ming:1618,附加事件,,,1618,9,黄山,,黄山再游,118.17,30.13,,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L555
+ming:1639,附加事件,,,1639,4,腾越（腾冲）,,抵达腾越,98.49,25.02,,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L556
+ming:1641,附加事件,,,1641,3,江阴,,在江阴病逝,120.28,31.92,,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L557
+ming:1639b,附加事件,,,1639,,丽江木府,,留驻丽江木府,100.23,26.87,https://zh.wikisource.org/wiki/徐霞客遊記/滇遊日記七,https://github.com/DeanChensj/jiangshan-map/blob/cdab98818826fd4306473e3ed7e4f5a773d87b00/js/lore_detail.js#L855

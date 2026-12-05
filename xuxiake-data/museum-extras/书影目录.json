@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "sourceUrl": "https://www.xuxiake.wiki/codicology",
+    "retrievedOn": "2026-12-04",
+    "recordCount": 4
+  },
+  "records": [
+    {
+      "title": "清钞本《徐霞客遊記》（国家图书馆藏）",
+      "localFile": "book-images/ncl-1707549.jpg",
+      "previewUrl": "https://www.xuxiake.wiki/codicology/ncl-1707549.jpg",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:NCL-001707549_%E5%BE%90%E9%9C%9E%E5%AE%A2%E9%81%8A%E8%A8%98.pdf",
+      "rights": "公有领域（源站标注）"
+    },
+    {
+      "title": "《徐霞客遊記》钞刊本（书影首页）",
+      "localFile": "book-images/ssid-11199730.jpg",
+      "previewUrl": "https://www.xuxiake.wiki/codicology/ssid-11199730.jpg",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:SSID-11199730_%E5%BE%90%E9%9C%9E%E5%AE%A2%E9%81%8A%E8%A8%98.pdf",
+      "rights": "公有领域（源站标注）"
+    },
+    {
+      "title": "清刊本《徐霞客遊記》上册（书影首页）",
+      "localFile": "book-images/ssid-13321002.jpg",
+      "previewUrl": "https://www.xuxiake.wiki/codicology/ssid-13321002.jpg",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:SSID-13321002_%E5%BE%90%E9%9C%9E%E5%AE%A2%E9%81%8A%E8%A8%98_%E4%B8%8A.pdf",
+      "rights": "公有领域（源站标注）"
+    },
+    {
+      "title": "徐霞客像",
+      "localFile": "book-images/xiake-portrait.png",
+      "previewUrl": "https://www.xuxiake.wiki/codicology/xiake-portrait.jpg",
+      "commonsUrl": "https://commons.wikimedia.org/wiki/File:Xu_Xiake.png",
+      "rights": "公有领域（源站标注）"
+    }
+  ]
+}

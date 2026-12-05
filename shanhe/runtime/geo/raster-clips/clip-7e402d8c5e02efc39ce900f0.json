@@ -1,0 +1,1 @@
+{"kind": "dem", "source_asset_id": "dali-dem", "bbox": [100.08, 25.65, 100.25, 25.78], "crs": "EPSG:4326", "width": 613, "height": 469, "valid_fraction": 1.0, "path": "raster-clips/clip-7e402d8c5e02efc39ce900f0.tif", "sha256": "f5e7aef18ab96fd7fb22ec47a4da1c6e645c5604061834d89274509d4ef5f9f7"}

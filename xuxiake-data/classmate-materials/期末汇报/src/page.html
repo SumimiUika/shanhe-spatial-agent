@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="一幅以史料为线索的徐霞客三十余年行旅互动地图。">
+<meta name="theme-color" content="#193932">
+<title>山河有迹｜徐霞客三十余年行走与考察</title>
+<style>/* INSERT CSS */</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-inner">
+    <div class="brand"><span class="seal" aria-hidden="true">霞<br>迹</span><span>山河档案 <small>FIELD NOTES ATLAS</small></span></div>
+    <button class="mast-link" id="open-sources" type="button">资料与制图说明 <span aria-hidden="true">↗</span></button>
+  </div>
+</header>
+<main class="shell">
+  <section class="hero" aria-labelledby="main-title">
+    <div>
+      <div class="eyebrow"><span></span>《地理AI前沿应用》课程作品</div>
+      <h1 id="main-title">山河有迹<span>。</span></h1>
+      <p>徐霞客三十余年行走与考察</p>
+    </div>
+    <div class="hero-period"><span>明末 · 行旅档案</span><strong>1607 <i>—</i> 1640</strong><small>从江南近游，到西南考察</small></div>
+  </section>
+  <section class="atlas" aria-label="徐霞客互动地图">
+    <div class="atlas-top">
+      <div><span class="indicator"></span><strong>行旅舆图</strong><span class="divider"></span><span id="map-phase">全卷总览</span></div>
+      <div class="atlas-actions">
+        <button id="lines-toggle" type="button" aria-pressed="true" title="显示或隐藏示意线">示意线</button>
+        <button id="evidence-toggle" type="button" aria-pressed="false" title="只保留有现存游记记载的地点">仅游记点</button>
+      </div>
+    </div>
+    <div class="atlas-grid">
+      <div class="map" id="map">
+        <svg id="map-svg" role="group" aria-label="行旅地点与示意路线；可使用下方时间轴筛选"><defs id="map-defs"></defs><g id="world"></g><g id="routes"></g><g id="pins"></g></svg>
+        <div class="compass" aria-hidden="true">北<svg width="26" height="34" viewBox="0 0 26 34"><path d="M13 1 23 30 13 24 3 30Z" fill="#faf6e9" stroke="#526255"/><path d="M13 1v23L3 30Z" fill="#526255"/></svg></div>
+        <div class="zoom" aria-label="地图视图控制">
+          <button type="button" id="zoom-in" aria-label="放大" title="放大">＋</button>
+          <button type="button" id="zoom-out" aria-label="缩小" title="缩小">−</button>
+          <button type="button" id="zoom-reset" aria-label="重置视图" title="重置视图">◎</button>
+        </div>
+        <ul class="map-key" aria-label="地图图例">
+          <li><i class="key-dot solid"></i>游记记载</li><li><i class="key-dot ring"></i>年谱／旁证</li><li><i class="key-dot diamond"></i>背景参照</li>
+          <li><i class="key-line"></i>阶段示意</li><li><i class="key-line dash"></i>方向概括</li>
+        </ul>
+        <div class="map-caption">现代自然底图 · 非历史疆界</div>
+      </div>
+      <div class="timeline" aria-label="行旅时间轴">
+      <div class="timeline-head">
+        <div><strong>行旅时间轴</strong><span>按阶段阅读 · 节点不按年间距排列</span></div>
+        <div class="playback">
+          <button id="prev" type="button" aria-label="上一阶段" title="上一阶段">‹</button>
+          <button id="play" type="button" aria-pressed="false">▶ 播放</button>
+          <button id="next" type="button" aria-label="下一阶段" title="下一阶段">›</button>
+        </div>
+      </div>
+        <div id="timeline-stops"></div>
+      </div>
+      <aside class="story" aria-label="行旅与史料">
+        <div id="story-body" aria-live="polite"></div>
+        <div id="story-list"></div>
+      </aside>
+    </div>
+  </section>
+  <footer class="footer"><span>山河有迹 / 课程专题地图</span><span>点位是现代阅读参照，连线不代表真实道路。</span></footer>
+</main>
+<dialog id="sources-dialog" aria-labelledby="sources-title">
+  <div class="dialog-top"><h2 id="sources-title">资料与制图说明</h2><form method="dialog"><button type="submit" aria-label="关闭资料">×</button></form></div>
+  <p>作品以参考专题的五章叙事为基础，将“名山复游”分成 1616、1628 两个时间入口，并保留 1625—1627 年守孝留白。初游太湖采用丁文江年谱的 1607 年；参考专题采用 1608 年作为开场。</p>
+  <p>点位按游记、年谱／旁证、背景参照分级。连线只概括选编节点之间的阶段或方向，不代表历史道路，不据此计算路程。底图只绘现代陆水，不绘行政边界。</p>
+  <p>参考《江山时序》人物行旅的时间轴、播放和资料联动设计；网页代码、地点表与绘图逻辑独立编写。资料链接需联网，主页面可完全离线运行。</p>
+  <ul id="source-list"></ul>
+</dialog>
+<noscript>请启用浏览器 JavaScript 以查看互动地图。</noscript>
+<script>/* INSERT BASEMAP */</script>
+<script>/* INSERT JOURNEY */</script>
+<script>/* INSERT APP */</script>
+</body>
+</html>

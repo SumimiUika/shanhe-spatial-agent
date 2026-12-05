@@ -1,0 +1,103 @@
+{
+  "model": "Qwen/Qwen3-VL-4B-Instruct",
+  "precision": "LLM.int8 language weights, BF16 vision, FP32 LoRA weights",
+  "gpu_budget_mib": 7552,
+  "target_only_logits": true,
+  "load_peak_reserved_mib": 6080,
+  "training_peak_reserved_mib": 7310,
+  "reload_peak_reserved_mib": 5330,
+  "smoke_samples": 3,
+  "steps": [
+    {
+      "step": 1,
+      "loss": 3.59946,
+      "tokens": 213,
+      "resized_for_stress": false,
+      "seconds": 1.39
+    },
+    {
+      "step": 2,
+      "loss": 4.13442,
+      "tokens": 218,
+      "resized_for_stress": false,
+      "seconds": 0.66
+    },
+    {
+      "step": 3,
+      "loss": 4.4021,
+      "tokens": 232,
+      "resized_for_stress": false,
+      "seconds": 0.63
+    },
+    {
+      "step": 4,
+      "loss": 3.0342,
+      "tokens": 213,
+      "resized_for_stress": false,
+      "seconds": 0.64
+    },
+    {
+      "step": 5,
+      "loss": 3.57436,
+      "tokens": 218,
+      "resized_for_stress": false,
+      "seconds": 0.64
+    },
+    {
+      "step": 6,
+      "loss": 3.75907,
+      "tokens": 232,
+      "resized_for_stress": false,
+      "seconds": 0.63
+    },
+    {
+      "step": 7,
+      "loss": 2.6002,
+      "tokens": 593,
+      "resized_for_stress": true,
+      "seconds": 1.14
+    },
+    {
+      "step": 8,
+      "loss": 3.09396,
+      "tokens": 614,
+      "resized_for_stress": true,
+      "seconds": 1.14
+    },
+    {
+      "step": 9,
+      "loss": 3.34327,
+      "tokens": 268,
+      "resized_for_stress": true,
+      "seconds": 0.69
+    },
+    {
+      "step": 10,
+      "loss": 2.15222,
+      "tokens": 593,
+      "resized_for_stress": true,
+      "seconds": 1.1
+    },
+    {
+      "step": 11,
+      "loss": 2.70477,
+      "tokens": 614,
+      "resized_for_stress": true,
+      "seconds": 1.15
+    },
+    {
+      "step": 12,
+      "loss": 3.04857,
+      "tokens": 268,
+      "resized_for_stress": true,
+      "seconds": 0.68
+    }
+  ],
+  "lora_weight_max_change": 0.0023696133866906166,
+  "trainable_parameters": 2949120,
+  "target_modules": 72,
+  "peak_allocated_mib": 7085,
+  "peak_reserved_mib": 7310,
+  "seconds": 31.8,
+  "reload_probe": "从图像确认：路缘旁的水体呈浑浊棕黄色，且水位明显高于正常状态，表明该区域可能因暴雨或上游泄洪而发生洪水。从图像无法确认：路缘本身是否被水淹没、水体是否为河流或人工渠、水体是否为洪水或潮汐所致，以及水体是否为自然水体或人工水体。"
+}

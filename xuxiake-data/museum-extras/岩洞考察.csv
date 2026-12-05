@@ -1,0 +1,862 @@
+﻿order,caveName,phaseId,placeMentionCount,orient,depth,water,features,chapterId,chapter,sourceSentenceUrl,placeUrl
+1,石门,mingshan,29,,,水瀑从石门泻下,,tiantai,游天台山日记,https://www.xuxiake.wiki/chapters/tiantai#s-36,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+2,石门,mingshan,29,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-145,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+3,石门,mingshan,29,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-150,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+4,石门,mingshan,29,,,,,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-10,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+5,石门,mingshan,29,,,,,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-12,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+6,石门,mingshan,29,,,,,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-19,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+7,石门,mingshan,29,,,,,tiantai,游天台山日记,https://www.xuxiake.wiki/chapters/tiantai#s-37,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+8,石门,mingshan,29,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-146,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+9,石门,mingshan,29,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-151,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%97%A8
+10,石洞,jiangyou,17,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1154,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+11,石洞,chu,17,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-100,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+12,石洞,chu,17,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-102,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+13,石洞,chu,17,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-105,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+14,石洞,qian,17,,,皆自石洞涌出,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-387,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+15,石洞,qian,17,,,自石洞出,,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-288,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+16,石洞,jiangyou,17,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1155,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+17,石洞,chu,17,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-101,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+18,石洞,chu,17,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-103,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B4%9E
+19,上岩,yuexi,12,门北向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1761,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+20,上岩,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1768,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+21,上岩,yuexi,12,西向,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1088,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+22,上岩,yuexi,12,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1089,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+23,上岩,yuexi,12,,,过上岩之前,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1098,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+24,上岩,yuexi,12,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1105,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+25,上岩,yuexi,12,,扩然崇宏,水潴其底,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1762,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+26,上岩,yuexi,12,其门东向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1769,https://www.xuxiake.wiki/places/%E4%B8%8A%E5%B2%A9
+27,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-473,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+28,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-780,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+29,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1396,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+30,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1401,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+31,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1418,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+32,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1420,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+33,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-474,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+34,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-781,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+35,栖霞,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1397,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E
+36,水帘洞,mingshan,12,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-124,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+37,水帘洞,mingshan,12,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-137,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+38,水帘洞,mingshan,12,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-145,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+39,水帘洞,jiangyou,12,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-102,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+40,水帘洞,jiangyou,12,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-148,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+41,水帘洞,jiangyou,12,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-153,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+42,水帘洞,mingshan,12,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-125,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+43,水帘洞,mingshan,12,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-138,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+44,水帘洞,mingshan,12,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-146,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E6%B4%9E
+45,龙隐,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-742,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+46,龙隐,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-745,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+47,龙隐,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-747,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+48,龙隐,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1390,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+49,龙隐,yuexi,12,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-666,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+50,龙隐,yuexi,12,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-669,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+51,龙隐,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-743,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+52,龙隐,yuexi,12,洞门西向,高穹广衍,,顶石平覆 | 若施幔布幄 | 有纹二缕 | 蜿蜒若龙,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-746,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+53,龙隐,yuexi,12,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-748,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90
+54,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-214,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+55,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-215,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+56,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-225,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+57,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-234,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+58,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-237,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+59,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-240,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+60,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-216,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+61,读书岩,yuexi,11,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-226,https://www.xuxiake.wiki/places/%E8%AF%BB%E4%B9%A6%E5%B2%A9
+62,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-37,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+63,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-68,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+64,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-79,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+65,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-95,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+66,南岩,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1421,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+67,南岩,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1422,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+68,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-38,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+69,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-69,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+70,南岩,mingshan,10,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-80,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B2%A9
+71,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-559,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+72,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-692,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+73,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1101,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+74,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1374,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+75,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1390,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+76,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1466,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+77,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-560,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+78,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-693,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+79,水月洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1102,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E6%B4%9E
+80,龙洞,mingshan,10,,,,,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-45,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+81,龙洞,chu,10,,,发源自西南龙洞,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-895,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+82,龙洞,chu,10,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1410,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+83,龙洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1129,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+84,龙洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1201,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+85,龙洞,yuexi,10,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1216,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+86,龙洞,mingshan,10,,,,,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-46,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+87,龙洞,chu,10,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-896,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+88,龙洞,chu,10,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1411,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E
+89,东洞,chu,9,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-178,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+90,东洞,chu,9,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-179,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+91,东洞,chu,9,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-189,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+92,东洞,chu,9,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-195,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+93,东洞,yuexi,9,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-521,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+94,东洞,yuexi,9,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1003,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+95,东洞,chu,9,北向,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-180,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+96,东洞,chu,9,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-190,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%B4%9E
+97,一线天,mingshan,8,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-96,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+98,一线天,mingshan,8,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-104,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+99,一线天,mingshan,8,,,,,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-125,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+100,一线天,mingshan,8,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-39,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+101,一线天,jiangyou,8,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-169,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+102,一线天,jiangyou,8,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-184,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+103,一线天,mingshan,8,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-97,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+104,一线天,mingshan,8,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-105,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+105,一线天,mingshan,8,,,,,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-126,https://www.xuxiake.wiki/places/%E4%B8%80%E7%BA%BF%E5%A4%A9
+106,三洞,zhe,8,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-201,https://www.xuxiake.wiki/places/%E4%B8%89%E6%B4%9E
+107,宝圭,yuexi,8,北向而高敞,,,洞不深而明洁可栖,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1244,https://www.xuxiake.wiki/places/%E5%AE%9D%E5%9C%AD
+108,徐岩,mingshan,8,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-119,https://www.xuxiake.wiki/places/%E5%BE%90%E5%B2%A9
+109,棋盘石,zhe,8,,,西玉壶水从石下注,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-243,https://www.xuxiake.wiki/places/%E6%A3%8B%E7%9B%98%E7%9F%B3
+110,水月,yuexi,8,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1468,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88
+111,水洞,yuexi,8,其门南向,其深不测,潭水四际，潴而不流,洞左右俱有重崖回环潭上,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1508,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%B4%9E
+112,仙岩,jiangyou,7,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-235,https://www.xuxiake.wiki/places/%E4%BB%99%E5%B2%A9
+113,斜岩,chu,7,穹岩东向高张,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1110,https://www.xuxiake.wiki/places/%E6%96%9C%E5%B2%A9
+114,明岩,yuexi,7,二门俱南向,,,中高敞平豁，后一石蕊中悬,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-534,https://www.xuxiake.wiki/places/%E6%98%8E%E5%B2%A9
+115,月岩,chu,7,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-955,https://www.xuxiake.wiki/places/%E6%9C%88%E5%B2%A9
+116,白龙洞,yuexi,7,西向临溪,,,有石柱中悬，长撑洞顶，极为伟丽,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1232,https://www.xuxiake.wiki/places/%E7%99%BD%E9%BE%99%E6%B4%9E
+117,观音岩,mingshan,7,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-54,https://www.xuxiake.wiki/places/%E8%A7%82%E9%9F%B3%E5%B2%A9
+118,雪花洞,yuexi,7,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-687,https://www.xuxiake.wiki/places/%E9%9B%AA%E8%8A%B1%E6%B4%9E
+119,九龙洞,yuexi,6,其门北向,洞高悬潭上三丈余,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-730,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%BE%99%E6%B4%9E
+120,灵岩,chu,6,其洞东向,其深数十丈，高数丈余,,中有金仙 | 外列门户而不至于顶,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-44,https://www.xuxiake.wiki/places/%E7%81%B5%E5%B2%A9
+121,狮子岩,jiangyou,6,,,,岩回盘两层 | 兀立三溪会合之北冲,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-627,https://www.xuxiake.wiki/places/%E7%8B%AE%E5%AD%90%E5%B2%A9
+122,百感岩,yuexi,6,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-902,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E5%B2%A9
+123,真仙岩,yuexi,6,,,惟泉声轰轰不绝,明夹可栖 | 寂静无尘 | 幽处有蛇,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-499,https://www.xuxiake.wiki/places/%E7%9C%9F%E4%BB%99%E5%B2%A9
+124,石城,jiangyou,6,,,,内有精蓝 | 后有深洞,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1154,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%9F%8E
+125,老人岩,yuexi,6,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-324,https://www.xuxiake.wiki/places/%E8%80%81%E4%BA%BA%E5%B2%A9
+126,芭蕉洞,mingshan,6,,,,洞圆耸明豁 | 洞中斜倚一石，颇似雁宕之石梁,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-76,https://www.xuxiake.wiki/places/%E8%8A%AD%E8%95%89%E6%B4%9E
+127,西洞,chu,6,,,其涧由西洞出，由东洞入,西洞路平可行,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-178,https://www.xuxiake.wiki/places/%E8%A5%BF%E6%B4%9E
+128,黄金岩,yuexi,6,,,,映彻之景，莫此为甚,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1008,https://www.xuxiake.wiki/places/%E9%BB%84%E9%87%91%E5%B2%A9
+129,龙岩,yuexi,6,其岩西向,,,上环如玦而西缺其口 | 内不甚深而半圆半豁,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-757,https://www.xuxiake.wiki/places/%E9%BE%99%E5%B2%A9
+130,七星岩,yuexi,5,洞口为庐掩黑暗，忽转而西北,历级而上约三丈,,上穹下平 | 中多列笋悬柱,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-392,https://www.xuxiake.wiki/places/%E4%B8%83%E6%98%9F%E5%B2%A9
+131,上洞,zhe,5,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-322,https://www.xuxiake.wiki/places/%E4%B8%8A%E6%B4%9E
+132,前门,yuexi,5,其门南向,,,重崖之上,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1020,https://www.xuxiake.wiki/places/%E5%89%8D%E9%97%A8
+133,寒岩,mingshan,5,,宏敞有余,,玲珑未足 | 石壁直上如劈 | 仰视空中，洞穴甚多,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-72,https://www.xuxiake.wiki/places/%E5%AF%92%E5%B2%A9
+134,屏风岩,yuexi,5,,,,层楼结蜃 | 高镜悬空,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-772,https://www.xuxiake.wiki/places/%E5%B1%8F%E9%A3%8E%E5%B2%A9
+135,明洞,yuexi,5,,,水贯其中,一望通明 | 石蹲其旁，夹流突兀，俱作狮象形,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1100,https://www.xuxiake.wiki/places/%E6%98%8E%E6%B4%9E
+136,朝云,yuexi,5,俱西向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1425,https://www.xuxiake.wiki/places/%E6%9C%9D%E4%BA%91
+137,玉琯岩,chu,5,西向,,,重四围中起小石峰,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1310,https://www.xuxiake.wiki/places/%E7%8E%89%E7%90%AF%E5%B2%A9
+138,琴潭,yuexi,5,,,水深不可入,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1651,https://www.xuxiake.wiki/places/%E7%90%B4%E6%BD%AD
+139,白花岩,mingshan,5,,,,竹深石转 | 峰峦环列,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-43,https://www.xuxiake.wiki/places/%E7%99%BD%E8%8A%B1%E5%B2%A9
+140,秦人洞,chu,5,,,秦人洞水,四山环绕，漩成一大窝，亦如仰釜,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-176,https://www.xuxiake.wiki/places/%E7%A7%A6%E4%BA%BA%E6%B4%9E
+141,老君洞,yuexi,5,,,内水窦旁通,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-532,https://www.xuxiake.wiki/places/%E8%80%81%E5%90%9B%E6%B4%9E
+142,莲花洞,mingshan,5,,,,,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-53,https://www.xuxiake.wiki/places/%E8%8E%B2%E8%8A%B1%E6%B4%9E
+143,虚明,dian,5,门俱西向,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-451,https://www.xuxiake.wiki/places/%E8%99%9A%E6%98%8E
+144,观音崖,jiangyou,5,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1090,https://www.xuxiake.wiki/places/%E8%A7%82%E9%9F%B3%E5%B4%96
+145,颜洞,zazhu,5,,,暗中傍水行,中忽辟门延景 | 其上又绝壁回环,yandong,游颜洞记,https://www.xuxiake.wiki/chapters/yandong#s-32,https://www.xuxiake.wiki/places/%E9%A2%9C%E6%B4%9E
+146,黑洞,yuexi,5,门东北向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1515,https://www.xuxiake.wiki/places/%E9%BB%91%E6%B4%9E
+147,三分石,chu,4,,,水分三处,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1226,https://www.xuxiake.wiki/places/%E4%B8%89%E5%88%86%E7%9F%B3
+148,云涛洞,dian,4,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-427,https://www.xuxiake.wiki/places/%E4%BA%91%E6%B6%9B%E6%B4%9E
+149,仙奕岩,yuexi,4,其门西向,深止丈余,,中坐仙像 | 两崖镌题满壁,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-685,https://www.xuxiake.wiki/places/%E4%BB%99%E5%A5%95%E5%B2%A9
+150,仙掌岩,mingshan,4,,,,岩壁屹立雄展 | 中有斑痕如人掌,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-38,https://www.xuxiake.wiki/places/%E4%BB%99%E6%8E%8C%E5%B2%A9
+151,仙洞,yuexi,4,其门北向,,,顶平如绷幔 | 四旁窦壁玲珑,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-420,https://www.xuxiake.wiki/places/%E4%BB%99%E6%B4%9E
+152,会仙,yuexi,4,会仙之岩岈然南向,,,境路幽去,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-933,https://www.xuxiake.wiki/places/%E4%BC%9A%E4%BB%99
+153,傅岩,mingshan,4,,,,,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-36,https://www.xuxiake.wiki/places/%E5%82%85%E5%B2%A9
+154,刘公岩,yuexi,4,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-407,https://www.xuxiake.wiki/places/%E5%88%98%E5%85%AC%E5%B2%A9
+155,华首,dian,4,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-80,https://www.xuxiake.wiki/places/%E5%8D%8E%E9%A6%96
+156,双龙洞,zhe,4,一西北向，一西南向,,流水自洞后穿内门西出,轩爽高洁 | 亢出双龙洞之上 | 幽无双龙洞之黯,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-306,https://www.xuxiake.wiki/places/%E5%8F%8C%E9%BE%99%E6%B4%9E
+157,山岚洞,qian,4,其门北向,,水从洞中出,,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-264,https://www.xuxiake.wiki/places/%E5%B1%B1%E5%B2%9A%E6%B4%9E
+158,新岩,yuexi,4,东南向,,,其门甚巨,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1457,https://www.xuxiake.wiki/places/%E6%96%B0%E5%B2%A9
+159,普陀崆,dian,4,,,合浪穹海子及凤羽闷江，而同入普陀崆,,dian-7,滇游日记七,https://www.xuxiake.wiki/chapters/dian-7#s-628,https://www.xuxiake.wiki/places/%E6%99%AE%E9%99%80%E5%B4%86
+160,曾公岩,yuexi,4,东南向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1445,https://www.xuxiake.wiki/places/%E6%9B%BE%E5%85%AC%E5%B2%A9
+161,朝云岩,yuexi,4,其岩西向,,,洞口高悬 | 高穹愈甚,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-473,https://www.xuxiake.wiki/places/%E6%9C%9D%E4%BA%91%E5%B2%A9
+162,水源洞,zhe,4,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-272,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%BA%90%E6%B4%9E
+163,清华洞,dian,4,倚西山东向,,其内黄潦盈潴,,dian-12,滇游日记十二,https://www.xuxiake.wiki/chapters/dian-12#s-644,https://www.xuxiake.wiki/places/%E6%B8%85%E5%8D%8E%E6%B4%9E
+164,牛筋洞,chu,4,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1518,https://www.xuxiake.wiki/places/%E7%89%9B%E7%AD%8B%E6%B4%9E
+165,白云洞,zhe,4,洞门北向,,,门顶一石横裂成梁，架于其前 | 宛然鹊桥之横空也,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-348,https://www.xuxiake.wiki/places/%E7%99%BD%E4%BA%91%E6%B4%9E
+166,白鹿洞,mingshan,4,,,,,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-117,https://www.xuxiake.wiki/places/%E7%99%BD%E9%B9%BF%E6%B4%9E
+167,百子岩,yuexi,4,其门西向,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1194,https://www.xuxiake.wiki/places/%E7%99%BE%E5%AD%90%E5%B2%A9
+168,石佛洞,mingshan,4,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-187,https://www.xuxiake.wiki/places/%E7%9F%B3%E4%BD%9B%E6%B4%9E
+169,石梁,mingshan,4,,,飞瀑自上坠潭中,奇丽,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-15,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%A2%81
+170,程公岩,yuexi,4,,,,穹然高透,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-829,https://www.xuxiake.wiki/places/%E7%A8%8B%E5%85%AC%E5%B2%A9
+171,穿岩,yuexi,4,其门南向,,,乳柱中悬，琼楞层叠 | 平透山腹，径山十余丈，高阔俱五六丈,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-711,https://www.xuxiake.wiki/places/%E7%A9%BF%E5%B2%A9
+172,窊樽,chu,4,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1743,https://www.xuxiake.wiki/places/%E7%AA%8A%E6%A8%BD
+173,罗丛岩,yuexi,4,岩门南向,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1500,https://www.xuxiake.wiki/places/%E7%BD%97%E4%B8%9B%E5%B2%A9
+174,老君岩,chu,4,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-75,https://www.xuxiake.wiki/places/%E8%80%81%E5%90%9B%E5%B2%A9
+175,腰龙洞,dian,4,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-499,https://www.xuxiake.wiki/places/%E8%85%B0%E9%BE%99%E6%B4%9E
+176,茶洞,mingshan,4,,,,穹窿窈窕,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-88,https://www.xuxiake.wiki/places/%E8%8C%B6%E6%B4%9E
+177,阴洞,yuexi,4,,,分水陆,崇宏幽奥，森罗诸诡,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1107,https://www.xuxiake.wiki/places/%E9%98%B4%E6%B4%9E
+178,风洞,mingshan,4,石门北向,,,风蓬蓬出射数步外,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-22,https://www.xuxiake.wiki/places/%E9%A3%8E%E6%B4%9E
+179,黄婆岩,yuexi,4,,,有清流一方，淙淙自乱石中流出,峭崖穹然,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1259,https://www.xuxiake.wiki/places/%E9%BB%84%E5%A9%86%E5%B2%A9
+180,黄金,yuexi,4,,,,洞名黄金,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1026,https://www.xuxiake.wiki/places/%E9%BB%84%E9%87%91
+181,三清岩,yuexi,3,其岩西向,阔十余丈，高不过二丈，深不过五丈,,石俱平燥,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-909,https://www.xuxiake.wiki/places/%E4%B8%89%E6%B8%85%E5%B2%A9
+182,丹霞洞,jiangyou,3,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-332,https://www.xuxiake.wiki/places/%E4%B8%B9%E9%9C%9E%E6%B4%9E
+183,书字岩,chu,3,,岩不甚深,,后有垂石夭矫，如龙翔凤翥,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1135,https://www.xuxiake.wiki/places/%E4%B9%A6%E5%AD%97%E5%B2%A9
+184,云窝,mingshan,3,,,,穹窿窈窕,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-88,https://www.xuxiake.wiki/places/%E4%BA%91%E7%AA%9D
+185,会仙岩,yuexi,3,,,,左崖大书「五美四恶」章,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-465,https://www.xuxiake.wiki/places/%E4%BC%9A%E4%BB%99%E5%B2%A9
+186,佛手岩,mingshan,3,,深可五六丈,,岩靖石岐横出，故称「佛手」,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-31,https://www.xuxiake.wiki/places/%E4%BD%9B%E6%89%8B%E5%B2%A9
+187,冰壶,zhe,3,洞门俱西向,其洞深奥而水中悬,水中悬,万斛珠玑为异,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-273,https://www.xuxiake.wiki/places/%E5%86%B0%E5%A3%B6
+188,华首门,dian,3,,,,一削万仞，横拓甚阔,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-287,https://www.xuxiake.wiki/places/%E5%8D%8E%E9%A6%96%E9%97%A8
+189,南洞,yuexi,3,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-561,https://www.xuxiake.wiki/places/%E5%8D%97%E6%B4%9E
+190,卢岩,mingshan,3,,,岩下深潭泓碧,,songshan,游嵩山日记,https://www.xuxiake.wiki/chapters/songshan#s-134,https://www.xuxiake.wiki/places/%E5%8D%A2%E5%B2%A9
+191,响岩,mingshan,3,,,飞瀑罩其外,一石侧耳附峰头,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-37,https://www.xuxiake.wiki/places/%E5%93%8D%E5%B2%A9
+192,城高岩,mingshan,3,,四旁峭削如城,,矗然独上,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-59,https://www.xuxiake.wiki/places/%E5%9F%8E%E9%AB%98%E5%B2%A9
+193,寿星岩,yuexi,3,前门东南向，下瞰下廓，后门东北向，下瞰融城,,,一洞两门,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-340,https://www.xuxiake.wiki/places/%E5%AF%BF%E6%98%9F%E5%B2%A9
+194,幽洞,zhe,3,,,,二洞并启，中间石壁，色轻红若桃花,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-147,https://www.xuxiake.wiki/places/%E5%B9%BD%E6%B4%9E
+195,换骨岩,mingshan,3,,,飞流汨然下泻,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-128,https://www.xuxiake.wiki/places/%E6%8D%A2%E9%AA%A8%E5%B2%A9
+196,斗鸡岩,zhe,3,,,,两峰横夹，涧出其中，峰石皆片片排空赴涧，形若鸡冠怒起,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-241,https://www.xuxiake.wiki/places/%E6%96%97%E9%B8%A1%E5%B2%A9
+197,曾公,yuexi,3,东南向,,,前后虽分门，而中通实一洞,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1459,https://www.xuxiake.wiki/places/%E6%9B%BE%E5%85%AC
+198,朝阳岩,chu,3,,,下瞰潇水,飞石浮空,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-856,https://www.xuxiake.wiki/places/%E6%9C%9D%E9%98%B3%E5%B2%A9
+199,栖霞洞,yuexi,3,门亦西北向,,,洞宏朗雄拓 | 仰眺崇赫,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-394,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E%E6%B4%9E
+200,桃源洞,mingshan,3,,,,岩倚重峦，临绝壑,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-98,https://www.xuxiake.wiki/places/%E6%A1%83%E6%BA%90%E6%B4%9E
+201,水岩,yuexi,3,洞门东向,,外水深不得入,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-473,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B2%A9
+202,河上洞,dian,3,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-924,https://www.xuxiake.wiki/places/%E6%B2%B3%E4%B8%8A%E6%B4%9E
+203,波罗岩,dian,3,,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-284,https://www.xuxiake.wiki/places/%E6%B3%A2%E7%BD%97%E5%B2%A9
+204,清源洞,dian,3,北向,,水自南穴出涌而北流成溪,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-29,https://www.xuxiake.wiki/places/%E6%B8%85%E6%BA%90%E6%B4%9E
+205,灵峰洞,mingshan,3,,,,峰中空,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-18,https://www.xuxiake.wiki/places/%E7%81%B5%E5%B3%B0%E6%B4%9E
+206,牛角,yuexi,3,,,,中若崆峒,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1521,https://www.xuxiake.wiki/places/%E7%89%9B%E8%A7%92
+207,犀牛岩,yuexi,3,西向,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-101,https://www.xuxiake.wiki/places/%E7%8A%80%E7%89%9B%E5%B2%A9
+208,独山岩,yuexi,3,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-249,https://www.xuxiake.wiki/places/%E7%8B%AC%E5%B1%B1%E5%B2%A9
+209,狮子洞,chu,3,,,,洞门不甚高敞 | 直透山后,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1957,https://www.xuxiake.wiki/places/%E7%8B%AE%E5%AD%90%E6%B4%9E
+210,真仙洞,yuexi,3,南向,,溪流从中北出,穹然东北高悬,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-305,https://www.xuxiake.wiki/places/%E7%9C%9F%E4%BB%99%E6%B4%9E
+211,石笋,mingshan,3,,,悬而为瀑,一石矗立涧中,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-29,https://www.xuxiake.wiki/places/%E7%9F%B3%E7%AC%8B
+212,碧云洞,qian,3,北向,,水由西入,出入回环者数四,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-340,https://www.xuxiake.wiki/places/%E7%A2%A7%E4%BA%91%E6%B4%9E
+213,竹简岩,yuexi,3,西北向,,,高爽殊甚 | 南有飞泉外坠,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1376,https://www.xuxiake.wiki/places/%E7%AB%B9%E7%AE%80%E5%B2%A9
+214,罗汉壁,dian,3,,,,一径如线痕 | 众窦如云盖,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-79,https://www.xuxiake.wiki/places/%E7%BD%97%E6%B1%89%E5%A3%81
+215,罗汉洞,mingshan,3,,深且十五里,,外开内伏 | 东南通南渡,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-21,https://www.xuxiake.wiki/places/%E7%BD%97%E6%B1%89%E6%B4%9E
+216,翠壁,dian,3,,,,傅粉成金 | 焕乎层崖之上,dian-13,滇游日记十三,https://www.xuxiake.wiki/chapters/dian-13#s-107,https://www.xuxiake.wiki/places/%E7%BF%A0%E5%A3%81
+217,老君,yuexi,3,,,,穿老君之侧上,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-521,https://www.xuxiake.wiki/places/%E8%80%81%E5%90%9B
+218,老君座,yuexi,3,,,,垂乳成幄 | 环柱分门,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-460,https://www.xuxiake.wiki/places/%E8%80%81%E5%90%9B%E5%BA%A7
+219,舍身崖,mingshan,3,,,,危耸突起,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-15,https://www.xuxiake.wiki/places/%E8%88%8D%E8%BA%AB%E5%B4%96
+220,蓬莱石,mingshan,3,,,水漫流石面，匀如铺彀,涧出蓬莱石旁,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-28,https://www.xuxiake.wiki/places/%E8%93%AC%E8%8E%B1%E7%9F%B3
+221,蚺蛇洞,yuexi,3,,,,另辟一境,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1136,https://www.xuxiake.wiki/places/%E8%9A%BA%E8%9B%87%E6%B4%9E
+222,观音洞,qian,3,北向,,,有岩北向,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-187,https://www.xuxiake.wiki/places/%E8%A7%82%E9%9F%B3%E6%B4%9E
+223,象石,yuexi,3,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-63,https://www.xuxiake.wiki/places/%E8%B1%A1%E7%9F%B3
+224,铜钱岩,yuexi,3,西向,,,可透出前山,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-847,https://www.xuxiake.wiki/places/%E9%93%9C%E9%92%B1%E5%B2%A9
+225,青玄洞,dian,3,东向,,,洞门有垂石中悬,dian-7,滇游日记七,https://www.xuxiake.wiki/chapters/dian-7#s-254,https://www.xuxiake.wiki/places/%E9%9D%92%E7%8E%84%E6%B4%9E
+226,麻拐岩,chu,3,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1037,https://www.xuxiake.wiki/places/%E9%BA%BB%E6%8B%90%E5%B2%A9
+227,黄鹏,yuexi,3,南向,,,层叠轩朗 | 涤虑怡神 | 可以久托 | 重嫱险巇,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-928,https://www.xuxiake.wiki/places/%E9%BB%84%E9%B9%8F
+228,龙洞岩,yuexi,3,,洞阔丈五，高一丈,,崡岈崆峒 | 裂窍重重 | 洞顶始高,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1207,https://www.xuxiake.wiki/places/%E9%BE%99%E6%B4%9E%E5%B2%A9
+229,一片云,yuexi,2,,,,岩石倒垂,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1399,https://www.xuxiake.wiki/places/%E4%B8%80%E7%89%87%E4%BA%91
+230,七星,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-477,https://www.xuxiake.wiki/places/%E4%B8%83%E6%98%9F
+231,七星洞,yuexi,2,,,,展云架庐,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-471,https://www.xuxiake.wiki/places/%E4%B8%83%E6%98%9F%E6%B4%9E
+232,万人缘,jiangyou,2,南向,,,一峰中高迥,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-648,https://www.xuxiake.wiki/places/%E4%B8%87%E4%BA%BA%E7%BC%98
+233,万象洞,zazhu,2,,洞甚深,底与水洞通,历降而下,yandong,游颜洞记,https://www.xuxiake.wiki/chapters/yandong#s-45,https://www.xuxiake.wiki/places/%E4%B8%87%E8%B1%A1%E6%B4%9E
+234,三门,yuexi,2,,,,石态更奇 | 穿隙而出 | 设神像 | 上镌「灵岩」二字,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-775,https://www.xuxiake.wiki/places/%E4%B8%89%E9%97%A8
+235,下洞,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-175,https://www.xuxiake.wiki/places/%E4%B8%8B%E6%B4%9E
+236,东岩,yuexi,2,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-530,https://www.xuxiake.wiki/places/%E4%B8%9C%E5%B2%A9
+237,九疑洞,chu,2,,,,宽整,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1130,https://www.xuxiake.wiki/places/%E4%B9%9D%E7%96%91%E6%B4%9E
+238,九龟进岩,chu,2,,深不可测,其水皆向岩而趋,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1242,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%BE%9F%E8%BF%9B%E5%B2%A9
+239,五如石,chu,2,,,,分岐空腹 | 其隙可分瓣而入 | 其窦可穿瓠而透,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-964,https://www.xuxiake.wiki/places/%E4%BA%94%E5%A6%82%E7%9F%B3
+240,仙弈,yuexi,2,西向,颇深而隘,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-689,https://www.xuxiake.wiki/places/%E4%BB%99%E5%BC%88
+241,八洞,yuexi,2,,,洞中之水,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-951,https://www.xuxiake.wiki/places/%E5%85%AB%E6%B4%9E
+242,刘仙岩,yuexi,2,,,,颇宽宏多岐,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-572,https://www.xuxiake.wiki/places/%E5%88%98%E4%BB%99%E5%B2%A9
+243,勾漏,yuexi,2,西向,深不过五丈,,横开大穴 | 阔十余丈 | 高不过二丈,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-909,https://www.xuxiake.wiki/places/%E5%8B%BE%E6%BC%8F
+244,北岩,dian,2,东向,高阔皆三丈,两瀑自岩左右分道下,崖石白色,dian-7,滇游日记七,https://www.xuxiake.wiki/chapters/dian-7#s-125,https://www.xuxiake.wiki/places/%E5%8C%97%E5%B2%A9
+245,北洞,qian,2,,,水由桥下西行环洼中,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-625,https://www.xuxiake.wiki/places/%E5%8C%97%E6%B4%9E
+246,华岩,chu,2,向北,,有小水自洞下出,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-982,https://www.xuxiake.wiki/places/%E5%8D%8E%E5%B2%A9
+247,南明,zazhu,2,,,,,yandong,游颜洞记,https://www.xuxiake.wiki/chapters/yandong#s-23,https://www.xuxiake.wiki/places/%E5%8D%97%E6%98%8E
+248,双门洞,yuexi,2,,,,洞前宋刻颇多,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1111,https://www.xuxiake.wiki/places/%E5%8F%8C%E9%97%A8%E6%B4%9E
+249,古佛,dian,2,南向,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-190,https://www.xuxiake.wiki/places/%E5%8F%A4%E4%BD%9B
+250,古佛,dian,2,,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-189,https://www.xuxiake.wiki/places/%E5%8F%A4%E4%BD%9B
+251,古佛洞,dian,2,,,,甚异,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-182,https://www.xuxiake.wiki/places/%E5%8F%A4%E4%BD%9B%E6%B4%9E
+252,叫岩,jiangyou,2,,,下插深潭，澄碧如靛,两旁回突 | 上开横窦，回亘峰腰,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-53,https://www.xuxiake.wiki/places/%E5%8F%AB%E5%B2%A9
+253,吕公岩,yuexi,2,,,,云翼劈空，叠层倒骞,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-834,https://www.xuxiake.wiki/places/%E5%90%95%E5%85%AC%E5%B2%A9
+254,响石,chu,2,,,,南之声韵幽亮,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-965,https://www.xuxiake.wiki/places/%E5%93%8D%E7%9F%B3
+255,四窠崖,dian,2,,,,有若芙蓉，簇萼空中 | 有若绣屏，叠锦崖畔,dian-11,滇游日记十一,https://www.xuxiake.wiki/chapters/dian-11#s-187,https://www.xuxiake.wiki/places/%E5%9B%9B%E7%AA%A0%E5%B4%96
+256,圆通洞,mingshan,2,,,,,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-24,https://www.xuxiake.wiki/places/%E5%9C%86%E9%80%9A%E6%B4%9E
+257,大洞,yuexi,2,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1313,https://www.xuxiake.wiki/places/%E5%A4%A7%E6%B4%9E
+258,天聪洞,mingshan,2,,,,光自穴中射入 | 别有一境 | 洞中东望圆洞二，北望长洞一，皆透漏通明,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-46,https://www.xuxiake.wiki/places/%E5%A4%A9%E8%81%AA%E6%B4%9E
+259,太极崖,dian,2,,峻甚,,,dian-9,滇游日记九,https://www.xuxiake.wiki/chapters/dian-9#s-301,https://www.xuxiake.wiki/places/%E5%A4%AA%E6%9E%81%E5%B4%96
+260,学堂岩,chu,2,,,,穹崖裂洞,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-36,https://www.xuxiake.wiki/places/%E5%AD%A6%E5%A0%82%E5%B2%A9
+261,宝圭洞,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1157,https://www.xuxiake.wiki/places/%E5%AE%9D%E5%9C%AD%E6%B4%9E
+262,对狮岩,chu,2,南向,,,上层大而高穹 | 下层小而双峙,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-39,https://www.xuxiake.wiki/places/%E5%AF%B9%E7%8B%AE%E5%B2%A9
+263,小隐岩,jiangyou,2,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-171,https://www.xuxiake.wiki/places/%E5%B0%8F%E9%9A%90%E5%B2%A9
+264,尤村洞,chu,2,,,,窈窕如斜岩云,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1337,https://www.xuxiake.wiki/places/%E5%B0%A4%E6%9D%91%E6%B4%9E
+265,山峒,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1855,https://www.xuxiake.wiki/places/%E5%B1%B1%E5%B3%92
+266,张公洞,mingshan,2,,,,由暗而明者一致 | 由高而坠 | 玄朗映彻 | 森悬诡丽,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-69,https://www.xuxiake.wiki/places/%E5%BC%A0%E5%85%AC%E6%B4%9E
+267,弹子,yuexi,2,,,,高朗轩豁 | 溪流贯其间 | 潺潺有声 | 东西石壁峭拔,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-366,https://www.xuxiake.wiki/places/%E5%BC%B9%E5%AD%90
+268,摩尼洞,jiangyou,2,,,,平挹观音、净瓶、狮子诸峰,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-152,https://www.xuxiake.wiki/places/%E6%91%A9%E5%B0%BC%E6%B4%9E
+269,暗洞,yuexi,2,南向,,,穹然 | 玉乳倒垂骈耸 | 夭矫缤纷 | 垂柱益多,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-537,https://www.xuxiake.wiki/places/%E6%9A%97%E6%B4%9E
+270,更衣台,mingshan,2,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-18,https://www.xuxiake.wiki/places/%E6%9B%B4%E8%A1%A3%E5%8F%B0
+271,朝真洞,zhe,2,西向,,,洞门轩豁 | 内洞稍洼而下 | 下临深壑 | 恍疑避秦,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-268,https://www.xuxiake.wiki/places/%E6%9C%9D%E7%9C%9F%E6%B4%9E
+272,朝阳,yuexi,2,,,,石片分裂，薄若裂绡，耸若伸掌,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-528,https://www.xuxiake.wiki/places/%E6%9C%9D%E9%98%B3
+273,朝阳洞,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1756,https://www.xuxiake.wiki/places/%E6%9C%9D%E9%98%B3%E6%B4%9E
+274,木龙洞,yuexi,2,,高二丈，南北透门约十余里,,自南穿北,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-298,https://www.xuxiake.wiki/places/%E6%9C%A8%E9%BE%99%E6%B4%9E
+275,束身峡,dian,2,,,,,dian-5,滇游日记五,https://www.xuxiake.wiki/chapters/dian-5#s-548,https://www.xuxiake.wiki/places/%E6%9D%9F%E8%BA%AB%E5%B3%A1
+276,杨梅洞,chu,2,,,池水满浸其中,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1157,https://www.xuxiake.wiki/places/%E6%9D%A8%E6%A2%85%E6%B4%9E
+277,棋坪,mingshan,2,,,,一树当空,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-128,https://www.xuxiake.wiki/places/%E6%A3%8B%E5%9D%AA
+278,棋盘,jiangyou,2,,,,石高十余丈,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1083,https://www.xuxiake.wiki/places/%E6%A3%8B%E7%9B%98
+279,横山岩,yuexi,2,其岩东向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1370,https://www.xuxiake.wiki/places/%E6%A8%AA%E5%B1%B1%E5%B2%A9
+280,水光石,mingshan,2,,,,上题刻殆遍,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-9,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%85%89%E7%9F%B3
+281,水月岩,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1093,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E5%B2%A9
+282,河子孔,dian,2,,穴横长如其石，而高不及三尺,水由其下北向溢出,,dian-12,滇游日记十二,https://www.xuxiake.wiki/chapters/dian-12#s-752,https://www.xuxiake.wiki/places/%E6%B2%B3%E5%AD%90%E5%AD%94
+283,沸水岩,yuexi,2,,,,洞口圆通,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-584,https://www.xuxiake.wiki/places/%E6%B2%B8%E6%B0%B4%E5%B2%A9
+284,油鱼洞,dian,2,,,,崆峒透漏,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-148,https://www.xuxiake.wiki/places/%E6%B2%B9%E9%B1%BC%E6%B4%9E
+285,泸源洞,dian,2,,,泸源之水，穿其西穴而出,,dian-2,滇游日记二,https://www.xuxiake.wiki/chapters/dian-2#s-98,https://www.xuxiake.wiki/places/%E6%B3%B8%E6%BA%90%E6%B4%9E
+286,洞仙岩,jiangyou,2,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1199,https://www.xuxiake.wiki/places/%E6%B4%9E%E4%BB%99%E5%B2%A9
+287,洞窗,zhe,2,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-366,https://www.xuxiake.wiki/places/%E6%B4%9E%E7%AA%97
+288,洞鼻,dian,2,,,,,dian-7,滇游日记七,https://www.xuxiake.wiki/chapters/dian-7#s-628,https://www.xuxiake.wiki/places/%E6%B4%9E%E9%BC%BB
+289,流米洞,qian,2,其门南向,深仅丈余,,石龛 | 小穴 | 流以供帝者 | 透明窗,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-332,https://www.xuxiake.wiki/places/%E6%B5%81%E7%B1%B3%E6%B4%9E
+290,清秀,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1627,https://www.xuxiake.wiki/places/%E6%B8%85%E7%A7%80
+291,滴水崖,chu,2,,,,危岩亘空,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-781,https://www.xuxiake.wiki/places/%E6%BB%B4%E6%B0%B4%E5%B4%96
+292,澹岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-876,https://www.xuxiake.wiki/places/%E6%BE%B9%E5%B2%A9
+293,热水洞,dian,2,,,其水自洞底涌出如沸汤,门甚隘而中颇宽,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-92,https://www.xuxiake.wiki/places/%E7%83%AD%E6%B0%B4%E6%B4%9E
+294,焦石峒,dian,2,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-535,https://www.xuxiake.wiki/places/%E7%84%A6%E7%9F%B3%E5%B3%92
+295,牛洞,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1129,https://www.xuxiake.wiki/places/%E7%89%9B%E6%B4%9E
+296,犀牛洞,yuexi,2,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-109,https://www.xuxiake.wiki/places/%E7%8A%80%E7%89%9B%E6%B4%9E
+297,独胜岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-330,https://www.xuxiake.wiki/places/%E7%8B%AC%E8%83%9C%E5%B2%A9
+298,猫儿石,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-809,https://www.xuxiake.wiki/places/%E7%8C%AB%E5%84%BF%E7%9F%B3
+299,玉壶,zhe,2,西向穹然,,,恍疑避秦,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-268,https://www.xuxiake.wiki/places/%E7%8E%89%E5%A3%B6
+300,玉田,yuexi,2,,,,尤为奇绝,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1290,https://www.xuxiake.wiki/places/%E7%8E%89%E7%94%B0
+301,玉虚,yuexi,2,,,,尤为奇绝,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1290,https://www.xuxiake.wiki/places/%E7%8E%89%E8%99%9A
+302,玲珑岩,zhe,2,,,,自成洞壑,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-313,https://www.xuxiake.wiki/places/%E7%8E%B2%E7%8F%91%E5%B2%A9
+303,珠帘翠壁,dian,2,,高数十丈,水自崖外飞悬,垂空洒壁 | 历乱纵横 | 如明珠贯索,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-90,https://www.xuxiake.wiki/places/%E7%8F%A0%E5%B8%98%E7%BF%A0%E5%A3%81
+304,琴水岩,yuexi,2,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-346,https://www.xuxiake.wiki/places/%E7%90%B4%E6%B0%B4%E5%B2%A9
+305,琴潭岩,yuexi,2,洞门东向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1654,https://www.xuxiake.wiki/places/%E7%90%B4%E6%BD%AD%E5%B2%A9
+306,田家洞,yuexi,2,,,,有岩高张,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1193,https://www.xuxiake.wiki/places/%E7%94%B0%E5%AE%B6%E6%B4%9E
+307,白云,mingshan,2,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-91,https://www.xuxiake.wiki/places/%E7%99%BD%E4%BA%91
+308,白云岩,yuexi,2,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-285,https://www.xuxiake.wiki/places/%E7%99%BD%E4%BA%91%E5%B2%A9
+309,白云龛,dian,2,,,,有感而出 | 垂空而下,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-71,https://www.xuxiake.wiki/places/%E7%99%BD%E4%BA%91%E9%BE%9B
+310,白砂,yuexi,2,前门北向而高敞,,,分为三门 | 两旁悬峻 | 中可俯级而入,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1222,https://www.xuxiake.wiki/places/%E7%99%BD%E7%A0%82
+311,白龙,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-576,https://www.xuxiake.wiki/places/%E7%99%BD%E9%BE%99
+312,百感东洞,yuexi,2,,,,曲折窈窕,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1005,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E4%B8%9C%E6%B4%9E
+313,盒子孔,dian,2,,,,,dian-5,滇游日记五,https://www.xuxiake.wiki/chapters/dian-5#s-382,https://www.xuxiake.wiki/places/%E7%9B%92%E5%AD%90%E5%AD%94
+314,真仙,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-344,https://www.xuxiake.wiki/places/%E7%9C%9F%E4%BB%99
+315,石城洞,dian,2,洞与楼俱东向,,,西壁上穹覆而下崆峒,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-548,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%9F%8E%E6%B4%9E
+316,石室,mingshan,2,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-166,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%AE%A4
+317,石柱,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1358,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%9F%B1
+318,石梁岩,chu,2,,,,中穹若梁,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-53,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%A2%81%E5%B2%A9
+319,石梁岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-52,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%A2%81%E5%B2%A9
+320,石梁洞,mingshan,2,洞门东向,,,门口一梁，自顶斜插于地，如飞虹下垂,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-9,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%A2%81%E6%B4%9E
+321,石花,dian,2,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-347,https://www.xuxiake.wiki/places/%E7%9F%B3%E8%8A%B1
+322,砥柱岩,yuexi,2,,,,回列倍之，上冒下削,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-476,https://www.xuxiake.wiki/places/%E7%A0%A5%E6%9F%B1%E5%B2%A9
+323,碧泉岩,chu,2,南向,洞深三丈，高一丈余,内有泉一缕，自洞壁半崖滴下，下有石盘承之，清冽异常,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-49,https://www.xuxiake.wiki/places/%E7%A2%A7%E6%B3%89%E5%B2%A9
+324,碧洞,yuexi,2,,,,流水数千里 | 隐隐䗖𬟽起,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-389,https://www.xuxiake.wiki/places/%E7%A2%A7%E6%B4%9E
+325,碧霄洞,mingshan,2,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-22,https://www.xuxiake.wiki/places/%E7%A2%A7%E9%9C%84%E6%B4%9E
+326,穹岩,jiangyou,2,,,,两崖穹岩盘窦,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-190,https://www.xuxiake.wiki/places/%E7%A9%B9%E5%B2%A9
+327,紫云洞,zhe,2,洞门西向,,,上下平整,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-355,https://www.xuxiake.wiki/places/%E7%B4%AB%E4%BA%91%E6%B4%9E
+328,紫霞,zhe,2,,,,明览云霞 | 暗分水陆,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-367,https://www.xuxiake.wiki/places/%E7%B4%AB%E9%9C%9E
+329,罗洪洞,yuexi,2,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-492,https://www.xuxiake.wiki/places/%E7%BD%97%E6%B4%AA%E6%B4%9E
+330,罗隐岩,yuexi,2,,,,岩横裂如榻,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-587,https://www.xuxiake.wiki/places/%E7%BD%97%E9%9A%90%E5%B2%A9
+331,老僧岩,mingshan,2,,高可百尺,,袈衣秃顶,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-6,https://www.xuxiake.wiki/places/%E8%80%81%E5%83%A7%E5%B2%A9
+332,老虎岩,yuexi,2,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-281,https://www.xuxiake.wiki/places/%E8%80%81%E8%99%8E%E5%B2%A9
+333,花椒庵石洞,dian,2,,,,浮出二三丈 | 上下亦离丈余而平皆如砥,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-454,https://www.xuxiake.wiki/places/%E8%8A%B1%E6%A4%92%E5%BA%B5%E7%9F%B3%E6%B4%9E
+334,荔枝岩,yuexi,2,洞门东向,,,门不甚高,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1655,https://www.xuxiake.wiki/places/%E8%8D%94%E6%9E%9D%E5%B2%A9
+335,荷叶洞,yuexi,2,,,,有石肺垂洞中 | 其色正绿 | 叠覆田田的样子,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-623,https://www.xuxiake.wiki/places/%E8%8D%B7%E5%8F%B6%E6%B4%9E
+336,落水洞,dian,2,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-517,https://www.xuxiake.wiki/places/%E8%90%BD%E6%B0%B4%E6%B4%9E
+337,落水洞,dian,2,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-524,https://www.xuxiake.wiki/places/%E8%90%BD%E6%B0%B4%E6%B4%9E
+338,落水洞,dian,2,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-518,https://www.xuxiake.wiki/places/%E8%90%BD%E6%B0%B4%E6%B4%9E
+339,落水洞,dian,2,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-525,https://www.xuxiake.wiki/places/%E8%90%BD%E6%B0%B4%E6%B4%9E
+340,螺蛳岩,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1122,https://www.xuxiake.wiki/places/%E8%9E%BA%E8%9B%B3%E5%B2%A9
+341,螺蛳岩,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1317,https://www.xuxiake.wiki/places/%E8%9E%BA%E8%9B%B3%E5%B2%A9
+342,螺蛳岩,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1123,https://www.xuxiake.wiki/places/%E8%9E%BA%E8%9B%B3%E5%B2%A9
+343,螺蛳岩,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1318,https://www.xuxiake.wiki/places/%E8%9E%BA%E8%9B%B3%E5%B2%A9
+344,袈裟石,jiangyou,2,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-530,https://www.xuxiake.wiki/places/%E8%A2%88%E8%A3%9F%E7%9F%B3
+345,袈裟石,dian,2,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-426,https://www.xuxiake.wiki/places/%E8%A2%88%E8%A3%9F%E7%9F%B3
+346,袈裟石,jiangyou,2,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-531,https://www.xuxiake.wiki/places/%E8%A2%88%E8%A3%9F%E7%9F%B3
+347,袈裟石,dian,2,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-427,https://www.xuxiake.wiki/places/%E8%A2%88%E8%A3%9F%E7%9F%B3
+348,西峰岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-364,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B3%B0%E5%B2%A9
+349,西峰岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-487,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B3%B0%E5%B2%A9
+350,西峰岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-365,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B3%B0%E5%B2%A9
+351,西峰岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-488,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B3%B0%E5%B2%A9
+352,读学岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-265,https://www.xuxiake.wiki/places/%E8%AF%BB%E5%AD%A6%E5%B2%A9
+353,读学岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-284,https://www.xuxiake.wiki/places/%E8%AF%BB%E5%AD%A6%E5%B2%A9
+354,读学岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-266,https://www.xuxiake.wiki/places/%E8%AF%BB%E5%AD%A6%E5%B2%A9
+355,读学岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-285,https://www.xuxiake.wiki/places/%E8%AF%BB%E5%AD%A6%E5%B2%A9
+356,赤龙岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-270,https://www.xuxiake.wiki/places/%E8%B5%A4%E9%BE%99%E5%B2%A9
+357,赤龙岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-284,https://www.xuxiake.wiki/places/%E8%B5%A4%E9%BE%99%E5%B2%A9
+358,赤龙岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-271,https://www.xuxiake.wiki/places/%E8%B5%A4%E9%BE%99%E5%B2%A9
+359,赤龙岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-285,https://www.xuxiake.wiki/places/%E8%B5%A4%E9%BE%99%E5%B2%A9
+360,道士岩,yuexi,2,南向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-893,https://www.xuxiake.wiki/places/%E9%81%93%E5%A3%AB%E5%B2%A9
+361,道士岩,yuexi,2,东峡门,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1058,https://www.xuxiake.wiki/places/%E9%81%93%E5%A3%AB%E5%B2%A9
+362,道士岩,yuexi,2,南向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-894,https://www.xuxiake.wiki/places/%E9%81%93%E5%A3%AB%E5%B2%A9
+363,道士岩,yuexi,2,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1059,https://www.xuxiake.wiki/places/%E9%81%93%E5%A3%AB%E5%B2%A9
+364,道松洞,mingshan,2,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-64,https://www.xuxiake.wiki/places/%E9%81%93%E6%9D%BE%E6%B4%9E
+365,道松洞,mingshan,2,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-89,https://www.xuxiake.wiki/places/%E9%81%93%E6%9D%BE%E6%B4%9E
+366,道松洞,mingshan,2,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-65,https://www.xuxiake.wiki/places/%E9%81%93%E6%9D%BE%E6%B4%9E
+367,道松洞,mingshan,2,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-90,https://www.xuxiake.wiki/places/%E9%81%93%E6%9D%BE%E6%B4%9E
+368,野石岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1524,https://www.xuxiake.wiki/places/%E9%87%8E%E7%9F%B3%E5%B2%A9
+369,野石岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1535,https://www.xuxiake.wiki/places/%E9%87%8E%E7%9F%B3%E5%B2%A9
+370,野石岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1525,https://www.xuxiake.wiki/places/%E9%87%8E%E7%9F%B3%E5%B2%A9
+371,野石岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1536,https://www.xuxiake.wiki/places/%E9%87%8E%E7%9F%B3%E5%B2%A9
+372,金鸡洞,mingshan,2,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-96,https://www.xuxiake.wiki/places/%E9%87%91%E9%B8%A1%E6%B4%9E
+373,金鸡洞,jiangyou,2,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1123,https://www.xuxiake.wiki/places/%E9%87%91%E9%B8%A1%E6%B4%9E
+374,金鸡洞,mingshan,2,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-97,https://www.xuxiake.wiki/places/%E9%87%91%E9%B8%A1%E6%B4%9E
+375,金鸡洞,jiangyou,2,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1124,https://www.xuxiake.wiki/places/%E9%87%91%E9%B8%A1%E6%B4%9E
+376,铁旗岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-559,https://www.xuxiake.wiki/places/%E9%93%81%E6%97%97%E5%B2%A9
+377,铁旗岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-573,https://www.xuxiake.wiki/places/%E9%93%81%E6%97%97%E5%B2%A9
+378,铁旗岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-560,https://www.xuxiake.wiki/places/%E9%93%81%E6%97%97%E5%B2%A9
+379,铁旗岩,yuexi,2,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-574,https://www.xuxiake.wiki/places/%E9%93%81%E6%97%97%E5%B2%A9
+380,闭魔岩,mingshan,2,,,,,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-61,https://www.xuxiake.wiki/places/%E9%97%AD%E9%AD%94%E5%B2%A9
+381,闭魔岩,mingshan,2,,,,,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-62,https://www.xuxiake.wiki/places/%E9%97%AD%E9%AD%94%E5%B2%A9
+382,闭魔岩,mingshan,2,,,,,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-63,https://www.xuxiake.wiki/places/%E9%97%AD%E9%AD%94%E5%B2%A9
+383,青狮岩,yuexi,2,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-256,https://www.xuxiake.wiki/places/%E9%9D%92%E7%8B%AE%E5%B2%A9
+384,韶音洞,yuexi,2,西向,高二丈，东透而出约十丈,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-315,https://www.xuxiake.wiki/places/%E9%9F%B6%E9%9F%B3%E6%B4%9E
+385,飘岩,yuexi,2,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-555,https://www.xuxiake.wiki/places/%E9%A3%98%E5%B2%A9
+386,飞石窟,mingshan,2,,,,,hengshan,游恒山日记,https://www.xuxiake.wiki/chapters/hengshan#s-57,https://www.xuxiake.wiki/places/%E9%A3%9E%E7%9F%B3%E7%AA%9F
+387,飞龙岩,chu,2,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1118,https://www.xuxiake.wiki/places/%E9%A3%9E%E9%BE%99%E5%B2%A9
+388,马祖岩,jiangyou,2,,,玉溜交舞于外，玉帘环映于前,重岩叠窦之上，栏栅连空,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-267,https://www.xuxiake.wiki/places/%E9%A9%AC%E7%A5%96%E5%B2%A9
+389,鸡栖岩,mingshan,2,,,下一潭深碧,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-16,https://www.xuxiake.wiki/places/%E9%B8%A1%E6%A0%96%E5%B2%A9
+390,麻叶洞,chu,2,南向,大仅如斗,水穷于下,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-229,https://www.xuxiake.wiki/places/%E9%BA%BB%E5%8F%B6%E6%B4%9E
+391,鼓子岩,mingshan,2,,,,两石兀立如鼓,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-62,https://www.xuxiake.wiki/places/%E9%BC%93%E5%AD%90%E5%B2%A9
+392,鼓楼岩,mingshan,2,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-61,https://www.xuxiake.wiki/places/%E9%BC%93%E6%A5%BC%E5%B2%A9
+393,龙隐岩,yuexi,2,俱西向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-733,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90%E5%B2%A9
+394,龙隐洞,yuexi,2,西向,,有水自其东谷来,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-34,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90%E6%B4%9E
+395,龙须洞,mingshan,2,,,,,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-71,https://www.xuxiake.wiki/places/%E9%BE%99%E9%A1%BB%E6%B4%9E
+396,一百丈岩,mingshan,1,,,,胜可游,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-138,https://www.xuxiake.wiki/places/%E4%B8%80%E7%99%BE%E4%B8%88%E5%B2%A9
+397,七宝岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1633,https://www.xuxiake.wiki/places/%E4%B8%83%E5%AE%9D%E5%B2%A9
+398,七窍通天,dian,1,,,,屏斜障 | 裂窍四五 | 若窗櫺户牖 | 交透叠印,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-389,https://www.xuxiake.wiki/places/%E4%B8%83%E7%AA%8D%E9%80%9A%E5%A4%A9
+399,万华岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1594,https://www.xuxiake.wiki/places/%E4%B8%87%E5%8D%8E%E5%B2%A9
+400,万年冰,mingshan,1,,,,阴崖悬冰数百丈,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-73,https://www.xuxiake.wiki/places/%E4%B8%87%E5%B9%B4%E5%86%B0
+401,万象,zazhu,1,,,,,yandong,游颜洞记,https://www.xuxiake.wiki/chapters/yandong#s-23,https://www.xuxiake.wiki/places/%E4%B8%87%E8%B1%A1
+402,三仙石,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-600,https://www.xuxiake.wiki/places/%E4%B8%89%E4%BB%99%E7%9F%B3
+403,三台,mingshan,1,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-35,https://www.xuxiake.wiki/places/%E4%B8%89%E5%8F%B0
+404,三明洞,qian,1,,,,,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-116,https://www.xuxiake.wiki/places/%E4%B8%89%E6%98%8E%E6%B4%9E
+405,三生石,zhe,1,,,,骨态嶙峋,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-93,https://www.xuxiake.wiki/places/%E4%B8%89%E7%94%9F%E7%9F%B3
+406,三门岩,yuexi,1,,,,危崖 | 中辟横窍 | 一带垂柱 | 分楞齐列,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-771,https://www.xuxiake.wiki/places/%E4%B8%89%E9%97%A8%E5%B2%A9
+407,下庄,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1502,https://www.xuxiake.wiki/places/%E4%B8%8B%E5%BA%84
+408,东林洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-759,https://www.xuxiake.wiki/places/%E4%B8%9C%E6%9E%97%E6%B4%9E
+409,中岩,mingshan,1,,,,,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-42,https://www.xuxiake.wiki/places/%E4%B8%AD%E5%B2%A9
+410,中洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-175,https://www.xuxiake.wiki/places/%E4%B8%AD%E6%B4%9E
+411,中隐诸洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1559,https://www.xuxiake.wiki/places/%E4%B8%AD%E9%9A%90%E8%AF%B8%E6%B4%9E
+412,临江门峡,chu,1,,,洞须秉炬入,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1958,https://www.xuxiake.wiki/places/%E4%B8%B4%E6%B1%9F%E9%97%A8%E5%B3%A1
+413,丹砂,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1234,https://www.xuxiake.wiki/places/%E4%B8%B9%E7%A0%82
+414,丹穴,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1235,https://www.xuxiake.wiki/places/%E4%B8%B9%E7%A9%B4
+415,丹霞遗蜕洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-719,https://www.xuxiake.wiki/places/%E4%B8%B9%E9%9C%9E%E9%81%97%E8%9C%95%E6%B4%9E
+416,乐盛洞,yuexi,1,洞门西向,高穹而中平,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-554,https://www.xuxiake.wiki/places/%E4%B9%90%E7%9B%9B%E6%B4%9E
+417,九曲龙宫,dian,1,门俱西向,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-451,https://www.xuxiake.wiki/places/%E4%B9%9D%E6%9B%B2%E9%BE%99%E5%AE%AB
+418,九疑峒,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1323,https://www.xuxiake.wiki/places/%E4%B9%9D%E7%96%91%E5%B3%92
+419,九真洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-331,https://www.xuxiake.wiki/places/%E4%B9%9D%E7%9C%9F%E6%B4%9E
+420,九重,dian,1,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-289,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%87%8D
+421,九重楼,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-67,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%87%8D%E6%A5%BC
+422,九龙,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1079,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%BE%99
+423,九龙岩,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1185,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%BE%99%E5%B2%A9
+424,九龙西峰高悬洞,yuexi,1,其门东向,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-742,https://www.xuxiake.wiki/places/%E4%B9%9D%E9%BE%99%E8%A5%BF%E5%B3%B0%E9%AB%98%E6%82%AC%E6%B4%9E
+425,书林,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1159,https://www.xuxiake.wiki/places/%E4%B9%A6%E6%9E%97
+426,乳洞,yuexi,1,,,水由下出,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-170,https://www.xuxiake.wiki/places/%E4%B9%B3%E6%B4%9E
+427,争奇门,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1397,https://www.xuxiake.wiki/places/%E4%BA%89%E5%A5%87%E9%97%A8
+428,二仙洞,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1122,https://www.xuxiake.wiki/places/%E4%BA%8C%E4%BB%99%E6%B4%9E
+429,二十四矶,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1906,https://www.xuxiake.wiki/places/%E4%BA%8C%E5%8D%81%E5%9B%9B%E7%9F%B6
+430,云津洞,zazhu,1,,,,,yandong,游颜洞记,https://www.xuxiake.wiki/chapters/yandong#s-31,https://www.xuxiake.wiki/places/%E4%BA%91%E6%B4%A5%E6%B4%9E
+431,五更天,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-68,https://www.xuxiake.wiki/places/%E4%BA%94%E6%9B%B4%E5%A4%A9
+432,五柱山岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1361,https://www.xuxiake.wiki/places/%E4%BA%94%E6%9F%B1%E5%B1%B1%E5%B2%A9
+433,五虎出洞,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-172,https://www.xuxiake.wiki/places/%E4%BA%94%E8%99%8E%E5%87%BA%E6%B4%9E
+434,人面石,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-87,https://www.xuxiake.wiki/places/%E4%BA%BA%E9%9D%A2%E7%9F%B3
+435,仙人座,mingshan,1,,,,如琢削而成者,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-56,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BA%BA%E5%BA%A7
+436,仙人指迹,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-104,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BA%BA%E6%8C%87%E8%BF%B9
+437,仙人榜,mingshan,1,,,,黄痕一方，中间绿字宛然可辨,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-102,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BA%BA%E6%A6%9C
+438,仙人洞,qian,1,,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-244,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BA%BA%E6%B4%9E
+439,仙人田,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BA%BA%E7%94%B0
+440,仙人鞋,mingshan,1,,,,,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-37,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BA%BA%E9%9E%8B
+441,仙侣岩,mingshan,1,,,泉滴沥于中,飞崖上突,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-88,https://www.xuxiake.wiki/places/%E4%BB%99%E4%BE%A3%E5%B2%A9
+442,仙女排驾,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-788,https://www.xuxiake.wiki/places/%E4%BB%99%E5%A5%B3%E6%8E%92%E9%A9%BE
+443,仙床,dian,1,,,,恰如匡床 | 虽小而可憩可卧,dian-9,滇游日记九,https://www.xuxiake.wiki/chapters/dian-9#s-484,https://www.xuxiake.wiki/places/%E4%BB%99%E5%BA%8A
+444,仙桃石,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1649,https://www.xuxiake.wiki/places/%E4%BB%99%E6%A1%83%E7%9F%B3
+445,仙楼岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1150,https://www.xuxiake.wiki/places/%E4%BB%99%E6%A5%BC%E5%B2%A9
+446,仙源洞府,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-80,https://www.xuxiake.wiki/places/%E4%BB%99%E6%BA%90%E6%B4%9E%E5%BA%9C
+447,仙灯洞,mingshan,1,洞南向,,,,huangshan-2,后游黄山日记,https://www.xuxiake.wiki/chapters/huangshan-2#s-78,https://www.xuxiake.wiki/places/%E4%BB%99%E7%81%AF%E6%B4%9E
+448,仙迹岩,yuexi,1,洞口亦东南向,,,外亦高朗,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-608,https://www.xuxiake.wiki/places/%E4%BB%99%E8%BF%B9%E5%B2%A9
+449,仙钟,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E4%BB%99%E9%92%9F
+450,仙鼓,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E4%BB%99%E9%BC%93
+451,仙龟,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-91,https://www.xuxiake.wiki/places/%E4%BB%99%E9%BE%9F
+452,伏波试剑石,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-373,https://www.xuxiake.wiki/places/%E4%BC%8F%E6%B3%A2%E8%AF%95%E5%89%91%E7%9F%B3
+453,伏狮崖,mingshan,1,,,,,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-104,https://www.xuxiake.wiki/places/%E4%BC%8F%E7%8B%AE%E5%B4%96
+454,伏羲洞,mingshan,1,,,,洞颇阴森,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-89,https://www.xuxiake.wiki/places/%E4%BC%8F%E7%BE%B2%E6%B4%9E
+455,伏虎岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-51,https://www.xuxiake.wiki/places/%E4%BC%8F%E8%99%8E%E5%B2%A9
+456,会仙一洞,yuexi,1,北向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1462,https://www.xuxiake.wiki/places/%E4%BC%9A%E4%BB%99%E4%B8%80%E6%B4%9E
+457,会仙台,mingshan,1,,,,像群仙，环列无隙,hengshan,游恒山日记,https://www.xuxiake.wiki/chapters/hengshan#s-61,https://www.xuxiake.wiki/places/%E4%BC%9A%E4%BB%99%E5%8F%B0
+458,佛子岩,yuexi,1,,三层,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-820,https://www.xuxiake.wiki/places/%E4%BD%9B%E5%AD%90%E5%B2%A9
+459,佛子岭北岩,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-357,https://www.xuxiake.wiki/places/%E4%BD%9B%E5%AD%90%E5%B2%AD%E5%8C%97%E5%B2%A9
+460,佛子岭南岩,yuexi,1,南向,,石涧天成若槽,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-367,https://www.xuxiake.wiki/places/%E4%BD%9B%E5%AD%90%E5%B2%AD%E5%8D%97%E5%B2%A9
+461,佛子岭西北岩,yuexi,1,东向,,穴地下坠,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-373,https://www.xuxiake.wiki/places/%E4%BD%9B%E5%AD%90%E5%B2%AD%E8%A5%BF%E5%8C%97%E5%B2%A9
+462,佛子洞,yuexi,1,南向,,,石耸立如台 | 巨石柱，如屏中峙 | 龙虎交两旁,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-840,https://www.xuxiake.wiki/places/%E4%BD%9B%E5%AD%90%E6%B4%9E
+463,偏穴,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1017,https://www.xuxiake.wiki/places/%E5%81%8F%E7%A9%B4
+464,偏门,yuexi,1,,长四十丈，阔十余丈，高二十余丈,,倒垂之柱，千条万缕 | 飞驾之悬台 | 剜空之卷室 | 排云透夹之门,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1045,https://www.xuxiake.wiki/places/%E5%81%8F%E9%97%A8
+465,僧坐石,mingshan,1,,,,突起，作面壁状,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-98,https://www.xuxiake.wiki/places/%E5%83%A7%E5%9D%90%E7%9F%B3
+466,元珠,mingshan,1,,,,,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-33,https://www.xuxiake.wiki/places/%E5%85%83%E7%8F%A0
+467,八仙岩,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-218,https://www.xuxiake.wiki/places/%E5%85%AB%E4%BB%99%E5%B2%A9
+468,六洞,qian,1,,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-392,https://www.xuxiake.wiki/places/%E5%85%AD%E6%B4%9E
+469,内岩,mingshan,1,,,,飞泉飘洒,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-54,https://www.xuxiake.wiki/places/%E5%86%85%E5%B2%A9
+470,冠岩,yuexi,1,,,,突崖层出,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1336,https://www.xuxiake.wiki/places/%E5%86%A0%E5%B2%A9
+471,冰壶洞,zhe,1,,,流水自洞后穿内门西出,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-290,https://www.xuxiake.wiki/places/%E5%86%B0%E5%A3%B6%E6%B4%9E
+472,冷水岩,yuexi,1,,,涧中有浣而汲者,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-416,https://www.xuxiake.wiki/places/%E5%86%B7%E6%B0%B4%E5%B2%A9
+473,凌虚岩,mingshan,1,,,,嘉木尤深密 | 紫翠之色,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-97,https://www.xuxiake.wiki/places/%E5%87%8C%E8%99%9A%E5%B2%A9
+474,凤凰岩,yuexi,1,,,,双崖壁立,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1590,https://www.xuxiake.wiki/places/%E5%87%A4%E5%87%B0%E5%B2%A9
+475,凤头岩,chu,1,洞门东北向,,溪流自桥即伏石间,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1448,https://www.xuxiake.wiki/places/%E5%87%A4%E5%A4%B4%E5%B2%A9
+476,凤眼石,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-787,https://www.xuxiake.wiki/places/%E5%87%A4%E7%9C%BC%E7%9F%B3
+477,出水崖,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-913,https://www.xuxiake.wiki/places/%E5%87%BA%E6%B0%B4%E5%B4%96
+478,列神之岩,yuexi,1,,浅不旁通,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1458,https://www.xuxiake.wiki/places/%E5%88%97%E7%A5%9E%E4%B9%8B%E5%B2%A9
+479,刘仙,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-635,https://www.xuxiake.wiki/places/%E5%88%98%E4%BB%99
+480,刘公洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-470,https://www.xuxiake.wiki/places/%E5%88%98%E5%85%AC%E6%B4%9E
+481,刘岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-577,https://www.xuxiake.wiki/places/%E5%88%98%E5%B2%A9
+482,刘岩洞,yuexi,1,洞门西向,,东下渊黑,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-634,https://www.xuxiake.wiki/places/%E5%88%98%E5%B2%A9%E6%B4%9E
+483,初祖洞,mingshan,1,,洞深二丈,,,songshan,游嵩山日记,https://www.xuxiake.wiki/chapters/songshan#s-160,https://www.xuxiake.wiki/places/%E5%88%9D%E7%A5%96%E6%B4%9E
+484,北廊岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-58,https://www.xuxiake.wiki/places/%E5%8C%97%E5%BB%8A%E5%B2%A9
+485,北溪寒洞,dian,1,,,北溪水所从出,,dian-3,滇游日记三,https://www.xuxiake.wiki/chapters/dian-3#s-654,https://www.xuxiake.wiki/places/%E5%8C%97%E6%BA%AA%E5%AF%92%E6%B4%9E
+486,北牖洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-530,https://www.xuxiake.wiki/places/%E5%8C%97%E7%89%96%E6%B4%9E
+487,北牖洞天,yuexi,1,其门南向,高二丈，深五丈,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-334,https://www.xuxiake.wiki/places/%E5%8C%97%E7%89%96%E6%B4%9E%E5%A4%A9
+488,十八龙田,qian,1,,,,,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-349,https://www.xuxiake.wiki/places/%E5%8D%81%E5%85%AB%E9%BE%99%E7%94%B0
+489,千丈崖,jiangyou,1,,,,上刺层霄，下插九地,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1111,https://www.xuxiake.wiki/places/%E5%8D%83%E4%B8%88%E5%B4%96
+490,千佛洞,mingshan,1,,,,,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-39,https://www.xuxiake.wiki/places/%E5%8D%83%E4%BD%9B%E6%B4%9E
+491,千尺幢,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-15,https://www.xuxiake.wiki/places/%E5%8D%83%E5%B0%BA%E5%B9%A2
+492,华景洞,yuexi,1,洞门东向,,前有大池,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-663,https://www.xuxiake.wiki/places/%E5%8D%8E%E6%99%AF%E6%B4%9E
+493,南山岚洞,qian,1,,,,,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-290,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B1%B1%E5%B2%9A%E6%B4%9E
+494,南山洞,qian,1,,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-491,https://www.xuxiake.wiki/places/%E5%8D%97%E5%B1%B1%E6%B4%9E
+495,南极洞,yuexi,1,北向,不甚深,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-690,https://www.xuxiake.wiki/places/%E5%8D%97%E6%9E%81%E6%B4%9E
+496,南碧霄洞,mingshan,1,,,,轩爽无他奇,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-168,https://www.xuxiake.wiki/places/%E5%8D%97%E7%A2%A7%E9%9C%84%E6%B4%9E
+497,卢僧洞,yuexi,1,其门亦西向,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1150,https://www.xuxiake.wiki/places/%E5%8D%A2%E5%83%A7%E6%B4%9E
+498,卧佛岩,dian,1,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-640,https://www.xuxiake.wiki/places/%E5%8D%A7%E4%BD%9B%E5%B2%A9
+499,卧龙石,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1074,https://www.xuxiake.wiki/places/%E5%8D%A7%E9%BE%99%E7%9F%B3
+500,双峰洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-158,https://www.xuxiake.wiki/places/%E5%8F%8C%E5%B3%B0%E6%B4%9E
+501,双明洞,qian,1,,,水皆下透穴地,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-609,https://www.xuxiake.wiki/places/%E5%8F%8C%E6%98%8E%E6%B4%9E
+502,双龙,zhe,1,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-366,https://www.xuxiake.wiki/places/%E5%8F%8C%E9%BE%99
+503,叠彩岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-348,https://www.xuxiake.wiki/places/%E5%8F%A0%E5%BD%A9%E5%B2%A9
+504,古梅洞,mingshan,1,,,,驾大石而成者,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-34,https://www.xuxiake.wiki/places/%E5%8F%A4%E6%A2%85%E6%B4%9E
+505,古鼎铁旗岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-553,https://www.xuxiake.wiki/places/%E5%8F%A4%E9%BC%8E%E9%93%81%E6%97%97%E5%B2%A9
+506,右军崖,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-685,https://www.xuxiake.wiki/places/%E5%8F%B3%E5%86%9B%E5%B4%96
+507,吉样,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1004,https://www.xuxiake.wiki/places/%E5%90%89%E6%A0%B7
+508,后岩水洞,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1003,https://www.xuxiake.wiki/places/%E5%90%8E%E5%B2%A9%E6%B0%B4%E6%B4%9E
+509,后洞,dian,1,,逼仄深坠,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-31,https://www.xuxiake.wiki/places/%E5%90%8E%E6%B4%9E
+510,后营东山洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-479,https://www.xuxiake.wiki/places/%E5%90%8E%E8%90%A5%E4%B8%9C%E5%B1%B1%E6%B4%9E
+511,后门,yuexi,1,,,,倒垂之柱 | 飞驾之悬台 | 剜空之卷室,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1045,https://www.xuxiake.wiki/places/%E5%90%8E%E9%97%A8
+512,向武之瑯山岩,yuexi,1,,,,南北直透,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-380,https://www.xuxiake.wiki/places/%E5%90%91%E6%AD%A6%E4%B9%8B%E7%91%AF%E5%B1%B1%E5%B2%A9
+513,吕公洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-830,https://www.xuxiake.wiki/places/%E5%90%95%E5%85%AC%E6%B4%9E
+514,含珠岩,mingshan,1,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-49,https://www.xuxiake.wiki/places/%E5%90%AB%E7%8F%A0%E5%B2%A9
+515,启母石,mingshan,1,,大如数间屋,,,songshan,游嵩山日记,https://www.xuxiake.wiki/chapters/songshan#s-108,https://www.xuxiake.wiki/places/%E5%90%AF%E6%AF%8D%E7%9F%B3
+516,吴公洞,mingshan,1,,更深敞,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-65,https://www.xuxiake.wiki/places/%E5%90%B4%E5%85%AC%E6%B4%9E
+517,和合岩,yuexi,1,东向,,,南裂成峡 | 峡东壁上镌和、合二仙像 | 衣褶妙若天然,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-933,https://www.xuxiake.wiki/places/%E5%92%8C%E5%90%88%E5%B2%A9
+518,响声岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-20,https://www.xuxiake.wiki/places/%E5%93%8D%E5%A3%B0%E5%B2%A9
+519,嘉莲,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-521,https://www.xuxiake.wiki/places/%E5%98%89%E8%8E%B2
+520,回龙口,jiangyou,1,,,,交锁曲折 | 一洞天,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-684,https://www.xuxiake.wiki/places/%E5%9B%9E%E9%BE%99%E5%8F%A3
+521,回龙洞,jiangyou,1,,,水流其间,环峰凹辟 | 平畴一围 | 地圆整如砥 | 山环绕如城,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-683,https://www.xuxiake.wiki/places/%E5%9B%9E%E9%BE%99%E6%B4%9E
+522,堡北岩,yuexi,1,东向,深五六丈,,后洼而下,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-471,https://www.xuxiake.wiki/places/%E5%A0%A1%E5%8C%97%E5%B2%A9
+523,夕阳,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-522,https://www.xuxiake.wiki/places/%E5%A4%95%E9%98%B3
+524,外岩,mingshan,1,,,,,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-56,https://www.xuxiake.wiki/places/%E5%A4%96%E5%B2%A9
+525,大字岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1291,https://www.xuxiake.wiki/places/%E5%A4%A7%E5%AD%97%E5%B2%A9
+526,大廪石,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-61,https://www.xuxiake.wiki/places/%E5%A4%A7%E5%BB%AA%E7%9F%B3
+527,大水,dian,1,,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-189,https://www.xuxiake.wiki/places/%E5%A4%A7%E6%B0%B4
+528,大石岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1270,https://www.xuxiake.wiki/places/%E5%A4%A7%E7%9F%B3%E5%B2%A9
+529,大石洞,zazhu,1,洞门东瞰大海,,,石质玲透 | 裂隙森柱,taihua-ji,游太华山记,https://www.xuxiake.wiki/chapters/taihua-ji#s-53,https://www.xuxiake.wiki/places/%E5%A4%A7%E7%9F%B3%E6%B4%9E
+530,天庆岩,yuexi,1,,,,入数丈 | 两峡复合,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1568,https://www.xuxiake.wiki/places/%E5%A4%A9%E5%BA%86%E5%B2%A9
+531,天然坐,mingshan,1,,,,,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-52,https://www.xuxiake.wiki/places/%E5%A4%A9%E7%84%B6%E5%9D%90
+532,天牌,mingshan,1,,,,黄痕一方 | 中间绿字宛然可辨,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-102,https://www.xuxiake.wiki/places/%E5%A4%A9%E7%89%8C
+533,天王石,dian,1,东向而峙,高三丈,,东面平削 | 镌三大天王像,dian-7,滇游日记七,https://www.xuxiake.wiki/chapters/dian-7#s-484,https://www.xuxiake.wiki/places/%E5%A4%A9%E7%8E%8B%E7%9F%B3
+534,天窗,mingshan,1,,,,一窦透明,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-97,https://www.xuxiake.wiki/places/%E5%A4%A9%E7%AA%97
+535,天门,mingshan,1,,,,两壁夹立,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-74,https://www.xuxiake.wiki/places/%E5%A4%A9%E9%97%A8
+536,天门洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1313,https://www.xuxiake.wiki/places/%E5%A4%A9%E9%97%A8%E6%B4%9E
+537,天龙峒,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-239,https://www.xuxiake.wiki/places/%E5%A4%A9%E9%BE%99%E5%B3%92
+538,太子岩,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-86,https://www.xuxiake.wiki/places/%E5%A4%AA%E5%AD%90%E5%B2%A9
+539,太子洞,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-36,https://www.xuxiake.wiki/places/%E5%A4%AA%E5%AD%90%E6%B4%9E
+540,太子玄关,zazhu,1,,,,琼台中悬 | 凌灏爽 | 上透 | 转虚灵,jishan-1,鸡山志略一,https://www.xuxiake.wiki/chapters/jishan-1#s-13,https://www.xuxiake.wiki/places/%E5%A4%AA%E5%AD%90%E7%8E%84%E5%85%B3
+541,太子过玄关,dian,1,,,,耸石 | 攒隙成台 | 危崖万仞 | 栈木以通,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-440,https://www.xuxiake.wiki/places/%E5%A4%AA%E5%AD%90%E8%BF%87%E7%8E%84%E5%85%B3
+542,太平岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-503,https://www.xuxiake.wiki/places/%E5%A4%AA%E5%B9%B3%E5%B2%A9
+543,婆婆岩,yuexi,1,,,,岩高路绝 | 可望而不可到,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1389,https://www.xuxiake.wiki/places/%E5%A9%86%E5%A9%86%E5%B2%A9
+544,媳妇石,chu,1,,,,一崖 | 从山半削出 | 下插江底 | 特立而起,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1905,https://www.xuxiake.wiki/places/%E5%AA%B3%E5%A6%87%E7%9F%B3
+545,官材石,jiangyou,1,,,,一山崖石嶙峋,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-788,https://www.xuxiake.wiki/places/%E5%AE%98%E6%9D%90%E7%9F%B3
+546,定稔,yuexi,1,,,,以奇著,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1004,https://www.xuxiake.wiki/places/%E5%AE%9A%E7%A8%94
+547,宝盖,yuexi,1,,,,列重门 | 中层 | 上层 | 回叠取胜,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1349,https://www.xuxiake.wiki/places/%E5%AE%9D%E7%9B%96
+548,寿山福（地）,yuexi,1,,,,大镌「寿山福（地）」四大字 | 法甚古异 | 列柱纵横 | 明窍外透,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-464,https://www.xuxiake.wiki/places/%E5%AF%BF%E5%B1%B1%E7%A6%8F%EF%BC%88%E5%9C%B0%EF%BC%89
+549,射虎岩,jiangyou,1,,,,一山东西环转 | 南连北豁 | 上穹下逊 | 裂成平窍,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-193,https://www.xuxiake.wiki/places/%E5%B0%84%E8%99%8E%E5%B2%A9
+550,将军岩,mingshan,1,,,,,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-70,https://www.xuxiake.wiki/places/%E5%B0%86%E5%86%9B%E5%B2%A9
+551,小暑洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1016,https://www.xuxiake.wiki/places/%E5%B0%8F%E6%9A%91%E6%B4%9E
+552,小独山岩,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-387,https://www.xuxiake.wiki/places/%E5%B0%8F%E7%8B%AC%E5%B1%B1%E5%B2%A9
+553,小观岩,yuexi,1,北向,内不甚深,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-981,https://www.xuxiake.wiki/places/%E5%B0%8F%E8%A7%82%E5%B2%A9
+554,小酉,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1215,https://www.xuxiake.wiki/places/%E5%B0%8F%E9%85%89
+555,屏柱,yuexi,1,,,,擎天柱 | 犀牛望月 | 莺嘴 | 石船,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1358,https://www.xuxiake.wiki/places/%E5%B1%8F%E6%9F%B1
+556,山口峒,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1342,https://www.xuxiake.wiki/places/%E5%B1%B1%E5%8F%A3%E5%B3%92
+557,山岩,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-563,https://www.xuxiake.wiki/places/%E5%B1%B1%E5%B2%A9
+558,希真岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-15,https://www.xuxiake.wiki/places/%E5%B8%8C%E7%9C%9F%E5%B2%A9
+559,幔天帐,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E5%B9%94%E5%A4%A9%E5%B8%90
+560,干洞,zhe,1,,三十丈后,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-150,https://www.xuxiake.wiki/places/%E5%B9%B2%E6%B4%9E
+561,平地,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-888,https://www.xuxiake.wiki/places/%E5%B9%B3%E5%9C%B0
+562,平地岩,yuexi,1,南向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-934,https://www.xuxiake.wiki/places/%E5%B9%B3%E5%9C%B0%E5%B2%A9
+563,庆林后岩,yuexi,1,,,,幽不能悉,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1458,https://www.xuxiake.wiki/places/%E5%BA%86%E6%9E%97%E5%90%8E%E5%B2%A9
+564,应感岩,jiangyou,1,西向,,,巨壑矗峭 | 环成一窝 | 凭虚缀壁,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-437,https://www.xuxiake.wiki/places/%E5%BA%94%E6%84%9F%E5%B2%A9
+565,廖仙岩,jiangyou,1,,,,瞰江,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-941,https://www.xuxiake.wiki/places/%E5%BB%96%E4%BB%99%E5%B2%A9
+566,张丹霞墓洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-685,https://www.xuxiake.wiki/places/%E5%BC%A0%E4%B8%B9%E9%9C%9E%E5%A2%93%E6%B4%9E
+567,张岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-118,https://www.xuxiake.wiki/places/%E5%BC%A0%E5%B2%A9
+568,弹丸岩,yuexi,1,,,,清岩洞,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-466,https://www.xuxiake.wiki/places/%E5%BC%B9%E4%B8%B8%E5%B2%A9
+569,弹子岩,yuexi,1,,,,洞口平夷 | 坐百客不啻,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-358,https://www.xuxiake.wiki/places/%E5%BC%B9%E5%AD%90%E5%B2%A9
+570,徐仙岩,mingshan,1,,,,石壁不可通 | 峭壁无阶 | 深密莫辨,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-113,https://www.xuxiake.wiki/places/%E5%BE%90%E4%BB%99%E5%B2%A9
+571,怡云,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-737,https://www.xuxiake.wiki/places/%E6%80%A1%E4%BA%91
+572,悬龙脊,qian,1,,,,石脊 | 自洞顶附壁直垂而下 | 鳞甲宛然 | 神物浮动之势,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-348,https://www.xuxiake.wiki/places/%E6%82%AC%E9%BE%99%E8%84%8A
+573,打虎岩,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-171,https://www.xuxiake.wiki/places/%E6%89%93%E8%99%8E%E5%B2%A9
+574,护珠岩,yuexi,1,,,,支窦傍午 | 上下交错 | 崄巇莫逾,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-574,https://www.xuxiake.wiki/places/%E6%8A%A4%E7%8F%A0%E5%B2%A9
+575,挂榜崖,chu,1,,,嵌入成潭,色间黄白 | 外方整而中界三分,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1948,https://www.xuxiake.wiki/places/%E6%8C%82%E6%A6%9C%E5%B4%96
+576,捣药槽,chu,1,,,,子房炼丹池 | 仙人指迹,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-104,https://www.xuxiake.wiki/places/%E6%8D%A3%E8%8D%AF%E6%A7%BD
+577,擎天柱,yuexi,1,,,,犀牛望月 | 莺嘴 | 石船,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1358,https://www.xuxiake.wiki/places/%E6%93%8E%E5%A4%A9%E6%9F%B1
+578,文殊岩,zazhu,1,,,,,taihua-ji,游太华山记,https://www.xuxiake.wiki/chapters/taihua-ji#s-24,https://www.xuxiake.wiki/places/%E6%96%87%E6%AE%8A%E5%B2%A9
+579,斜洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1307,https://www.xuxiake.wiki/places/%E6%96%9C%E6%B4%9E
+580,新妇岩,yuexi,1,,,,如妇人搭帔簪花 | 如仙掌舒空 | 如二人并立,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1548,https://www.xuxiake.wiki/places/%E6%96%B0%E5%A6%87%E5%B2%A9
+581,无极洞,mingshan,1,,,,,songshan,游嵩山日记,https://www.xuxiake.wiki/chapters/songshan#s-96,https://www.xuxiake.wiki/places/%E6%97%A0%E6%9E%81%E6%B4%9E
+582,日月岩,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-18,https://www.xuxiake.wiki/places/%E6%97%A5%E6%9C%88%E5%B2%A9
+583,明月洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-636,https://www.xuxiake.wiki/places/%E6%98%8E%E6%9C%88%E6%B4%9E
+584,明月洞,yuexi,1,洞门亦西向,高缀危崖之半，上削千尺，下临重壑,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-637,https://www.xuxiake.wiki/places/%E6%98%8E%E6%9C%88%E6%B4%9E
+585,昭阳,dian,1,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-172,https://www.xuxiake.wiki/places/%E6%98%AD%E9%98%B3
+586,晏仙岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-15,https://www.xuxiake.wiki/places/%E6%99%8F%E4%BB%99%E5%B2%A9
+587,晒谷石,mingshan,1,,,,,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-56,https://www.xuxiake.wiki/places/%E6%99%92%E8%B0%B7%E7%9F%B3
+588,普陀洞,dian,1,,穴在崆底甚深,热水洞，门甚隘而中颇宽，其水自洞底涌出如沸汤,九炁台可煮卵 | 此可縻肉,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-92,https://www.xuxiake.wiki/places/%E6%99%AE%E9%99%80%E6%B4%9E
+589,曹家石,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-22,https://www.xuxiake.wiki/places/%E6%9B%B9%E5%AE%B6%E7%9F%B3
+590,月到岩,chu,1,东向,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-41,https://www.xuxiake.wiki/places/%E6%9C%88%E5%88%B0%E5%B2%A9
+591,月牙,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-737,https://www.xuxiake.wiki/places/%E6%9C%88%E7%89%99
+592,月牙岩,yuexi,1,西向,,,叠石通磴,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-756,https://www.xuxiake.wiki/places/%E6%9C%88%E7%89%99%E5%B2%A9
+593,朝真,zhe,1,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-366,https://www.xuxiake.wiki/places/%E6%9C%9D%E7%9C%9F
+594,木龙南洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-870,https://www.xuxiake.wiki/places/%E6%9C%A8%E9%BE%99%E5%8D%97%E6%B4%9E
+595,朱陵大沥洞天,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-330,https://www.xuxiake.wiki/places/%E6%9C%B1%E9%99%B5%E5%A4%A7%E6%B2%A5%E6%B4%9E%E5%A4%A9
+596,朱陵涧,chu,1,东向,高五尺,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-455,https://www.xuxiake.wiki/places/%E6%9C%B1%E9%99%B5%E6%B6%A7
+597,李岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1291,https://www.xuxiake.wiki/places/%E6%9D%8E%E5%B2%A9
+598,李相公岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1289,https://www.xuxiake.wiki/places/%E6%9D%8E%E7%9B%B8%E5%85%AC%E5%B2%A9
+599,杜辖岩,mingshan,1,,,,有曲槛悬楼,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-152,https://www.xuxiake.wiki/places/%E6%9D%9C%E8%BE%96%E5%B2%A9
+600,来仙洞,yuexi,1,,,,乳柱分楞 | 窗户历历 | 内若行廊 | 玲珑似可远达,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1302,https://www.xuxiake.wiki/places/%E6%9D%A5%E4%BB%99%E6%B4%9E
+601,杨文广洞,yuexi,1,,甚深杳,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-733,https://www.xuxiake.wiki/places/%E6%9D%A8%E6%96%87%E5%B9%BF%E6%B4%9E
+602,杨梅下洞,chu,1,,,烂泥河者,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1232,https://www.xuxiake.wiki/places/%E6%9D%A8%E6%A2%85%E4%B8%8B%E6%B4%9E
+603,板嶂岩,mingshan,1,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-52,https://www.xuxiake.wiki/places/%E6%9D%BF%E5%B6%82%E5%B2%A9
+604,板洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1436,https://www.xuxiake.wiki/places/%E6%9D%BF%E6%B4%9E
+605,枕头石,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-955,https://www.xuxiake.wiki/places/%E6%9E%95%E5%A4%B4%E7%9F%B3
+606,架壑舟,mingshan,1,,,,虚舟宛然,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-100,https://www.xuxiake.wiki/places/%E6%9E%B6%E5%A3%91%E8%88%9F
+607,架梯岩,yuexi,1,穴门下伏,,水道中贯,石峰中立 | 岩口高列,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1715,https://www.xuxiake.wiki/places/%E6%9E%B6%E6%A2%AF%E5%B2%A9
+608,栖霞大洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-759,https://www.xuxiake.wiki/places/%E6%A0%96%E9%9C%9E%E5%A4%A7%E6%B4%9E
+609,桥岩,mingshan,1,,,,,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-36,https://www.xuxiake.wiki/places/%E6%A1%A5%E5%B2%A9
+610,桥崖,mingshan,1,,,,,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-26,https://www.xuxiake.wiki/places/%E6%A1%A5%E5%B4%96
+611,梁洞,dian,1,,,,,dian-2,滇游日记二,https://www.xuxiake.wiki/chapters/dian-2#s-166,https://www.xuxiake.wiki/places/%E6%A2%81%E6%B4%9E
+612,梅洞,mingshan,1,,,,有罅成门,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-34,https://www.xuxiake.wiki/places/%E6%A2%85%E6%B4%9E
+613,梅洞,mingshan,1,,,,驾大石而成者 | 有罅成门,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-34,https://www.xuxiake.wiki/places/%E6%A2%85%E6%B4%9E
+614,梅田洞,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-966,https://www.xuxiake.wiki/places/%E6%A2%85%E7%94%B0%E6%B4%9E
+615,梅花岩,jiangyou,1,石隙东向,,,可卧可憩,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-364,https://www.xuxiake.wiki/places/%E6%A2%85%E8%8A%B1%E5%B2%A9
+616,梵音洞,qian,1,西向为门,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-248,https://www.xuxiake.wiki/places/%E6%A2%B5%E9%9F%B3%E6%B4%9E
+617,棋盘台,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-31,https://www.xuxiake.wiki/places/%E6%A3%8B%E7%9B%98%E5%8F%B0
+618,棺材石,yuexi,1,,,深处有溪成潭,下跨石为梁 | 上则空透影,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-539,https://www.xuxiake.wiki/places/%E6%A3%BA%E6%9D%90%E7%9F%B3
+619,榜岩洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1709,https://www.xuxiake.wiki/places/%E6%A6%9C%E5%B2%A9%E6%B4%9E
+620,横洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1502,https://www.xuxiake.wiki/places/%E6%A8%AA%E6%B4%9E
+621,横洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1502,https://www.xuxiake.wiki/places/%E6%A8%AA%E6%B4%9E
+622,止岩,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-397,https://www.xuxiake.wiki/places/%E6%AD%A2%E5%B2%A9
+623,正洞,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1023,https://www.xuxiake.wiki/places/%E6%AD%A3%E6%B4%9E
+624,毗卢洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1772,https://www.xuxiake.wiki/places/%E6%AF%97%E5%8D%A2%E6%B4%9E
+625,毛女洞,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-34,https://www.xuxiake.wiki/places/%E6%AF%9B%E5%A5%B3%E6%B4%9E
+626,水帘石树,dian,1,,,,,dian-11,滇游日记十一,https://www.xuxiake.wiki/chapters/dian-11#s-432,https://www.xuxiake.wiki/places/%E6%B0%B4%E5%B8%98%E7%9F%B3%E6%A0%91
+627,水月观洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1095,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%9C%88%E8%A7%82%E6%B4%9E
+628,水洞口,chu,1,,深不能渡,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1451,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%B4%9E%E5%8F%A3
+629,水源,zhe,1,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-366,https://www.xuxiake.wiki/places/%E6%B0%B4%E6%BA%90
+630,永南洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1236,https://www.xuxiake.wiki/places/%E6%B0%B8%E5%8D%97%E6%B4%9E
+631,沉香石,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1640,https://www.xuxiake.wiki/places/%E6%B2%89%E9%A6%99%E7%9F%B3
+632,洞仙,mingshan,1,倚峰北向,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-200,https://www.xuxiake.wiki/places/%E6%B4%9E%E4%BB%99
+633,海源上洞,dian,1,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-757,https://www.xuxiake.wiki/places/%E6%B5%B7%E6%BA%90%E4%B8%8A%E6%B4%9E
+634,海蚱石,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-61,https://www.xuxiake.wiki/places/%E6%B5%B7%E8%9A%B1%E7%9F%B3
+635,海螺石,mingshan,1,,,,宛转酷肖,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-130,https://www.xuxiake.wiki/places/%E6%B5%B7%E8%9E%BA%E7%9F%B3
+636,清凉石,mingshan,1,,,,,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-50,https://www.xuxiake.wiki/places/%E6%B8%85%E5%87%89%E7%9F%B3
+637,清华,dian,1,,,,幽奇,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-963,https://www.xuxiake.wiki/places/%E6%B8%85%E5%8D%8E
+638,清岩洞,yuexi,1,,,,穹削 | 高插霄 | 深嵌渊 | 雄壮,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-467,https://www.xuxiake.wiki/places/%E6%B8%85%E5%B2%A9%E6%B4%9E
+639,清泉岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1245,https://www.xuxiake.wiki/places/%E6%B8%85%E6%B3%89%E5%B2%A9
+640,清溪,dian,1,,,,幽奇,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-963,https://www.xuxiake.wiki/places/%E6%B8%85%E6%BA%AA
+641,清秀岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1488,https://www.xuxiake.wiki/places/%E6%B8%85%E7%A7%80%E5%B2%A9
+642,渔隐崖,jiangyou,1,,,,突于左 | 对突于右,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-51,https://www.xuxiake.wiki/places/%E6%B8%94%E9%9A%90%E5%B4%96
+643,滴水岩,mingshan,1,,,泉滴沥,飞崖上突 | 中可容室,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-88,https://www.xuxiake.wiki/places/%E6%BB%B4%E6%B0%B4%E5%B2%A9
+644,灵响岩,mingshan,1,,,,,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-24,https://www.xuxiake.wiki/places/%E7%81%B5%E5%93%8D%E5%B2%A9
+645,灵洞,zhe,1,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-335,https://www.xuxiake.wiki/places/%E7%81%B5%E6%B4%9E
+646,灵芝石,mingshan,1,,,,,tiantai-2,后游天台山日记,https://www.xuxiake.wiki/chapters/tiantai-2#s-71,https://www.xuxiake.wiki/places/%E7%81%B5%E8%8A%9D%E7%9F%B3
+647,焦石洞,dian,1,,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-107,https://www.xuxiake.wiki/places/%E7%84%A6%E7%9F%B3%E6%B4%9E
+648,牛恋石,dian,1,,,,石突丛丛,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-210,https://www.xuxiake.wiki/places/%E7%89%9B%E6%81%8B%E7%9F%B3
+649,牛陴洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-766,https://www.xuxiake.wiki/places/%E7%89%9B%E9%99%B4%E6%B4%9E
+650,特峰洞,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-403,https://www.xuxiake.wiki/places/%E7%89%B9%E5%B3%B0%E6%B4%9E
+651,犀牛望月,yuexi,1,,,,擎天柱 | 莺嘴 | 石船,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1358,https://www.xuxiake.wiki/places/%E7%8A%80%E7%89%9B%E6%9C%9B%E6%9C%88
+652,狗头岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-931,https://www.xuxiake.wiki/places/%E7%8B%97%E5%A4%B4%E5%B2%A9
+653,狗头洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1062,https://www.xuxiake.wiki/places/%E7%8B%97%E5%A4%B4%E6%B4%9E
+654,独秀,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1219,https://www.xuxiake.wiki/places/%E7%8B%AC%E7%A7%80
+655,独秀岩,yuexi,1,南向,不甚高,,刻诗缕画甚多,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-499,https://www.xuxiake.wiki/places/%E7%8B%AC%E7%A7%80%E5%B2%A9
+656,狮了洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1366,https://www.xuxiake.wiki/places/%E7%8B%AE%E4%BA%86%E6%B4%9E
+657,狮子口,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-886,https://www.xuxiake.wiki/places/%E7%8B%AE%E5%AD%90%E5%8F%A3
+658,狮子岩洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1052,https://www.xuxiake.wiki/places/%E7%8B%AE%E5%AD%90%E5%B2%A9%E6%B4%9E
+659,狮子崖,dian,1,,,,,dian-7,滇游日记七,https://www.xuxiake.wiki/chapters/dian-7#s-42,https://www.xuxiake.wiki/places/%E7%8B%AE%E5%AD%90%E5%B4%96
+660,狮岩,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-65,https://www.xuxiake.wiki/places/%E7%8B%AE%E5%B2%A9
+661,猴子峒,zazhu,1,,,,崖石掩映,jishan-1,鸡山志略一,https://www.xuxiake.wiki/chapters/jishan-1#s-28,https://www.xuxiake.wiki/places/%E7%8C%B4%E5%AD%90%E5%B3%92
+662,玄关,zazhu,1,,,,上透 | 虚灵,jishan-1,鸡山志略一,https://www.xuxiake.wiki/chapters/jishan-1#s-14,https://www.xuxiake.wiki/places/%E7%8E%84%E5%85%B3
+663,玄风洞,yuexi,1,,,涧水,寒风拂灯 | 阴气薄日,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1440,https://www.xuxiake.wiki/places/%E7%8E%84%E9%A3%8E%E6%B4%9E
+664,玉乳,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1627,https://www.xuxiake.wiki/places/%E7%8E%89%E4%B9%B3
+665,玉京洞,mingshan,1,,,,,tiantai,游天台山日记,https://www.xuxiake.wiki/chapters/tiantai#s-110,https://www.xuxiake.wiki/places/%E7%8E%89%E4%BA%AC%E6%B4%9E
+666,玉华,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-15,https://www.xuxiake.wiki/places/%E7%8E%89%E5%8D%8E
+667,玉华岩,yuexi,1,,纵可十丈，横半之,,明洁可爱,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-353,https://www.xuxiake.wiki/places/%E7%8E%89%E5%8D%8E%E5%B2%A9
+668,玉华洞,mingshan,1,,,,翠壁嶙峋,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-56,https://www.xuxiake.wiki/places/%E7%8E%89%E5%8D%8E%E6%B4%9E
+669,玉年洞,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-33,https://www.xuxiake.wiki/places/%E7%8E%89%E5%B9%B4%E6%B4%9E
+670,玉虚岩,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-68,https://www.xuxiake.wiki/places/%E7%8E%89%E8%99%9A%E5%B2%A9
+671,玛瑙崖洞,dian,1,,有覆若堂皇，有深若曲房,,垂于虬枝 | 倒交横络,dian-11,滇游日记十一,https://www.xuxiake.wiki/chapters/dian-11#s-118,https://www.xuxiake.wiki/places/%E7%8E%9B%E7%91%99%E5%B4%96%E6%B4%9E
+672,玩珠,yuexi,1,,,,圆岩三晕 | 如二龙戏珠,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-375,https://www.xuxiake.wiki/places/%E7%8E%A9%E7%8F%A0
+673,玩珠岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-369,https://www.xuxiake.wiki/places/%E7%8E%A9%E7%8F%A0%E5%B2%A9
+674,环玉,mingshan,1,,,,峰攒石裂，岈然成洞,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-129,https://www.xuxiake.wiki/places/%E7%8E%AF%E7%8E%89
+675,珠明岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1287,https://www.xuxiake.wiki/places/%E7%8F%A0%E6%98%8E%E5%B2%A9
+676,珠明洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1253,https://www.xuxiake.wiki/places/%E7%8F%A0%E6%98%8E%E6%B4%9E
+677,瑞岩,yuexi,1,,,,南北中迸,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-206,https://www.xuxiake.wiki/places/%E7%91%9E%E5%B2%A9
+678,瑞石飞霞,jiangyou,1,,,,突出溪中者,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-877,https://www.xuxiake.wiki/places/%E7%91%9E%E7%9F%B3%E9%A3%9E%E9%9C%9E
+679,瑯山岩,yuexi,1,西向有门三叠,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1120,https://www.xuxiake.wiki/places/%E7%91%AF%E5%B1%B1%E5%B2%A9
+680,瑯山洞,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1003,https://www.xuxiake.wiki/places/%E7%91%AF%E5%B1%B1%E6%B4%9E
+681,瑯岩,yuexi,1,,,,下透四门，中通二道,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-210,https://www.xuxiake.wiki/places/%E7%91%AF%E5%B2%A9
+682,留人峒,yuexi,1,,,,石耸立江右，宛若妇人招手留房者,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1696,https://www.xuxiake.wiki/places/%E7%95%99%E4%BA%BA%E5%B3%92
+683,登仙石,mingshan,1,,,,鹤模石在峰壁罅间，霜瓴朱顶，裂纹如绘,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-110,https://www.xuxiake.wiki/places/%E7%99%BB%E4%BB%99%E7%9F%B3
+684,登高岩,mingshan,1,,,,,songshan,游嵩山日记,https://www.xuxiake.wiki/chapters/songshan#s-71,https://www.xuxiake.wiki/places/%E7%99%BB%E9%AB%98%E5%B2%A9
+685,白云洞天,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-92,https://www.xuxiake.wiki/places/%E7%99%BD%E4%BA%91%E6%B4%9E%E5%A4%A9
+686,白岩洞,yuexi,1,洞门南向,,,垂石，如莲叶卷覆 | 下多透漏 | 列为支门 | 转而西入数丈,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-945,https://www.xuxiake.wiki/places/%E7%99%BD%E5%B2%A9%E6%B4%9E
+687,白崖堡南山下洞,yuexi,1,洞门亦东南向,,,洞内即横分二道,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-420,https://www.xuxiake.wiki/places/%E7%99%BD%E5%B4%96%E5%A0%A1%E5%8D%97%E5%B1%B1%E4%B8%8B%E6%B4%9E
+688,白崖堡南岩,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-394,https://www.xuxiake.wiki/places/%E7%99%BD%E5%B4%96%E5%A0%A1%E5%8D%97%E5%B2%A9
+689,白崖堡岩洞,yuexi,1,北向高洞三层,东南向深洞,,内分二支,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-254,https://www.xuxiake.wiki/places/%E7%99%BD%E5%B4%96%E5%A0%A1%E5%B2%A9%E6%B4%9E
+690,白石崖,dian,1,,,,,dian-5,滇游日记五,https://www.xuxiake.wiki/chapters/dian-5#s-410,https://www.xuxiake.wiki/places/%E7%99%BD%E7%9F%B3%E5%B4%96
+691,白砂洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1218,https://www.xuxiake.wiki/places/%E7%99%BD%E7%A0%82%E6%B4%9E
+692,白雀,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-521,https://www.xuxiake.wiki/places/%E7%99%BD%E9%9B%80
+693,白龙双洞,yuexi,1,,,,西洞路平可行 | 此洞石嵌，无容著足,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1254,https://www.xuxiake.wiki/places/%E7%99%BD%E9%BE%99%E5%8F%8C%E6%B4%9E
+694,白龙岩,yuexi,1,,,,入门即西行 | 秉炬渐转西北 | 其底平坦 | 愈入愈崇宏,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1232,https://www.xuxiake.wiki/places/%E7%99%BD%E9%BE%99%E5%B2%A9
+695,百丈深井岩,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1189,https://www.xuxiake.wiki/places/%E7%99%BE%E4%B8%88%E6%B7%B1%E4%BA%95%E5%B2%A9
+696,百尺峡,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-15,https://www.xuxiake.wiki/places/%E7%99%BE%E5%B0%BA%E5%B3%A1
+697,百感下水岩,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1081,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E4%B8%8B%E6%B0%B4%E5%B2%A9
+698,百感东岩,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1066,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E4%B8%9C%E5%B2%A9
+699,百感前下岩,yuexi,1,南向,高拓如堂皇,,巨石磊落,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1104,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E5%89%8D%E4%B8%8B%E5%B2%A9
+700,百感水洞,yuexi,1,,,,杳渺幽閟,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1005,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E6%B0%B4%E6%B4%9E
+701,百感洞,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1003,https://www.xuxiake.wiki/places/%E7%99%BE%E6%84%9F%E6%B4%9E
+702,盘石,zhe,1,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-258,https://www.xuxiake.wiki/places/%E7%9B%98%E7%9F%B3
+703,直钓岩,chu,1,东向,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1716,https://www.xuxiake.wiki/places/%E7%9B%B4%E9%92%93%E5%B2%A9
+704,省春三岩,yuexi,1,北向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1462,https://www.xuxiake.wiki/places/%E7%9C%81%E6%98%A5%E4%B8%89%E5%B2%A9
+705,省春岩,yuexi,1,东北向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-438,https://www.xuxiake.wiki/places/%E7%9C%81%E6%98%A5%E5%B2%A9
+706,真仙后暗洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-396,https://www.xuxiake.wiki/places/%E7%9C%9F%E4%BB%99%E5%90%8E%E6%9A%97%E6%B4%9E
+707,真汕洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-347,https://www.xuxiake.wiki/places/%E7%9C%9F%E6%B1%95%E6%B4%9E
+708,石厂洞,dian,1,,,,,dian-9,滇游日记九,https://www.xuxiake.wiki/chapters/dian-9#s-672,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%8E%82%E6%B4%9E
+709,石屋,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-728,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%B1%8B
+710,石岩,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-1518,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%B2%A9
+711,石岩洞,yuexi,1,其门西北向，后门东北向,,,幽朗曲折 | 架虚之台 | 盘空之盖 | 窗楞旁透,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1711,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%B2%A9%E6%B4%9E
+712,石崖洞,dian,1,,,,,dian-12,滇游日记十二,https://www.xuxiake.wiki/chapters/dian-12#s-13,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%B4%96%E6%B4%9E
+713,石廊,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1159,https://www.xuxiake.wiki/places/%E7%9F%B3%E5%BB%8A
+714,石柱岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1354,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%9F%B1%E5%B2%A9
+715,石柱风洞,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1079,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%9F%B1%E9%A3%8E%E6%B4%9E
+716,石树,jiangyou,1,,,,一石柱斜骞于内 | 作曲折之状,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-992,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%A0%91
+717,石桥岩,mingshan,1,,,,高亘如白岳之紫霄,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-48,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%A1%A5%E5%B2%A9
+718,石浪,zhe,1,,,,大者如狮象 | 小者如鹿豕 | 俱蹲伏平莽中,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-236,https://www.xuxiake.wiki/places/%E7%9F%B3%E6%B5%AA
+719,石船,yuexi,1,,,,擎天柱 | 犀牛望月 | 莺嘴,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1358,https://www.xuxiake.wiki/places/%E7%9F%B3%E8%88%B9
+720,石花洞,dian,1,,,,,dian-9,滇游日记九,https://www.xuxiake.wiki/chapters/dian-9#s-16,https://www.xuxiake.wiki/places/%E7%9F%B3%E8%8A%B1%E6%B4%9E
+721,石鼓,mingshan,1,,,,元珠 | 古梅洞,jiulihu,游九鲤湖日记,https://www.xuxiake.wiki/chapters/jiulihu#s-33,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%BC%93
+722,石鼓洞,yuexi,1,穴门下伏,,水道中贯,岩口高列 | 洞腹潜通,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1715,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%BC%93%E6%B4%9E
+723,石龙洞,mingshan,1,,,,右有梨尖顶 | 左有石龙洞 | 前瞰梨岭,min-2,后闽游日记,https://www.xuxiake.wiki/chapters/min-2#s-34,https://www.xuxiake.wiki/places/%E7%9F%B3%E9%BE%99%E6%B4%9E
+724,碧岩,yuexi,1,其岩北向,,,石嘴啖江,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1365,https://www.xuxiake.wiki/places/%E7%A2%A7%E5%B2%A9
+725,碧虚洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1122,https://www.xuxiake.wiki/places/%E7%A2%A7%E8%99%9A%E6%B4%9E
+726,社岩,yuexi,1,岩东向,,,石峰巑岏若屏,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1713,https://www.xuxiake.wiki/places/%E7%A4%BE%E5%B2%A9
+727,禅岩,mingshan,1,,,,僧诵经其中,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-107,https://www.xuxiake.wiki/places/%E7%A6%85%E5%B2%A9
+728,秀岩,chu,1,,,穿穴之水,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1467,https://www.xuxiake.wiki/places/%E7%A7%80%E5%B2%A9
+729,穆家洞,chu,1,,,,回环圆整 | 自东南绕至东北,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-399,https://www.xuxiake.wiki/places/%E7%A9%86%E5%AE%B6%E6%B4%9E
+730,穿云岩,yuexi,1,洞口亦东南向,,,上岩东南绝壁下,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-599,https://www.xuxiake.wiki/places/%E7%A9%BF%E4%BA%91%E5%B2%A9
+731,穿山,yuexi,1,,,,,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-93,https://www.xuxiake.wiki/places/%E7%A9%BF%E5%B1%B1
+732,穿山大岩,yuexi,1,,,,石峰耸拔 | 石洞崆峒,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-75,https://www.xuxiake.wiki/places/%E7%A9%BF%E5%B1%B1%E5%A4%A7%E5%B2%A9
+733,窝顶洞,mingshan,1,,,,,yandang,游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang#s-19,https://www.xuxiake.wiki/places/%E7%AA%9D%E9%A1%B6%E6%B4%9E
+734,紫云岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-3,https://www.xuxiake.wiki/places/%E7%B4%AB%E4%BA%91%E5%B2%A9
+735,紫华丹台,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1175,https://www.xuxiake.wiki/places/%E7%B4%AB%E5%8D%8E%E4%B8%B9%E5%8F%B0
+736,紫虚洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1121,https://www.xuxiake.wiki/places/%E7%B4%AB%E8%99%9A%E6%B4%9E
+737,紫霄岩,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-79,https://www.xuxiake.wiki/places/%E7%B4%AB%E9%9C%84%E5%B2%A9
+738,紫霄崖,mingshan,1,,,,,baiyue,游白岳山日记,https://www.xuxiake.wiki/chapters/baiyue#s-15,https://www.xuxiake.wiki/places/%E7%B4%AB%E9%9C%84%E5%B4%96
+739,红旗峒,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1175,https://www.xuxiake.wiki/places/%E7%BA%A2%E6%97%97%E5%B3%92
+740,红洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1088,https://www.xuxiake.wiki/places/%E7%BA%A2%E6%B4%9E
+741,维摩石室,mingshan,1,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-32,https://www.xuxiake.wiki/places/%E7%BB%B4%E6%91%A9%E7%9F%B3%E5%AE%A4
+742,罗刹石,dian,1,,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-210,https://www.xuxiake.wiki/places/%E7%BD%97%E5%88%B9%E7%9F%B3
+743,罗岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-656,https://www.xuxiake.wiki/places/%E7%BD%97%E5%B2%A9
+744,罗汉,dian,1,,,,,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-289,https://www.xuxiake.wiki/places/%E7%BD%97%E6%B1%89
+745,罗洞,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-757,https://www.xuxiake.wiki/places/%E7%BD%97%E6%B4%9E
+746,罗洞岩,yuexi,1,东面,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-37,https://www.xuxiake.wiki/places/%E7%BD%97%E6%B4%9E%E5%B2%A9
+747,翰墨岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-10,https://www.xuxiake.wiki/places/%E7%BF%B0%E5%A2%A8%E5%B2%A9
+748,老君对崖,yuexi,1,,,下临溪流,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-462,https://www.xuxiake.wiki/places/%E8%80%81%E5%90%9B%E5%AF%B9%E5%B4%96
+749,老君犁沟,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-16,https://www.xuxiake.wiki/places/%E8%80%81%E5%90%9B%E7%8A%81%E6%B2%9F
+750,老虎洞,dian,1,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-925,https://www.xuxiake.wiki/places/%E8%80%81%E8%99%8E%E6%B4%9E
+751,腰龙,dian,1,,,水潆三面如玦,洞口如仰盂 | 下圆如石城 | 石脊中盘如垂舌 | 光莹之异,dian-6,滇游日记六,https://www.xuxiake.wiki/chapters/dian-6#s-556,https://www.xuxiake.wiki/places/%E8%85%B0%E9%BE%99
+752,舜公石,chu,1,,,水分三处,三石参天,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1226,https://www.xuxiake.wiki/places/%E8%88%9C%E5%85%AC%E7%9F%B3
+753,舜婆石,chu,1,,,,孤崖如髻 | 盘突山顶,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1227,https://www.xuxiake.wiki/places/%E8%88%9C%E5%A9%86%E7%9F%B3
+754,艮岩,chu,1,岩向西北,,岩口有池一方,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1511,https://www.xuxiake.wiki/places/%E8%89%AE%E5%B2%A9
+755,芝山岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-833,https://www.xuxiake.wiki/places/%E8%8A%9D%E5%B1%B1%E5%B2%A9
+756,荔枝柱,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E8%8D%94%E6%9E%9D%E6%9F%B1
+757,药臼,mingshan,1,,,,,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-26,https://www.xuxiake.wiki/places/%E8%8D%AF%E8%87%BC
+758,药铫,mingshan,1,,,,,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-26,https://www.xuxiake.wiki/places/%E8%8D%AF%E9%93%AB
+759,莲花岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1047,https://www.xuxiake.wiki/places/%E8%8E%B2%E8%8A%B1%E5%B2%A9
+760,莺嘴,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1358,https://www.xuxiake.wiki/places/%E8%8E%BA%E5%98%B4
+761,落星石,zhe,1,,,,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-79,https://www.xuxiake.wiki/places/%E8%90%BD%E6%98%9F%E7%9F%B3
+762,葡萄伞,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E8%91%A1%E8%90%84%E4%BC%9E
+763,薛家洞,qian,1,,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-395,https://www.xuxiake.wiki/places/%E8%96%9B%E5%AE%B6%E6%B4%9E
+764,藏仙窟,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-99,https://www.xuxiake.wiki/places/%E8%97%8F%E4%BB%99%E7%AA%9F
+765,虎啸岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-104,https://www.xuxiake.wiki/places/%E8%99%8E%E5%95%B8%E5%B2%A9
+766,虎头岩,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-42,https://www.xuxiake.wiki/places/%E8%99%8E%E5%A4%B4%E5%B2%A9
+767,虎踞石,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-19,https://www.xuxiake.wiki/places/%E8%99%8E%E8%B8%9E%E7%9F%B3
+768,虚明洞,dian,1,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-393,https://www.xuxiake.wiki/places/%E8%99%9A%E6%98%8E%E6%B4%9E
+769,蛇退皮,qian,1,,,,细纹薄影,qian-2,黔游日记二,https://www.xuxiake.wiki/chapters/qian-2#s-350,https://www.xuxiake.wiki/places/%E8%9B%87%E9%80%80%E7%9A%AE
+770,蛟头,yuexi,1,,,,垂而下络,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1319,https://www.xuxiake.wiki/places/%E8%9B%9F%E5%A4%B4
+771,蛮王,yuexi,1,,西洞浅,,蛇穴,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-739,https://www.xuxiake.wiki/places/%E8%9B%AE%E7%8E%8B
+772,蝙蝠洞,yuexi,1,,,,飞鼠千百成群,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1125,https://www.xuxiake.wiki/places/%E8%9D%99%E8%9D%A0%E6%B4%9E
+773,融州真仙岩,yuexi,1,,无其深峭,其水平流洞中,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1102,https://www.xuxiake.wiki/places/%E8%9E%8D%E5%B7%9E%E7%9C%9F%E4%BB%99%E5%B2%A9
+774,蟠龙峒,chu,1,,,蟠龙峒水口,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1244,https://www.xuxiake.wiki/places/%E8%9F%A0%E9%BE%99%E5%B3%92
+775,蟠龙洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1323,https://www.xuxiake.wiki/places/%E8%9F%A0%E9%BE%99%E6%B4%9E
+776,补衣石,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-373,https://www.xuxiake.wiki/places/%E8%A1%A5%E8%A1%A3%E7%9F%B3
+777,西山峡门,dian,1,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-536,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B1%B1%E5%B3%A1%E9%97%A8
+778,西岩,yuexi,1,东向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-491,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B2%A9
+779,西峰之岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-480,https://www.xuxiake.wiki/places/%E8%A5%BF%E5%B3%B0%E4%B9%8B%E5%B2%A9
+780,观岩,yuexi,1,,,深潭,危崖上覆,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-977,https://www.xuxiake.wiki/places/%E8%A7%82%E5%B2%A9
+781,观者崖,jiangyou,1,,澄潭甚深,澄潭甚深,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-418,https://www.xuxiake.wiki/places/%E8%A7%82%E8%80%85%E5%B4%96
+782,讲堂,zhe,1,,,,仙田每每 | 塍叠波平 | 琼户重重 | 隘分窦转,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-367,https://www.xuxiake.wiki/places/%E8%AE%B2%E5%A0%82
+783,讲堂洞,zhe,1,一西北向，一西南向,亢出双龙洞之上,,轩爽高洁 | 幽无双龙洞之黯,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-306,https://www.xuxiake.wiki/places/%E8%AE%B2%E5%A0%82%E6%B4%9E
+784,象鼻岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-692,https://www.xuxiake.wiki/places/%E8%B1%A1%E9%BC%BB%E5%B2%A9
+785,豹子石,yuexi,1,,,,有石突江西岸小山之上，下有尖座，上戴一顶如帽,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1704,https://www.xuxiake.wiki/places/%E8%B1%B9%E5%AD%90%E7%9F%B3
+786,车湾台盘石,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-114,https://www.xuxiake.wiki/places/%E8%BD%A6%E6%B9%BE%E5%8F%B0%E7%9B%98%E7%9F%B3
+787,达摩渡江,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E8%BE%BE%E6%91%A9%E6%B8%A1%E6%B1%9F
+788,迎阳洞,mingshan,1,,,,,taihua,游太华山日记,https://www.xuxiake.wiki/chapters/taihua#s-20,https://www.xuxiake.wiki/places/%E8%BF%8E%E9%98%B3%E6%B4%9E
+789,还珠,yuexi,1,,,,有圆岩三晕，恰当其首，如二龙戏珠,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-375,https://www.xuxiake.wiki/places/%E8%BF%98%E7%8F%A0
+790,迷阳洞,jiangyou,1,,,汇水成潭,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-444,https://www.xuxiake.wiki/places/%E8%BF%B7%E9%98%B3%E6%B4%9E
+791,透石,yuexi,1,,,透石东出之泉,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1310,https://www.xuxiake.wiki/places/%E9%80%8F%E7%9F%B3
+792,通天岩,jiangyou,1,,,,北面穹覆更奇 | 穿透之隙，正如度之通天岩,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-632,https://www.xuxiake.wiki/places/%E9%80%9A%E5%A4%A9%E5%B2%A9
+793,通玄洞,dian,1,,,,,dian-2,滇游日记二,https://www.xuxiake.wiki/chapters/dian-2#s-141,https://www.xuxiake.wiki/places/%E9%80%9A%E7%8E%84%E6%B4%9E
+794,道君岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-1593,https://www.xuxiake.wiki/places/%E9%81%93%E5%90%9B%E5%B2%A9
+795,道士,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-888,https://www.xuxiake.wiki/places/%E9%81%93%E5%A3%AB
+796,都匀洞,qian,1,前门北向，后门南向,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-243,https://www.xuxiake.wiki/places/%E9%83%BD%E5%8C%80%E6%B4%9E
+797,都箓岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1532,https://www.xuxiake.wiki/places/%E9%83%BD%E7%AE%93%E5%B2%A9
+798,醒石,dian,1,,,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-392,https://www.xuxiake.wiki/places/%E9%86%92%E7%9F%B3
+799,金刚石,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-92,https://www.xuxiake.wiki/places/%E9%87%91%E5%88%9A%E7%9F%B3
+800,金星石,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-462,https://www.xuxiake.wiki/places/%E9%87%91%E6%98%9F%E7%9F%B3
+801,金鸡岩,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-93,https://www.xuxiake.wiki/places/%E9%87%91%E9%B8%A1%E5%B2%A9
+802,钓台,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-686,https://www.xuxiake.wiki/places/%E9%92%93%E5%8F%B0
+803,钓鱼台,mingshan,1,,,,,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-15,https://www.xuxiake.wiki/places/%E9%92%93%E9%B1%BC%E5%8F%B0
+804,钟洞岩,yuexi,1,其门皆东向,其岩不深峻,,若竖钟而剖其半 | 中列神像 | 峡门甚高 | 层窦叠见,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-285,https://www.xuxiake.wiki/places/%E9%92%9F%E6%B4%9E%E5%B2%A9
+805,铁仙岩,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-385,https://www.xuxiake.wiki/places/%E9%93%81%E4%BB%99%E5%B2%A9
+806,铜鼓洞,qian,1,,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-538,https://www.xuxiake.wiki/places/%E9%93%9C%E9%BC%93%E6%B4%9E
+807,锣鼓洞,qian,1,,,,,qian-1,黔游日记一,https://www.xuxiake.wiki/chapters/qian-1#s-388,https://www.xuxiake.wiki/places/%E9%94%A3%E9%BC%93%E6%B4%9E
+808,长洞,dian,1,,,,,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-28,https://www.xuxiake.wiki/places/%E9%95%BF%E6%B4%9E
+809,阳桥石洞,dian,1,东向,,,,dian-9,滇游日记九,https://www.xuxiake.wiki/chapters/dian-9#s-603,https://www.xuxiake.wiki/places/%E9%98%B3%E6%A1%A5%E7%9F%B3%E6%B4%9E
+810,阿皮洞,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1463,https://www.xuxiake.wiki/places/%E9%98%BF%E7%9A%AE%E6%B4%9E
+811,陈抟岩,yuexi,1,南向,,,颇奇,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-847,https://www.xuxiake.wiki/places/%E9%99%88%E6%8A%9F%E5%B2%A9
+812,陶朱三洞,chu,1,,,,较宽于前二洞,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-402,https://www.xuxiake.wiki/places/%E9%99%B6%E6%9C%B1%E4%B8%89%E6%B4%9E
+813,陶朱下洞,chu,1,,甚狭,水直西去,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-400,https://www.xuxiake.wiki/places/%E9%99%B6%E6%9C%B1%E4%B8%8B%E6%B4%9E
+814,陶朱中洞,chu,1,,,其水亦西去,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-401,https://www.xuxiake.wiki/places/%E9%99%B6%E6%9C%B1%E4%B8%AD%E6%B4%9E
+815,隐真,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-737,https://www.xuxiake.wiki/places/%E9%9A%90%E7%9C%9F
+816,隐真岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-735,https://www.xuxiake.wiki/places/%E9%9A%90%E7%9C%9F%E5%B2%A9
+817,集云岩,jiangyou,1,,,,,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1074,https://www.xuxiake.wiki/places/%E9%9B%86%E4%BA%91%E5%B2%A9
+818,雉山岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1470,https://www.xuxiake.wiki/places/%E9%9B%89%E5%B1%B1%E5%B2%A9
+819,雪洞,chu,1,,,,白如羊脂,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1173,https://www.xuxiake.wiki/places/%E9%9B%AA%E6%B4%9E
+820,雷公洞,mingshan,1,,,,,taihe,游太和山日记,https://www.xuxiake.wiki/chapters/taihe#s-84,https://www.xuxiake.wiki/places/%E9%9B%B7%E5%85%AC%E6%B4%9E
+821,青华洞,dian,1,,,,,dian-5,滇游日记五,https://www.xuxiake.wiki/chapters/dian-5#s-300,https://www.xuxiake.wiki/places/%E9%9D%92%E5%8D%8E%E6%B4%9E
+822,青源洞,dian,1,,,,,dian-8,滇游日记八,https://www.xuxiake.wiki/chapters/dian-8#s-24,https://www.xuxiake.wiki/places/%E9%9D%92%E6%BA%90%E6%B4%9E
+823,青狮北洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-463,https://www.xuxiake.wiki/places/%E9%9D%92%E7%8B%AE%E5%8C%97%E6%B4%9E
+824,青狮南洞,yuexi,1,开东西二门,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-432,https://www.xuxiake.wiki/places/%E9%9D%92%E7%8B%AE%E5%8D%97%E6%B4%9E
+825,青珠洞,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-906,https://www.xuxiake.wiki/places/%E9%9D%92%E7%8F%A0%E6%B4%9E
+826,青龙洞,dian,1,门俱西向,甚深,,,dian-4,滇游日记四,https://www.xuxiake.wiki/chapters/dian-4#s-451,https://www.xuxiake.wiki/places/%E9%9D%92%E9%BE%99%E6%B4%9E
+827,青龙矶,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1919,https://www.xuxiake.wiki/places/%E9%9D%92%E9%BE%99%E7%9F%B6
+828,韦龟岩,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-243,https://www.xuxiake.wiki/places/%E9%9F%A6%E9%BE%9F%E5%B2%A9
+829,韦龟洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-329,https://www.xuxiake.wiki/places/%E9%9F%A6%E9%BE%9F%E6%B4%9E
+830,风泪烛,mingshan,1,,,,,min,闽游日记,https://www.xuxiake.wiki/chapters/min#s-66,https://www.xuxiake.wiki/places/%E9%A3%8E%E6%B3%AA%E7%83%9B
+831,飘瑯岩,yuexi,1,,,,累洞三层,yuexi-3,粤西游日记三,https://www.xuxiake.wiki/chapters/yuexi-3#s-902,https://www.xuxiake.wiki/places/%E9%A3%98%E7%91%AF%E5%B2%A9
+832,飞来石,mingshan,1,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-62,https://www.xuxiake.wiki/places/%E9%A3%9E%E6%9D%A5%E7%9F%B3
+833,飞石洞,yuexi,1,,高穹层列,,雄厉见奇,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1049,https://www.xuxiake.wiki/places/%E9%A3%9E%E7%9F%B3%E6%B4%9E
+834,马场洞,yuexi,1,,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-493,https://www.xuxiake.wiki/places/%E9%A9%AC%E5%9C%BA%E6%B4%9E
+835,马蹄石,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1232,https://www.xuxiake.wiki/places/%E9%A9%AC%E8%B9%84%E7%9F%B3
+836,驯鹿石,zhe,1,,,,形似者,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-238,https://www.xuxiake.wiki/places/%E9%A9%AF%E9%B9%BF%E7%9F%B3
+837,骈沓石崖,dian,1,,,,,dian-3,滇游日记三,https://www.xuxiake.wiki/chapters/dian-3#s-803,https://www.xuxiake.wiki/places/%E9%AA%88%E6%B2%93%E7%9F%B3%E5%B4%96
+838,高士岩,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1122,https://www.xuxiake.wiki/places/%E9%AB%98%E5%A3%AB%E5%B2%A9
+839,高峙,yuexi,1,西向,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1425,https://www.xuxiake.wiki/places/%E9%AB%98%E5%B3%99
+840,鬼岩,yuexi,1,西北向,,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1515,https://www.xuxiake.wiki/places/%E9%AC%BC%E5%B2%A9
+841,鲤鱼石,mingshan,1,,,,,huangshan,游黄山日记,https://www.xuxiake.wiki/chapters/huangshan#s-103,https://www.xuxiake.wiki/places/%E9%B2%A4%E9%B1%BC%E7%9F%B3
+842,鹤岩,yuexi,1,,,,,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-386,https://www.xuxiake.wiki/places/%E9%B9%A4%E5%B2%A9
+843,鹤模石,mingshan,1,,,,霜瓴朱顶 | 裂纹如绘,wuyi,游武彝山日记,https://www.xuxiake.wiki/chapters/wuyi#s-110,https://www.xuxiake.wiki/places/%E9%B9%A4%E6%A8%A1%E7%9F%B3
+844,黄岑峒,chu,1,,,,,chu,楚游日记,https://www.xuxiake.wiki/chapters/chu#s-1565,https://www.xuxiake.wiki/places/%E9%BB%84%E5%B2%91%E5%B3%92
+845,黄岩层洞,mingshan,1,,,,上下二层,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-130,https://www.xuxiake.wiki/places/%E9%BB%84%E5%B2%A9%E5%B1%82%E6%B4%9E
+846,黄石岩,mingshan,1,,,,岩石飞突 | 平覆如砥,lushan,游庐山日记,https://www.xuxiake.wiki/chapters/lushan#s-137,https://www.xuxiake.wiki/places/%E9%BB%84%E7%9F%B3%E5%B2%A9
+847,黄经洞,mingshan,1,,,,颇觉秀蔚,tiantai,游天台山日记,https://www.xuxiake.wiki/chapters/tiantai#s-26,https://www.xuxiake.wiki/places/%E9%BB%84%E7%BB%8F%E6%B4%9E
+848,黄金洞,yuexi,1,,,,北转上透天光 | 断崖崩溜,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1032,https://www.xuxiake.wiki/places/%E9%BB%84%E9%87%91%E6%B4%9E
+849,黄鹏岩,yuexi,1,,,,,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-887,https://www.xuxiake.wiki/places/%E9%BB%84%E9%B9%8F%E5%B2%A9
+850,龙王,mingshan,1,,,,,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-35,https://www.xuxiake.wiki/places/%E9%BE%99%E7%8E%8B
+851,龙王岩,dian,1,,,,断崖中劈 | 兀立万仞,dian-10,滇游日记十,https://www.xuxiake.wiki/chapters/dian-10#s-629,https://www.xuxiake.wiki/places/%E9%BE%99%E7%8E%8B%E5%B2%A9
+852,龙田,yuexi,1,,,,金星石,yuexi-2,粤西游日记二,https://www.xuxiake.wiki/chapters/yuexi-2#s-462,https://www.xuxiake.wiki/places/%E9%BE%99%E7%94%B0
+853,龙翻石,mingshan,1,,,,乱石数万 | 涌起峰头 | 下临绝坞 | 中悬独耸,wutai,游五台山日记,https://www.xuxiake.wiki/chapters/wutai#s-71,https://www.xuxiake.wiki/places/%E9%BE%99%E7%BF%BB%E7%9F%B3
+854,龙角之宫,yuexi,1,,,,上覆为龛 | 下悬成阁,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-744,https://www.xuxiake.wiki/places/%E9%BE%99%E8%A7%92%E4%B9%8B%E5%AE%AB
+855,龙跃,yuexi,1,,,,南明 | 小酉 | 洞天 | 阊阖重重,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1215,https://www.xuxiake.wiki/places/%E9%BE%99%E8%B7%83
+856,龙跃岩,yuexi,1,,,,石台 | 石座 | 石龛,yuexi-1,粤西游日记一,https://www.xuxiake.wiki/chapters/yuexi-1#s-1205,https://www.xuxiake.wiki/places/%E9%BE%99%E8%B7%83%E5%B2%A9
+857,龙门坑,jiangyou,1,,,,深碧如黛 | 飞突相向,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-1037,https://www.xuxiake.wiki/places/%E9%BE%99%E9%97%A8%E5%9D%91
+858,龙门龛,zhe,1,,,水西自龙门龛来,,zhe,浙游日记,https://www.xuxiake.wiki/chapters/zhe#s-137,https://www.xuxiake.wiki/places/%E9%BE%99%E9%97%A8%E9%BE%9B
+859,龙隐北洞,yuexi,1,西向,甚隘,,,yuexi-4,粤西游日记四,https://www.xuxiake.wiki/chapters/yuexi-4#s-1150,https://www.xuxiake.wiki/places/%E9%BE%99%E9%9A%90%E5%8C%97%E6%B4%9E
+860,龙鼻洞,mingshan,1,,,,攀石罅上 | 甚奇 | 崖穹路绝,yandang-2,后游雁宕山日记,https://www.xuxiake.wiki/chapters/yandang-2#s-147,https://www.xuxiake.wiki/places/%E9%BE%99%E9%BC%BB%E6%B4%9E
+861,龟岩,jiangyou,1,,,,孤插天际,jiangyou,江右游日记,https://www.xuxiake.wiki/chapters/jiangyou#s-56,https://www.xuxiake.wiki/places/%E9%BE%9F%E5%B2%A9

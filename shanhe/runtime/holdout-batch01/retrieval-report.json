@@ -1,0 +1,820 @@
+{
+  "local_text_graph": {
+    "queries": 20,
+    "hit_at_5": 18,
+    "hit_at_10": 19,
+    "seconds": 0.45,
+    "outcomes": [
+      {
+        "query": "《粤西游日记四》里写到上林县的原文是哪一段？",
+        "expected": "yuexi-4:d-13",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-13",
+          "yuexi-4:d-39",
+          "yuexi-4:d-16",
+          "yuexi-4:d-67",
+          "yuexi-4:d-40",
+          "yuexi-4:d-14",
+          "yuexi-4:d-51",
+          "yuexi-4:d-12",
+          "yuexi-4:d-94",
+          "yuexi-4:d-101"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到罗城的原文是哪一段？",
+        "expected": "yuexi-2:d-42",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-2:d-42",
+          "yuexi-2:d-22",
+          "yuexi-2:d-86",
+          "yuexi-2:d-99",
+          "yuexi-2:d-74",
+          "yuexi-2:d-44",
+          "yuexi-2:d-29",
+          "yuexi-2:d-64",
+          "yuexi-2:d-68",
+          "yuexi-2:d-56"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到杭城的原文是哪一段？",
+        "expected": "zhe:d-9",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-9",
+          "zhe:d-13",
+          "zhe:d-14",
+          "zhe:d-12",
+          "zhe:d-3",
+          "zhe:d-15",
+          "zhe:d-31",
+          "zhe:d-10",
+          "zhe:d-27",
+          "zhe:d-6"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到阳朔县的原文是哪一段？",
+        "expected": "yuexi-1:d-77",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-1:d-77",
+          "yuexi-1:d-85",
+          "yuexi-1:d-73",
+          "yuexi-1:d-87",
+          "yuexi-1:d-74",
+          "yuexi-1:d-75",
+          "yuexi-1:d-76",
+          "yuexi-1:d-58",
+          "yuexi-1:d-30",
+          "yuexi-1:d-107"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到土上林的原文是哪一段？",
+        "expected": "yuexi-3:d-96",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-3:d-107",
+          "yuexi-3:d-96",
+          "yuexi-3:d-125",
+          "yuexi-3:d-94",
+          "yuexi-3:d-81",
+          "yuexi-3:d-118",
+          "yuexi-3:d-87",
+          "yuexi-3:d-84",
+          "yuexi-3:d-116",
+          "yuexi-3:d-129"
+        ]
+      },
+      {
+        "query": "《游天台山日记》里写到宁海的原文是哪一段？",
+        "expected": "tiantai:d-0",
+        "rank": 1,
+        "retrieved": [
+          "tiantai:d-0",
+          "tiantai-2:d-9",
+          "tiantai-2:d-0",
+          "tiantai-2:d-1",
+          "tiantai-2:d-5",
+          "tiantai:d-9",
+          "tiantai:d-2",
+          "tiantai-2:d-3",
+          "tiantai-2:d-2",
+          "tiantai:d-3"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到分水的原文是哪一段？",
+        "expected": "zhe:d-15",
+        "rank": 2,
+        "retrieved": [
+          "zhe:d-17",
+          "zhe:d-15",
+          "zhe:d-3",
+          "zhe:d-31",
+          "zhe:d-10",
+          "zhe:d-23",
+          "zhe:d-33",
+          "zhe:d-27",
+          "zhe:d-25",
+          "zhe:d-6"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到白沙的原文是哪一段？",
+        "expected": "yuexi-1:d-82",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-1:d-82",
+          "yuexi-1:d-79",
+          "yuexi-1:d-80",
+          "yuexi-1:d-77",
+          "yuexi-1:d-78",
+          "yuexi-1:d-30",
+          "yuexi-1:d-76",
+          "yuexi-1:d-44",
+          "yuexi-1:d-99",
+          "yuexi-1:d-73"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到北流的原文是哪一段？",
+        "expected": "yuexi-2:d-80",
+        "rank": 5,
+        "retrieved": [
+          "yuexi-2:d-86",
+          "yuexi-2:d-88",
+          "yuexi-2:d-85",
+          "yuexi-2:d-101",
+          "yuexi-2:d-80",
+          "yuexi-2:d-94",
+          "yuexi-2:d-68",
+          "yuexi-2:d-29",
+          "yuexi-2:d-41",
+          "yuexi-2:d-74"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到兰溪的原文是哪一段？",
+        "expected": "zhe:d-19",
+        "rank": 2,
+        "retrieved": [
+          "zhe:d-20",
+          "zhe:d-19",
+          "zhe:d-21",
+          "zhe:d-33",
+          "zhe:d-23",
+          "zhe:d-26",
+          "zhe:d-22",
+          "zhe:d-3",
+          "zhe:d-31",
+          "zhe:d-10"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到全州的原文是哪一段？",
+        "expected": "yuexi-1:d-11",
+        "rank": 3,
+        "retrieved": [
+          "yuexi-1:d-2",
+          "yuexi-1:d-12",
+          "yuexi-1:d-11",
+          "yuexi-1:d-30",
+          "yuexi-1:d-76",
+          "yuexi-1:d-70",
+          "yuexi-1:d-99",
+          "yuexi-1:d-107",
+          "yuexi-1:d-89",
+          "yuexi-1:d-1"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到南宁的原文是哪一段？",
+        "expected": "yuexi-3:d-8",
+        "rank": 7,
+        "retrieved": [
+          "yuexi-3:d-130",
+          "yuexi-3:d-66",
+          "yuexi-3:d-123",
+          "yuexi-3:d-18",
+          "yuexi-3:d-69",
+          "yuexi-3:d-46",
+          "yuexi-3:d-8",
+          "yuexi-3:d-135",
+          "yuexi-3:d-83",
+          "yuexi-3:d-15"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到郁林的原文是哪一段？",
+        "expected": "yuexi-2:d-74",
+        "rank": 4,
+        "retrieved": [
+          "yuexi-2:d-86",
+          "yuexi-2:d-87",
+          "yuexi-2:d-81",
+          "yuexi-2:d-74",
+          "yuexi-2:d-79",
+          "yuexi-2:d-111",
+          "yuexi-2:d-106",
+          "yuexi-2:d-93",
+          "yuexi-2:d-101",
+          "yuexi-2:d-75"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到洋渡的原文是哪一段？",
+        "expected": "yuexi-4:d-40",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-40",
+          "yuexi-4:d-41",
+          "yuexi-4:d-52",
+          "yuexi-4:d-53",
+          "yuexi-4:d-148",
+          "yuexi-4:d-12",
+          "yuexi-4:d-94",
+          "yuexi-4:d-49",
+          "yuexi-4:d-67",
+          "yuexi-4:d-92"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到柳州的原文是哪一段？",
+        "expected": "yuexi-4:d-101",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-101",
+          "yuexi-4:d-11",
+          "yuexi-4:d-13",
+          "yuexi-4:d-124",
+          "yuexi-4:d-12",
+          "yuexi-4:d-94",
+          "yuexi-4:d-149",
+          "yuexi-4:d-148",
+          "yuexi-4:d-150",
+          "yuexi-4:d-0"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到归顺的原文是哪一段？",
+        "expected": "yuexi-3:d-69",
+        "rank": null,
+        "retrieved": [
+          "yuexi-3:d-84",
+          "yuexi-3:d-48",
+          "yuexi-3:d-86",
+          "yuexi-3:d-52",
+          "yuexi-3:d-125",
+          "yuexi-3:d-65",
+          "yuexi-3:d-72",
+          "yuexi-3:d-63",
+          "yuexi-3:d-62",
+          "yuexi-3:d-47"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到南宁的原文是哪一段？",
+        "expected": "yuexi-2:d-19",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-2:d-112",
+          "yuexi-2:d-19",
+          "yuexi-2:d-20",
+          "yuexi-2:d-120",
+          "yuexi-2:d-122",
+          "yuexi-2:d-113",
+          "yuexi-2:d-110",
+          "yuexi-2:d-121",
+          "yuexi-2:d-86",
+          "yuexi-2:d-29"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到半塘的原文是哪一段？",
+        "expected": "zhe:d-2",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-2",
+          "zhe:d-3",
+          "zhe:d-31",
+          "zhe:d-6",
+          "zhe:d-10",
+          "zhe:d-27",
+          "zhe:d-25",
+          "zhe:d-9",
+          "zhe:d-7",
+          "zhe:d-14"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到河池州的原文是哪一段？",
+        "expected": "yuexi-4:d-135",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-4:d-137",
+          "yuexi-4:d-135",
+          "yuexi-4:d-138",
+          "yuexi-4:d-149",
+          "yuexi-4:d-146",
+          "yuexi-4:d-92",
+          "yuexi-4:d-131",
+          "yuexi-4:d-130",
+          "yuexi-4:d-129",
+          "yuexi-4:d-148"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到太平的原文是哪一段？",
+        "expected": "yuexi-3:d-12",
+        "rank": 5,
+        "retrieved": [
+          "yuexi-3:d-16",
+          "yuexi-3:d-125",
+          "yuexi-3:d-17",
+          "yuexi-3:d-22",
+          "yuexi-3:d-12",
+          "yuexi-3:d-15",
+          "yuexi-3:d-120",
+          "yuexi-3:d-73",
+          "yuexi-3:d-42",
+          "yuexi-3:d-39"
+        ]
+      }
+    ]
+  },
+  "local_text_graph_spatiotemporal": {
+    "queries": 20,
+    "hit_at_5": 18,
+    "hit_at_10": 19,
+    "seconds": 0.4,
+    "outcomes": [
+      {
+        "query": "《粤西游日记四》里写到上林县的原文是哪一段？",
+        "expected": "yuexi-4:d-13",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-13"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到罗城的原文是哪一段？",
+        "expected": "yuexi-2:d-42",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-2:d-42"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到杭城的原文是哪一段？",
+        "expected": "zhe:d-9",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-9"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到阳朔县的原文是哪一段？",
+        "expected": "yuexi-1:d-77",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-1:d-77",
+          "yuexi-1:d-85",
+          "yuexi-1:d-73",
+          "yuexi-1:d-87",
+          "yuexi-2:d-14"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到土上林的原文是哪一段？",
+        "expected": "yuexi-3:d-96",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-3:d-107",
+          "yuexi-3:d-96",
+          "yuexi-3:d-125",
+          "yuexi-4:d-16",
+          "yuexi-4:d-14"
+        ]
+      },
+      {
+        "query": "《游天台山日记》里写到宁海的原文是哪一段？",
+        "expected": "tiantai:d-0",
+        "rank": 1,
+        "retrieved": [
+          "tiantai:d-0"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到分水的原文是哪一段？",
+        "expected": "zhe:d-15",
+        "rank": 2,
+        "retrieved": [
+          "zhe:d-17",
+          "zhe:d-15"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到白沙的原文是哪一段？",
+        "expected": "yuexi-1:d-82",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-1:d-82",
+          "yuexi-2:d-103",
+          "jiangyou:d-100"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到北流的原文是哪一段？",
+        "expected": "yuexi-2:d-80",
+        "rank": 5,
+        "retrieved": [
+          "yuexi-2:d-86",
+          "yuexi-2:d-88",
+          "yuexi-2:d-85",
+          "yuexi-2:d-101",
+          "yuexi-2:d-80",
+          "yuexi-2:d-94"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到兰溪的原文是哪一段？",
+        "expected": "zhe:d-19",
+        "rank": 2,
+        "retrieved": [
+          "zhe:d-20",
+          "zhe:d-19",
+          "zhe:d-21",
+          "zhe:d-33",
+          "zhe:d-23"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到全州的原文是哪一段？",
+        "expected": "yuexi-1:d-11",
+        "rank": 3,
+        "retrieved": [
+          "yuexi-1:d-2",
+          "yuexi-1:d-12",
+          "yuexi-1:d-11"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到南宁的原文是哪一段？",
+        "expected": "yuexi-3:d-8",
+        "rank": 7,
+        "retrieved": [
+          "yuexi-3:d-130",
+          "yuexi-3:d-66",
+          "yuexi-3:d-123",
+          "yuexi-3:d-18",
+          "yuexi-3:d-69",
+          "yuexi-3:d-46",
+          "yuexi-3:d-8",
+          "yuexi-3:d-135",
+          "yuexi-3:d-83",
+          "yuexi-3:d-15"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到郁林的原文是哪一段？",
+        "expected": "yuexi-2:d-74",
+        "rank": 4,
+        "retrieved": [
+          "yuexi-2:d-86",
+          "yuexi-2:d-87",
+          "yuexi-2:d-81",
+          "yuexi-2:d-74"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到洋渡的原文是哪一段？",
+        "expected": "yuexi-4:d-40",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-40"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到柳州的原文是哪一段？",
+        "expected": "yuexi-4:d-101",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-101"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到归顺的原文是哪一段？",
+        "expected": "yuexi-3:d-69",
+        "rank": null,
+        "retrieved": [
+          "yuexi-3:d-84",
+          "yuexi-3:d-48",
+          "yuexi-3:d-86",
+          "yuexi-3:d-52",
+          "yuexi-3:d-125",
+          "yuexi-3:d-65",
+          "yuexi-3:d-72",
+          "yuexi-3:d-63",
+          "yuexi-3:d-62",
+          "yuexi-3:d-47"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到南宁的原文是哪一段？",
+        "expected": "yuexi-2:d-19",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-2:d-112",
+          "yuexi-2:d-19",
+          "yuexi-2:d-20",
+          "yuexi-2:d-120",
+          "yuexi-2:d-122",
+          "yuexi-4:d-5",
+          "yuexi-3:d-66",
+          "yuexi-3:d-130",
+          "yuexi-3:d-123",
+          "yuexi-4:d-4"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到半塘的原文是哪一段？",
+        "expected": "zhe:d-2",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-2"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到河池州的原文是哪一段？",
+        "expected": "yuexi-4:d-135",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-4:d-137",
+          "yuexi-4:d-135",
+          "yuexi-4:d-138",
+          "yuexi-4:d-149",
+          "yuexi-4:d-146",
+          "yuexi-4:d-92",
+          "yuexi-4:d-127"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到太平的原文是哪一段？",
+        "expected": "yuexi-3:d-12",
+        "rank": 5,
+        "retrieved": [
+          "yuexi-3:d-16",
+          "yuexi-3:d-125",
+          "yuexi-3:d-17",
+          "yuexi-3:d-22",
+          "yuexi-3:d-12",
+          "yuexi-3:d-15",
+          "yuexi-3:d-120",
+          "yuexi-3:d-73",
+          "yuexi-4:d-4",
+          "yuexi-2:d-19"
+        ]
+      }
+    ]
+  },
+  "neural_text_graph_spatiotemporal": {
+    "queries": 20,
+    "hit_at_5": 17,
+    "hit_at_10": 18,
+    "seconds": 176.03,
+    "outcomes": [
+      {
+        "query": "《粤西游日记四》里写到上林县的原文是哪一段？",
+        "expected": "yuexi-4:d-13",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-13"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到罗城的原文是哪一段？",
+        "expected": "yuexi-2:d-42",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-2:d-42"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到杭城的原文是哪一段？",
+        "expected": "zhe:d-9",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-9"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到阳朔县的原文是哪一段？",
+        "expected": "yuexi-1:d-77",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-1:d-77",
+          "yuexi-1:d-85",
+          "yuexi-1:d-73",
+          "yuexi-1:d-87",
+          "yuexi-2:d-14"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到土上林的原文是哪一段？",
+        "expected": "yuexi-3:d-96",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-3:d-96",
+          "yuexi-3:d-107",
+          "yuexi-4:d-16",
+          "yuexi-4:d-14",
+          "yuexi-3:d-125"
+        ]
+      },
+      {
+        "query": "《游天台山日记》里写到宁海的原文是哪一段？",
+        "expected": "tiantai:d-0",
+        "rank": 1,
+        "retrieved": [
+          "tiantai:d-0"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到分水的原文是哪一段？",
+        "expected": "zhe:d-15",
+        "rank": 2,
+        "retrieved": [
+          "zhe:d-17",
+          "zhe:d-15"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到白沙的原文是哪一段？",
+        "expected": "yuexi-1:d-82",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-1:d-82",
+          "jiangyou:d-100",
+          "yuexi-2:d-103"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到北流的原文是哪一段？",
+        "expected": "yuexi-2:d-80",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-2:d-85",
+          "yuexi-2:d-80",
+          "yuexi-2:d-86",
+          "yuexi-2:d-101",
+          "yuexi-2:d-94",
+          "yuexi-2:d-88"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到兰溪的原文是哪一段？",
+        "expected": "zhe:d-19",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-19",
+          "zhe:d-21",
+          "zhe:d-33",
+          "zhe:d-20",
+          "zhe:d-23"
+        ]
+      },
+      {
+        "query": "《粤西游日记一》里写到全州的原文是哪一段？",
+        "expected": "yuexi-1:d-11",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-1:d-2",
+          "yuexi-1:d-11",
+          "yuexi-1:d-12"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到南宁的原文是哪一段？",
+        "expected": "yuexi-3:d-8",
+        "rank": 7,
+        "retrieved": [
+          "yuexi-3:d-123",
+          "yuexi-4:d-7",
+          "yuexi-2:d-120",
+          "yuexi-2:d-112",
+          "yuexi-3:d-15",
+          "yuexi-3:d-120",
+          "yuexi-3:d-8",
+          "yuexi-3:d-135",
+          "yuexi-3:d-18",
+          "yuexi-3:d-46"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到郁林的原文是哪一段？",
+        "expected": "yuexi-2:d-74",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-2:d-81",
+          "yuexi-2:d-74",
+          "yuexi-2:d-87",
+          "yuexi-2:d-86"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到洋渡的原文是哪一段？",
+        "expected": "yuexi-4:d-40",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-40"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到柳州的原文是哪一段？",
+        "expected": "yuexi-4:d-101",
+        "rank": 1,
+        "retrieved": [
+          "yuexi-4:d-101"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到归顺的原文是哪一段？",
+        "expected": "yuexi-3:d-69",
+        "rank": null,
+        "retrieved": [
+          "yuexi-3:d-15",
+          "yuexi-3:d-72",
+          "yuexi-3:d-86",
+          "yuexi-3:d-62",
+          "yuexi-3:d-67",
+          "yuexi-3:d-68",
+          "yuexi-3:d-65",
+          "yuexi-3:d-47",
+          "yuexi-3:d-84",
+          "yuexi-3:d-49"
+        ]
+      },
+      {
+        "query": "《粤西游日记二》里写到南宁的原文是哪一段？",
+        "expected": "yuexi-2:d-19",
+        "rank": null,
+        "retrieved": [
+          "yuexi-3:d-123",
+          "yuexi-4:d-7",
+          "yuexi-4:d-11",
+          "yuexi-2:d-120",
+          "yuexi-2:d-112",
+          "yuexi-3:d-15",
+          "yuexi-3:d-120",
+          "yuexi-3:d-8",
+          "yuexi-3:d-135",
+          "yuexi-3:d-18"
+        ]
+      },
+      {
+        "query": "《浙游日记》里写到半塘的原文是哪一段？",
+        "expected": "zhe:d-2",
+        "rank": 1,
+        "retrieved": [
+          "zhe:d-2"
+        ]
+      },
+      {
+        "query": "《粤西游日记四》里写到河池州的原文是哪一段？",
+        "expected": "yuexi-4:d-135",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-4:d-137",
+          "yuexi-4:d-135",
+          "yuexi-4:d-146",
+          "yuexi-4:d-138",
+          "yuexi-4:d-149",
+          "yuexi-4:d-92",
+          "yuexi-4:d-127"
+        ]
+      },
+      {
+        "query": "《粤西游日记三》里写到太平的原文是哪一段？",
+        "expected": "yuexi-3:d-12",
+        "rank": 2,
+        "retrieved": [
+          "yuexi-3:d-15",
+          "yuexi-3:d-12",
+          "yuexi-3:d-120",
+          "yuexi-3:d-17",
+          "yuexi-3:d-16",
+          "yuexi-3:d-73",
+          "yuexi-3:d-22",
+          "yuexi-3:d-125",
+          "yuexi-4:d-4",
+          "yuexi-2:d-19"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+# Local model files and generated runtime state.
+/models-ready/
+/work/
+/xuxiake-data.zip
+/shanhe/runtime/
+/shanhe/train/runs/
+/.venv*/
+__pycache__/
+*.pyc
+~$*
+/.env
+/.env.*

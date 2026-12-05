@@ -1,0 +1,202 @@
+{
+  "mode": "recorded_agent_request_replay",
+  "source_run": "4e5241642fe942c781b853d79a02507a",
+  "delegation": {
+    "agent": "code",
+    "goal": "编写脚本计算框选区坡度、分析 Sentinel-2 影像有效覆盖，并生成可重放代码",
+    "input_ids": [],
+    "model": "qwen3.5:9b-q4_K_M"
+  },
+  "bbox": [
+    110.19,
+    25.2,
+    110.35,
+    25.34
+  ],
+  "operations": [
+    [
+      "clip_raster",
+      "guilin-dem"
+    ],
+    [
+      "slope_stats",
+      "guilin-dem"
+    ],
+    [
+      "raster_stats",
+      "guilin-sentinel"
+    ]
+  ],
+  "program": "area = [110.19, 25.2, 110.35, 25.34]\noutput_0 = clip_raster('guilin-dem', area)\noutput_1 = slope_stats('guilin-dem', area)\noutput_2 = raster_stats('guilin-sentinel', area)\nresult = {'clip_raster:guilin-dem': output_0, 'slope_stats:guilin-dem': output_1, 'raster_stats:guilin-sentinel': output_2}",
+  "execution": {
+    "kind": "geospatial_calculation",
+    "program": "area = [110.19, 25.2, 110.35, 25.34]\noutput_0 = clip_raster('guilin-dem', area)\noutput_1 = slope_stats('guilin-dem', area)\noutput_2 = raster_stats('guilin-sentinel', area)\nresult = {'clip_raster:guilin-dem': output_0, 'slope_stats:guilin-dem': output_1, 'raster_stats:guilin-sentinel': output_2}",
+    "calls": [
+      {
+        "tool": "clip_raster",
+        "args": [
+          "guilin-dem",
+          [
+            110.19,
+            25.2,
+            110.35,
+            25.34
+          ]
+        ],
+        "kwargs": {},
+        "result": {
+          "id": "clip-479139a8d457477c24ecd4ae",
+          "kind": "dem",
+          "source_asset_id": "guilin-dem",
+          "bbox": [
+            110.19,
+            25.2,
+            110.35,
+            25.34
+          ],
+          "crs": "EPSG:4326",
+          "width": 577,
+          "height": 505,
+          "valid_fraction": 1.0,
+          "path": "raster-clips/clip-479139a8d457477c24ecd4ae.tif",
+          "sha256": "9efcc775998ccbc136a02bc65116b762173420377e901895df4c0bb1aca5b911"
+        }
+      },
+      {
+        "tool": "slope_stats",
+        "args": [
+          "guilin-dem",
+          [
+            110.19,
+            25.2,
+            110.35,
+            25.34
+          ]
+        ],
+        "kwargs": {},
+        "result": {
+          "asset_id": "guilin-dem",
+          "bbox_wgs84": [
+            110.19,
+            25.2,
+            110.35,
+            25.34
+          ],
+          "analysis_crs": "EPSG:32649",
+          "unit": "degrees",
+          "pixel_size_m": [
+            29.21383211357677,
+            29.21383211357677
+          ],
+          "min": 0.0,
+          "max": 61.2395,
+          "mean": 8.4949,
+          "stddev": 11.0996,
+          "valid_pixels": 291628,
+          "invalid_pixels": 5297,
+          "valid_fraction": 0.98216
+        }
+      },
+      {
+        "tool": "raster_stats",
+        "args": [
+          "guilin-sentinel",
+          [
+            110.19,
+            25.2,
+            110.35,
+            25.34
+          ]
+        ],
+        "kwargs": {},
+        "result": {
+          "asset_id": "guilin-sentinel",
+          "band": 1,
+          "bbox_wgs84": [
+            110.19,
+            25.2,
+            110.35,
+            25.34
+          ],
+          "crs": "EPSG:32649",
+          "nodata": 0.0,
+          "pixel_size": [
+            20.0,
+            19.988276670574443
+          ],
+          "min": 11.0,
+          "max": 255.0,
+          "mean": 79.3583,
+          "stddev": 34.2642,
+          "valid_pixels": 511110,
+          "invalid_pixels": 0,
+          "valid_fraction": 1.0
+        }
+      }
+    ],
+    "result": {
+      "clip_raster:guilin-dem": {
+        "id": "clip-479139a8d457477c24ecd4ae",
+        "kind": "dem",
+        "source_asset_id": "guilin-dem",
+        "bbox": [
+          110.19,
+          25.2,
+          110.35,
+          25.34
+        ],
+        "crs": "EPSG:4326",
+        "width": 577,
+        "height": 505,
+        "valid_fraction": 1.0,
+        "path": "raster-clips/clip-479139a8d457477c24ecd4ae.tif",
+        "sha256": "9efcc775998ccbc136a02bc65116b762173420377e901895df4c0bb1aca5b911"
+      },
+      "slope_stats:guilin-dem": {
+        "asset_id": "guilin-dem",
+        "bbox_wgs84": [
+          110.19,
+          25.2,
+          110.35,
+          25.34
+        ],
+        "analysis_crs": "EPSG:32649",
+        "unit": "degrees",
+        "pixel_size_m": [
+          29.21383211357677,
+          29.21383211357677
+        ],
+        "min": 0.0,
+        "max": 61.2395,
+        "mean": 8.4949,
+        "stddev": 11.0996,
+        "valid_pixels": 291628,
+        "invalid_pixels": 5297,
+        "valid_fraction": 0.98216
+      },
+      "raster_stats:guilin-sentinel": {
+        "asset_id": "guilin-sentinel",
+        "band": 1,
+        "bbox_wgs84": [
+          110.19,
+          25.2,
+          110.35,
+          25.34
+        ],
+        "crs": "EPSG:32649",
+        "nodata": 0.0,
+        "pixel_size": [
+          20.0,
+          19.988276670574443
+        ],
+        "min": 11.0,
+        "max": 255.0,
+        "mean": 79.3583,
+        "stddev": 34.2642,
+        "valid_pixels": 511110,
+        "invalid_pixels": 0,
+        "valid_fraction": 1.0
+      }
+    }
+  }
+}

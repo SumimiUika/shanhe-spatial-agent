@@ -1,0 +1,63 @@
+{
+  "split": "test",
+  "precision": {
+    "protected_BF16": 82,
+    "protected_F32": 48,
+    "vision_BF16": 297,
+    "upstream_omitted_auxiliary": 7,
+    "restored_native_f32": 48,
+    "quantized_language_linear": 248,
+    "base": "C:\\Users\\Administrator\\Documents\\ChatGPT\\图像推理agent\\models-ready\\training\\Qwen3.5-4B",
+    "variant": "qwen35"
+  },
+  "base": {
+    "tasks": 60,
+    "tool_success": 32,
+    "valid_call": 32,
+    "generated_tokens": 3437,
+    "by_family": {
+      "text": {
+        "tasks": 20,
+        "passed": 20
+      },
+      "spatial": {
+        "tasks": 20,
+        "passed": 12
+      },
+      "vision": {
+        "tasks": 20,
+        "passed": 0
+      }
+    },
+    "model_seconds": 279.14,
+    "peak_mib": {
+      "allocated": 3819,
+      "reserved": 3904
+    }
+  },
+  "adapter": {
+    "tasks": 60,
+    "tool_success": 59,
+    "valid_call": 60,
+    "generated_tokens": 2279,
+    "by_family": {
+      "text": {
+        "tasks": 20,
+        "passed": 20
+      },
+      "spatial": {
+        "tasks": 20,
+        "passed": 20
+      },
+      "vision": {
+        "tasks": 20,
+        "passed": 19
+      }
+    },
+    "model_seconds": 237.72,
+    "peak_mib": {
+      "allocated": 3830,
+      "reserved": 3912
+    }
+  }
+}

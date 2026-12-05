@@ -1,0 +1,103 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "precision": "LLM.int8 language weights, BF16 vision, FP32 LoRA weights",
+  "gpu_budget_mib": 7552,
+  "target_only_logits": true,
+  "load_peak_reserved_mib": 6470,
+  "training_peak_reserved_mib": 7358,
+  "reload_peak_reserved_mib": 5568,
+  "smoke_samples": 3,
+  "steps": [
+    {
+      "step": 1,
+      "loss": 3.45267,
+      "tokens": 211,
+      "resized_for_stress": false,
+      "seconds": 1.86
+    },
+    {
+      "step": 2,
+      "loss": 3.3613,
+      "tokens": 218,
+      "resized_for_stress": false,
+      "seconds": 0.89
+    },
+    {
+      "step": 3,
+      "loss": 4.26476,
+      "tokens": 228,
+      "resized_for_stress": false,
+      "seconds": 0.85
+    },
+    {
+      "step": 4,
+      "loss": 2.68095,
+      "tokens": 211,
+      "resized_for_stress": false,
+      "seconds": 0.85
+    },
+    {
+      "step": 5,
+      "loss": 2.79686,
+      "tokens": 218,
+      "resized_for_stress": false,
+      "seconds": 0.84
+    },
+    {
+      "step": 6,
+      "loss": 3.6714,
+      "tokens": 228,
+      "resized_for_stress": false,
+      "seconds": 0.89
+    },
+    {
+      "step": 7,
+      "loss": 2.06881,
+      "tokens": 591,
+      "resized_for_stress": true,
+      "seconds": 1.57
+    },
+    {
+      "step": 8,
+      "loss": 2.41231,
+      "tokens": 614,
+      "resized_for_stress": true,
+      "seconds": 1.67
+    },
+    {
+      "step": 9,
+      "loss": 3.1519,
+      "tokens": 264,
+      "resized_for_stress": true,
+      "seconds": 0.95
+    },
+    {
+      "step": 10,
+      "loss": 1.6667,
+      "tokens": 591,
+      "resized_for_stress": true,
+      "seconds": 1.55
+    },
+    {
+      "step": 11,
+      "loss": 1.88213,
+      "tokens": 614,
+      "resized_for_stress": true,
+      "seconds": 1.61
+    },
+    {
+      "step": 12,
+      "loss": 2.60816,
+      "tokens": 264,
+      "resized_for_stress": true,
+      "seconds": 1.02
+    }
+  ],
+  "lora_weight_max_change": 0.0023771575652062893,
+  "trainable_parameters": 2981888,
+  "target_modules": 40,
+  "peak_allocated_mib": 6959,
+  "peak_reserved_mib": 7358,
+  "seconds": 31.7,
+  "reload_probe": "图像显示路缘被浑浊洪水淹没，但无法确认水位是否超过护栏或是否影响通行。道路本身仍可见，但远处车辆和行人状况无法确认。\n"
+}

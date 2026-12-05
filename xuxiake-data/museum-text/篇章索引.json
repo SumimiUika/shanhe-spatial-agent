@@ -1,0 +1,1010 @@
+{
+  "metadata": {
+    "sourceCatalog": "https://www.xuxiake.wiki/toc",
+    "dataNotes": "https://www.xuxiake.wiki/about",
+    "retrievedOn": "2026-12-04",
+    "originalSource": "https://zh.wikisource.org/wiki/徐霞客遊記",
+    "translationSource": "https://github.com/NiuTrans/Classical-Modern",
+    "sentenceCount": 23060,
+    "paragraphCount": 2140,
+    "chapterCount": 52,
+    "originalCharacterCount": 484188,
+    "translationCounts": {
+      "direct": 20423,
+      "combined": 1704,
+      "missing": 933
+    }
+  },
+  "chapters": [
+    {
+      "chapterId": "tiantai",
+      "order": 1,
+      "chapter": "游天台山日记",
+      "traditionalTitle": "遊天台山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1613
+      ],
+      "characterCount": 1783,
+      "paragraphCount": 10,
+      "sentenceCount": 111,
+      "translationCounts": {
+        "direct": 105,
+        "combined": 6,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/tiantai"
+    },
+    {
+      "chapterId": "yandang",
+      "order": 2,
+      "chapter": "游雁宕山日记",
+      "traditionalTitle": "遊雁宕山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1613
+      ],
+      "characterCount": 1658,
+      "paragraphCount": 7,
+      "sentenceCount": 101,
+      "translationCounts": {
+        "direct": 96,
+        "combined": 5,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandang"
+    },
+    {
+      "chapterId": "baiyue",
+      "order": 3,
+      "chapter": "游白岳山日记",
+      "traditionalTitle": "遊白嶽山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1616
+      ],
+      "characterCount": 1274,
+      "paragraphCount": 10,
+      "sentenceCount": 83,
+      "translationCounts": {
+        "direct": 81,
+        "combined": 2,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/baiyue"
+    },
+    {
+      "chapterId": "huangshan",
+      "order": 4,
+      "chapter": "游黄山日记",
+      "traditionalTitle": "遊黃山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1616
+      ],
+      "characterCount": 2253,
+      "paragraphCount": 16,
+      "sentenceCount": 140,
+      "translationCounts": {
+        "direct": 135,
+        "combined": 4,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/huangshan"
+    },
+    {
+      "chapterId": "wuyi",
+      "order": 5,
+      "chapter": "游武彝山日记",
+      "traditionalTitle": "遊武彜山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1616
+      ],
+      "characterCount": 2688,
+      "paragraphCount": 9,
+      "sentenceCount": 156,
+      "translationCounts": {
+        "direct": 148,
+        "combined": 8,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/wuyi"
+    },
+    {
+      "chapterId": "lushan",
+      "order": 6,
+      "chapter": "游庐山日记",
+      "traditionalTitle": "遊廬山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1618
+      ],
+      "characterCount": 2484,
+      "paragraphCount": 10,
+      "sentenceCount": 144,
+      "translationCounts": {
+        "direct": 132,
+        "combined": 11,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/lushan"
+    },
+    {
+      "chapterId": "huangshan-2",
+      "order": 7,
+      "chapter": "后游黄山日记",
+      "traditionalTitle": "後遊黃山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1618
+      ],
+      "characterCount": 1380,
+      "paragraphCount": 7,
+      "sentenceCount": 87,
+      "translationCounts": {
+        "direct": 84,
+        "combined": 2,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/huangshan-2"
+    },
+    {
+      "chapterId": "jiulihu",
+      "order": 8,
+      "chapter": "游九鲤湖日记",
+      "traditionalTitle": "遊九鯉湖日記",
+      "phaseId": "mingshan",
+      "years": [
+        1620
+      ],
+      "characterCount": 1872,
+      "paragraphCount": 11,
+      "sentenceCount": 106,
+      "translationCounts": {
+        "direct": 100,
+        "combined": 6,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiulihu"
+    },
+    {
+      "chapterId": "songshan",
+      "order": 9,
+      "chapter": "游嵩山日记",
+      "traditionalTitle": "遊嵩山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1623
+      ],
+      "characterCount": 2988,
+      "paragraphCount": 13,
+      "sentenceCount": 184,
+      "translationCounts": {
+        "direct": 173,
+        "combined": 11,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/songshan"
+    },
+    {
+      "chapterId": "taihua",
+      "order": 10,
+      "chapter": "游太华山日记",
+      "traditionalTitle": "遊太華山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1623
+      ],
+      "characterCount": 1338,
+      "paragraphCount": 13,
+      "sentenceCount": 97,
+      "translationCounts": {
+        "direct": 89,
+        "combined": 8,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua"
+    },
+    {
+      "chapterId": "taihe",
+      "order": 11,
+      "chapter": "游太和山日记",
+      "traditionalTitle": "遊太和山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1623
+      ],
+      "characterCount": 1914,
+      "paragraphCount": 9,
+      "sentenceCount": 111,
+      "translationCounts": {
+        "direct": 108,
+        "combined": 3,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihe"
+    },
+    {
+      "chapterId": "min",
+      "order": 12,
+      "chapter": "闽游日记",
+      "traditionalTitle": "閩遊日記",
+      "phaseId": "mingshan",
+      "years": [
+        1628
+      ],
+      "characterCount": 2280,
+      "paragraphCount": 23,
+      "sentenceCount": 149,
+      "translationCounts": {
+        "direct": 143,
+        "combined": 6,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min"
+    },
+    {
+      "chapterId": "min-2",
+      "order": 13,
+      "chapter": "后闽游日记",
+      "traditionalTitle": "後閩遊日記",
+      "phaseId": "mingshan",
+      "years": [
+        1630
+      ],
+      "characterCount": 3364,
+      "paragraphCount": 16,
+      "sentenceCount": 187,
+      "translationCounts": {
+        "direct": 176,
+        "combined": 10,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min-2"
+    },
+    {
+      "chapterId": "tiantai-2",
+      "order": 14,
+      "chapter": "后游天台山日记",
+      "traditionalTitle": "後遊天台山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1632
+      ],
+      "characterCount": 2413,
+      "paragraphCount": 10,
+      "sentenceCount": 121,
+      "translationCounts": {
+        "direct": 114,
+        "combined": 6,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/tiantai-2"
+    },
+    {
+      "chapterId": "yandang-2",
+      "order": 15,
+      "chapter": "后游雁宕山日记",
+      "traditionalTitle": "後遊雁宕山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1632
+      ],
+      "characterCount": 3806,
+      "paragraphCount": 11,
+      "sentenceCount": 206,
+      "translationCounts": {
+        "direct": 192,
+        "combined": 11,
+        "missing": 3
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandang-2"
+    },
+    {
+      "chapterId": "wutai",
+      "order": 16,
+      "chapter": "游五台山日记",
+      "traditionalTitle": "遊五台山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1633
+      ],
+      "characterCount": 1657,
+      "paragraphCount": 6,
+      "sentenceCount": 98,
+      "translationCounts": {
+        "direct": 95,
+        "combined": 2,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/wutai"
+    },
+    {
+      "chapterId": "hengshan",
+      "order": 17,
+      "chapter": "游恒山日记",
+      "traditionalTitle": "遊恒山日記",
+      "phaseId": "mingshan",
+      "years": [
+        1633
+      ],
+      "characterCount": 1598,
+      "paragraphCount": 4,
+      "sentenceCount": 77,
+      "translationCounts": {
+        "direct": 73,
+        "combined": 4,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/hengshan"
+    },
+    {
+      "chapterId": "zhe",
+      "order": 18,
+      "chapter": "浙游日记",
+      "traditionalTitle": "浙遊日記",
+      "phaseId": "zhe",
+      "years": [
+        1636
+      ],
+      "characterCount": 7556,
+      "paragraphCount": 40,
+      "sentenceCount": 410,
+      "translationCounts": {
+        "direct": 358,
+        "combined": 37,
+        "missing": 15
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/zhe"
+    },
+    {
+      "chapterId": "jiangyou",
+      "order": 19,
+      "chapter": "江右游日记",
+      "traditionalTitle": "江右遊日記",
+      "phaseId": "jiangyou",
+      "years": [
+        1636,
+        1637
+      ],
+      "characterCount": 25120,
+      "paragraphCount": 104,
+      "sentenceCount": 1248,
+      "translationCounts": {
+        "direct": 1158,
+        "combined": 74,
+        "missing": 16
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiangyou"
+    },
+    {
+      "chapterId": "chu",
+      "order": 20,
+      "chapter": "楚游日记",
+      "traditionalTitle": "楚遊日記",
+      "phaseId": "chu",
+      "years": [
+        1637
+      ],
+      "characterCount": 41042,
+      "paragraphCount": 172,
+      "sentenceCount": 1994,
+      "translationCounts": {
+        "direct": 1792,
+        "combined": 163,
+        "missing": 39
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu"
+    },
+    {
+      "chapterId": "yuexi-1",
+      "order": 21,
+      "chapter": "粤西游日记一",
+      "traditionalTitle": "粵西遊日記一",
+      "phaseId": "yuexi",
+      "years": [
+        1637
+      ],
+      "characterCount": 36414,
+      "paragraphCount": 121,
+      "sentenceCount": 1783,
+      "translationCounts": {
+        "direct": 1591,
+        "combined": 131,
+        "missing": 61
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-1"
+    },
+    {
+      "chapterId": "yuexi-2",
+      "order": 22,
+      "chapter": "粤西游日记二",
+      "traditionalTitle": "粵西遊日記二",
+      "phaseId": "yuexi",
+      "years": [
+        1637
+      ],
+      "characterCount": 36487,
+      "paragraphCount": 123,
+      "sentenceCount": 1732,
+      "translationCounts": {
+        "direct": 1586,
+        "combined": 124,
+        "missing": 22
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-2"
+    },
+    {
+      "chapterId": "yuexi-3",
+      "order": 23,
+      "chapter": "粤西游日记三",
+      "traditionalTitle": "粵西遊日記三",
+      "phaseId": "yuexi",
+      "years": [
+        1637
+      ],
+      "characterCount": 32918,
+      "paragraphCount": 137,
+      "sentenceCount": 1624,
+      "translationCounts": {
+        "direct": 1458,
+        "combined": 118,
+        "missing": 48
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-3"
+    },
+    {
+      "chapterId": "yuexi-4",
+      "order": 24,
+      "chapter": "粤西游日记四",
+      "traditionalTitle": "粵西遊日記四",
+      "phaseId": "yuexi",
+      "years": [
+        1637,
+        1638
+      ],
+      "characterCount": 39020,
+      "paragraphCount": 156,
+      "sentenceCount": 1828,
+      "translationCounts": {
+        "direct": 1659,
+        "combined": 102,
+        "missing": 67
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-4"
+    },
+    {
+      "chapterId": "qian-1",
+      "order": 25,
+      "chapter": "黔游日记一",
+      "traditionalTitle": "黔遊日記一",
+      "phaseId": "qian",
+      "years": [
+        1638
+      ],
+      "characterCount": 15362,
+      "paragraphCount": 63,
+      "sentenceCount": 725,
+      "translationCounts": {
+        "direct": 660,
+        "combined": 50,
+        "missing": 15
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-1"
+    },
+    {
+      "chapterId": "qian-2",
+      "order": 26,
+      "chapter": "黔游日记二",
+      "traditionalTitle": "黔遊日記二",
+      "phaseId": "qian",
+      "years": [
+        1638
+      ],
+      "characterCount": 10118,
+      "paragraphCount": 31,
+      "sentenceCount": 439,
+      "translationCounts": {
+        "direct": 399,
+        "combined": 25,
+        "missing": 15
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-2"
+    },
+    {
+      "chapterId": "dian-1",
+      "order": 27,
+      "chapter": "滇游日记一",
+      "traditionalTitle": "滇遊日記一",
+      "phaseId": "dian",
+      "years": [
+        1638
+      ],
+      "characterCount": 1911,
+      "paragraphCount": 13,
+      "sentenceCount": 97,
+      "translationCounts": {
+        "direct": 0,
+        "combined": 0,
+        "missing": 97
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-1"
+    },
+    {
+      "chapterId": "taihua-ji",
+      "order": 28,
+      "chapter": "游太华山记",
+      "traditionalTitle": "遊太華山記",
+      "phaseId": "zazhu",
+      "years": [
+        1623
+      ],
+      "characterCount": 1459,
+      "paragraphCount": 5,
+      "sentenceCount": 70,
+      "translationCounts": {
+        "direct": 70,
+        "combined": 0,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua-ji"
+    },
+    {
+      "chapterId": "dianzhong-huamu",
+      "order": 29,
+      "chapter": "滇中花木记",
+      "traditionalTitle": "滇中花木記",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 152,
+      "paragraphCount": 4,
+      "sentenceCount": 7,
+      "translationCounts": {
+        "direct": 7,
+        "combined": 0,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dianzhong-huamu"
+    },
+    {
+      "chapterId": "yandong",
+      "order": 30,
+      "chapter": "游颜洞记",
+      "traditionalTitle": "遊顏洞記",
+      "phaseId": "zazhu",
+      "years": [
+        1638
+      ],
+      "characterCount": 945,
+      "paragraphCount": 3,
+      "sentenceCount": 48,
+      "translationCounts": {
+        "direct": 47,
+        "combined": 1,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandong"
+    },
+    {
+      "chapterId": "suibi",
+      "order": 31,
+      "chapter": "随笔两则",
+      "traditionalTitle": "隨筆兩則",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 1292,
+      "paragraphCount": 2,
+      "sentenceCount": 66,
+      "translationCounts": {
+        "direct": 65,
+        "combined": 1,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/suibi"
+    },
+    {
+      "chapterId": "dian-2",
+      "order": 32,
+      "chapter": "滇游日记二",
+      "traditionalTitle": "滇遊日記二",
+      "phaseId": "dian",
+      "years": [
+        1638
+      ],
+      "characterCount": 12068,
+      "paragraphCount": 56,
+      "sentenceCount": 618,
+      "translationCounts": {
+        "direct": 562,
+        "combined": 35,
+        "missing": 21
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-2"
+    },
+    {
+      "chapterId": "dian-3",
+      "order": 33,
+      "chapter": "滇游日记三",
+      "traditionalTitle": "滇遊日記三",
+      "phaseId": "dian",
+      "years": [
+        1638
+      ],
+      "characterCount": 18604,
+      "paragraphCount": 61,
+      "sentenceCount": 881,
+      "translationCounts": {
+        "direct": 814,
+        "combined": 57,
+        "missing": 10
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-3"
+    },
+    {
+      "chapterId": "panjiang",
+      "order": 34,
+      "chapter": "盘江考",
+      "traditionalTitle": "盤江考",
+      "phaseId": "zazhu",
+      "years": [
+        1638
+      ],
+      "characterCount": 2153,
+      "paragraphCount": 8,
+      "sentenceCount": 75,
+      "translationCounts": {
+        "direct": 72,
+        "combined": 2,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/panjiang"
+    },
+    {
+      "chapterId": "dian-4",
+      "order": 35,
+      "chapter": "滇游日记四",
+      "traditionalTitle": "滇遊日記四",
+      "phaseId": "dian",
+      "years": [
+        1638
+      ],
+      "characterCount": 21075,
+      "paragraphCount": 57,
+      "sentenceCount": 990,
+      "translationCounts": {
+        "direct": 849,
+        "combined": 78,
+        "missing": 63
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-4"
+    },
+    {
+      "chapterId": "dian-5",
+      "order": 36,
+      "chapter": "滇游日记五",
+      "traditionalTitle": "滇遊日記五",
+      "phaseId": "dian",
+      "years": [
+        1638
+      ],
+      "characterCount": 14367,
+      "paragraphCount": 41,
+      "sentenceCount": 691,
+      "translationCounts": {
+        "direct": 649,
+        "combined": 32,
+        "missing": 10
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-5"
+    },
+    {
+      "chapterId": "dian-6",
+      "order": 37,
+      "chapter": "滇游日记六",
+      "traditionalTitle": "滇遊日記六",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 16770,
+      "paragraphCount": 53,
+      "sentenceCount": 743,
+      "translationCounts": {
+        "direct": 663,
+        "combined": 56,
+        "missing": 24
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-6"
+    },
+    {
+      "chapterId": "dian-7",
+      "order": 38,
+      "chapter": "滇游日记七",
+      "traditionalTitle": "滇遊日記七",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 16190,
+      "paragraphCount": 42,
+      "sentenceCount": 717,
+      "translationCounts": {
+        "direct": 656,
+        "combined": 44,
+        "missing": 17
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-7"
+    },
+    {
+      "chapterId": "dian-8",
+      "order": 39,
+      "chapter": "滇游日记八",
+      "traditionalTitle": "滇遊日記八",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 20623,
+      "paragraphCount": 29,
+      "sentenceCount": 722,
+      "translationCounts": {
+        "direct": 451,
+        "combined": 151,
+        "missing": 120
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-8"
+    },
+    {
+      "chapterId": "dian-9",
+      "order": 40,
+      "chapter": "滇游日记九",
+      "traditionalTitle": "滇遊日記九",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 18905,
+      "paragraphCount": 39,
+      "sentenceCount": 772,
+      "translationCounts": {
+        "direct": 493,
+        "combined": 186,
+        "missing": 93
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-9"
+    },
+    {
+      "chapterId": "dian-10",
+      "order": 41,
+      "chapter": "滇游日记十",
+      "traditionalTitle": "滇遊日記十",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 15153,
+      "paragraphCount": 83,
+      "sentenceCount": 751,
+      "translationCounts": {
+        "direct": 683,
+        "combined": 34,
+        "missing": 34
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-10"
+    },
+    {
+      "chapterId": "dian-11",
+      "order": 42,
+      "chapter": "滇游日记十一",
+      "traditionalTitle": "滇遊日記十一",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 12865,
+      "paragraphCount": 157,
+      "sentenceCount": 628,
+      "translationCounts": {
+        "direct": 574,
+        "combined": 33,
+        "missing": 21
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-11"
+    },
+    {
+      "chapterId": "yongchang",
+      "order": 43,
+      "chapter": "永昌志略",
+      "traditionalTitle": "永昌志略",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 475,
+      "paragraphCount": 15,
+      "sentenceCount": 28,
+      "translationCounts": {
+        "direct": 11,
+        "combined": 5,
+        "missing": 12
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yongchang"
+    },
+    {
+      "chapterId": "jinteng",
+      "order": 44,
+      "chapter": "近腾诸彝说略",
+      "traditionalTitle": "近騰諸彜說略",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 416,
+      "paragraphCount": 1,
+      "sentenceCount": 13,
+      "translationCounts": {
+        "direct": 13,
+        "combined": 0,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jinteng"
+    },
+    {
+      "chapterId": "dian-12",
+      "order": 45,
+      "chapter": "滇游日记十二",
+      "traditionalTitle": "滇遊日記十二",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 19022,
+      "paragraphCount": 194,
+      "sentenceCount": 772,
+      "translationCounts": {
+        "direct": 729,
+        "combined": 33,
+        "missing": 10
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-12"
+    },
+    {
+      "chapterId": "dian-13",
+      "order": 46,
+      "chapter": "滇游日记十三",
+      "traditionalTitle": "滇遊日記十三",
+      "phaseId": "dian",
+      "years": [
+        1639
+      ],
+      "characterCount": 5074,
+      "paragraphCount": 63,
+      "sentenceCount": 245,
+      "translationCounts": {
+        "direct": 221,
+        "combined": 14,
+        "missing": 10
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-13"
+    },
+    {
+      "chapterId": "jishan-zhimu",
+      "order": 47,
+      "chapter": "鸡山志目",
+      "traditionalTitle": "雞山志目",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 277,
+      "paragraphCount": 5,
+      "sentenceCount": 6,
+      "translationCounts": {
+        "direct": 4,
+        "combined": 0,
+        "missing": 2
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jishan-zhimu"
+    },
+    {
+      "chapterId": "jishan-1",
+      "order": 48,
+      "chapter": "鸡山志略一",
+      "traditionalTitle": "雞山志略一",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 941,
+      "paragraphCount": 16,
+      "sentenceCount": 35,
+      "translationCounts": {
+        "direct": 30,
+        "combined": 1,
+        "missing": 4
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jishan-1"
+    },
+    {
+      "chapterId": "jishan-2",
+      "order": 49,
+      "chapter": "鸡山志略二",
+      "traditionalTitle": "雞山志略二",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 952,
+      "paragraphCount": 32,
+      "sentenceCount": 68,
+      "translationCounts": {
+        "direct": 1,
+        "combined": 0,
+        "missing": 67
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jishan-2"
+    },
+    {
+      "chapterId": "lijiang",
+      "order": 50,
+      "chapter": "丽江纪略",
+      "traditionalTitle": "麗江紀略",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 141,
+      "paragraphCount": 4,
+      "sentenceCount": 8,
+      "translationCounts": {
+        "direct": 7,
+        "combined": 1,
+        "missing": 0
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/lijiang"
+    },
+    {
+      "chapterId": "fawang",
+      "order": 51,
+      "chapter": "法王缘起",
+      "traditionalTitle": "法王緣起",
+      "phaseId": "zazhu",
+      "years": [
+        1639
+      ],
+      "characterCount": 249,
+      "paragraphCount": 6,
+      "sentenceCount": 15,
+      "translationCounts": {
+        "direct": 12,
+        "combined": 2,
+        "missing": 1
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/fawang"
+    },
+    {
+      "chapterId": "sujiang",
+      "order": 52,
+      "chapter": "溯江纪源",
+      "traditionalTitle": "溯江紀源",
+      "phaseId": "zazhu",
+      "years": [
+        1638
+      ],
+      "characterCount": 1322,
+      "paragraphCount": 19,
+      "sentenceCount": 53,
+      "translationCounts": {
+        "direct": 35,
+        "combined": 9,
+        "missing": 9
+      },
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/sujiang"
+    }
+  ]
+}

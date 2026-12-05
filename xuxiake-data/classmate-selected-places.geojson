@@ -1,0 +1,1081 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "sourceFile": "classmate-materials/期末汇报/src/journey.js",
+    "pointCount": 41,
+    "coordinateNote": "源项目的近似 WGS84 今地坐标。",
+    "evidenceTypes": {
+      "diary": "游记记载",
+      "record": "年谱／旁证",
+      "context": "背景参照"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "e-home",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.31,
+          31.76
+        ]
+      },
+      "properties": {
+        "order": 1,
+        "placeName": "江阴",
+        "modernReference": "江苏江阴霞客镇一带",
+        "sourceDateLabel": "早年",
+        "phaseId": "early",
+        "evidenceType": "context",
+        "theme": "故里",
+        "note": "故里用作初游的空间参照，不据此推断某天从这里走到太湖。",
+        "sourceId": "feature",
+        "sourceTitle": "微信公众号专题｜徐霞客真的“走遍了中国”吗？",
+        "sourceUrl": "https://mp.weixin.qq.com/s/VfkjMu_Rvi1WUIwUHGaEJQ",
+        "citation": "早期行旅段",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "taihu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.28,
+          31.1
+        ]
+      },
+      "properties": {
+        "order": 2,
+        "placeName": "太湖",
+        "modernReference": "江苏苏州西山一带（湖区参照）",
+        "sourceDateLabel": "1607",
+        "phaseId": "early",
+        "evidenceType": "record",
+        "theme": "湖泊",
+        "note": "年谱记初游太湖、登眺东西洞庭山。没有据此补画湖上航线。",
+        "sourceId": "chronology",
+        "sourceTitle": "丁文江《徐霞客先生年谱》｜版本及试读",
+        "sourceUrl": "https://www.openbook.ren/book/33000887",
+        "citation": "万历三十五年",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ninghai",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.43,
+          29.28
+        ]
+      },
+      "properties": {
+        "order": 3,
+        "placeName": "宁海",
+        "modernReference": "浙江宁海县城",
+        "sourceDateLabel": "1613",
+        "phaseId": "early",
+        "evidenceType": "diary",
+        "theme": "行路",
+        "note": "现存《游天台山日记》从宁海西门启程写起。",
+        "sourceId": "tiantai",
+        "sourceTitle": "《游天台山日记》｜癸丑三月晦、四月初三至初四",
+        "sourceUrl": "https://zh.wikisource.org/wiki/徐霞客遊記/遊天台山日記",
+        "citation": "癸丑三月晦",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tiantai",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.04,
+          29.26
+        ]
+      },
+      "properties": {
+        "order": 4,
+        "placeName": "天台山",
+        "modernReference": "浙江天台石梁一带",
+        "sourceDateLabel": "1613",
+        "phaseId": "early",
+        "evidenceType": "diary",
+        "theme": "山地水文",
+        "note": "从桥上俯瞰深潭，又从下方仰看飞瀑；观察位置改变，记录的水流形态也不同。",
+        "sourceId": "tiantai",
+        "sourceTitle": "《游天台山日记》｜癸丑三月晦、四月初三至初四",
+        "sourceUrl": "https://zh.wikisource.org/wiki/徐霞客遊記/遊天台山日記",
+        "citation": "癸丑四月初三、初四",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yandang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.04,
+          28.37
+        ]
+      },
+      "properties": {
+        "order": 5,
+        "placeName": "雁荡山",
+        "modernReference": "浙江乐清雁荡山",
+        "sourceDateLabel": "1613",
+        "phaseId": "early",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "《游雁宕山日记》保留浙东另一处山地行程，可与 1632 年的再访对读。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一上《游雁宕山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qiyun",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.04,
+          29.81
+        ]
+      },
+      "properties": {
+        "order": 6,
+        "placeName": "白岳",
+        "modernReference": "安徽休宁齐云山",
+        "sourceDateLabel": "1616",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "白岳即齐云山，单篇日记记录登山所见。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一上《游白岳山日记》",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huangshan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.17,
+          30.13
+        ]
+      },
+      "properties": {
+        "order": 7,
+        "placeName": "黄山",
+        "modernReference": "安徽黄山风景区",
+        "sourceDateLabel": "1616、1618",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "复游",
+        "note": "初游与后游可对读；同一现代地点合成一张卡片，保留两个年份。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "《游黄山日记》《后游黄山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wuyi",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.94,
+          27.65
+        ]
+      },
+      "properties": {
+        "order": 8,
+        "placeName": "武夷山",
+        "modernReference": "福建武夷山九曲溪一带",
+        "sourceDateLabel": "1616",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "溪流",
+        "note": "武夷山与九曲溪记录适合对照山势、水道与行舟视角。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一上《游武彝山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lushan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.98,
+          29.56
+        ]
+      },
+      "properties": {
+        "order": 9,
+        "placeName": "庐山",
+        "modernReference": "江西九江庐山",
+        "sourceDateLabel": "1618",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "独立游记记录庐山访游。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一上《游庐山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jiuli",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.81,
+          25.54
+        ]
+      },
+      "properties": {
+        "order": 10,
+        "placeName": "九鲤湖",
+        "modernReference": "福建仙游九鲤湖",
+        "sourceDateLabel": "1620",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "山地水文",
+        "note": "日记把湖、瀑布及地形写在同一段行程中。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一上《游九鲤湖日记》",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "song",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.03,
+          34.49
+        ]
+      },
+      "properties": {
+        "order": 11,
+        "placeName": "嵩山",
+        "modernReference": "河南登封嵩山",
+        "sourceDateLabel": "1623",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "中岳之游见《游嵩山日记》。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一下《游嵩山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hua",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.08,
+          34.48
+        ]
+      },
+      "properties": {
+        "order": 12,
+        "placeName": "太华山",
+        "modernReference": "陕西华阴华山",
+        "sourceDateLabel": "1623",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "太华山即华山，日记记录攀登路线与山峰。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一下《游太华山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wudang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.0,
+          32.4
+        ]
+      },
+      "properties": {
+        "order": 13,
+        "placeName": "太和山",
+        "modernReference": "湖北丹江口武当山",
+        "sourceDateLabel": "1623",
+        "phaseId": "mountains",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "太和山即武当山，日记将山势和宫观纳入行程。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一下《游太和山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zhangzhou",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.65,
+          24.51
+        ]
+      },
+      "properties": {
+        "order": 14,
+        "placeName": "漳州",
+        "modernReference": "福建漳州市区",
+        "sourceDateLabel": "1628",
+        "phaseId": "returnmount",
+        "evidenceType": "record",
+        "theme": "行旅",
+        "note": "年谱记到漳州访亲；此处不与其他年份的行旅连线。",
+        "sourceId": "chronology",
+        "sourceTitle": "丁文江《徐霞客先生年谱》｜版本及试读",
+        "sourceUrl": "https://www.openbook.ren/book/33000887",
+        "citation": "崇祯元年",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "luofu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.05,
+          23.3
+        ]
+      },
+      "properties": {
+        "order": 15,
+        "placeName": "罗浮山",
+        "modernReference": "广东博罗罗浮山",
+        "sourceDateLabel": "1628",
+        "phaseId": "returnmount",
+        "evidenceType": "record",
+        "theme": "山地",
+        "note": "年谱记闽南行后到罗浮山。",
+        "sourceId": "chronology",
+        "sourceTitle": "丁文江《徐霞客先生年谱》｜版本及试读",
+        "sourceUrl": "https://www.openbook.ren/book/33000887",
+        "citation": "崇祯元年",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tiantai2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.04,
+          29.26
+        ]
+      },
+      "properties": {
+        "order": 16,
+        "placeName": "天台山",
+        "modernReference": "浙江天台石梁一带",
+        "sourceDateLabel": "1632",
+        "phaseId": "returnmount",
+        "evidenceType": "record",
+        "theme": "复游",
+        "note": "与 1613 年同地，保留独立的再次到访记录。",
+        "sourceId": "chronology",
+        "sourceTitle": "丁文江《徐霞客先生年谱》｜版本及试读",
+        "sourceUrl": "https://www.openbook.ren/book/33000887",
+        "citation": "崇祯五年",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "yandang2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.04,
+          28.37
+        ]
+      },
+      "properties": {
+        "order": 17,
+        "placeName": "雁荡山",
+        "modernReference": "浙江乐清雁荡山",
+        "sourceDateLabel": "1632",
+        "phaseId": "returnmount",
+        "evidenceType": "record",
+        "theme": "复游",
+        "note": "再次到访雁荡山；总览时与早期卡片归在同一地图点。",
+        "sourceId": "chronology",
+        "sourceTitle": "丁文江《徐霞客先生年谱》｜版本及试读",
+        "sourceUrl": "https://www.openbook.ren/book/33000887",
+        "citation": "崇祯五年",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "wutai",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.6,
+          39.0
+        ]
+      },
+      "properties": {
+        "order": 18,
+        "placeName": "五台山",
+        "modernReference": "山西五台台怀一带",
+        "sourceDateLabel": "1633",
+        "phaseId": "returnmount",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "北方访山的一站，游记涉及山地与寺院。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一下《游五台山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "heng",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.73,
+          39.67
+        ]
+      },
+      "properties": {
+        "order": 19,
+        "placeName": "恒山",
+        "modernReference": "山西浑源恒山",
+        "sourceDateLabel": "1633",
+        "phaseId": "returnmount",
+        "evidenceType": "diary",
+        "theme": "山地",
+        "note": "恒山篇是北游留下的另一则独立记录。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷一下《游恒山日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "s-home",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.31,
+          31.76
+        ]
+      },
+      "properties": {
+        "order": 20,
+        "placeName": "江阴",
+        "modernReference": "江苏江阴霞客镇一带",
+        "sourceDateLabel": "1636",
+        "phaseId": "southwest",
+        "evidenceType": "record",
+        "theme": "启程",
+        "note": "从江阴启程，开启持续数年的西南远行。",
+        "sourceId": "feature",
+        "sourceTitle": "微信公众号专题｜徐霞客真的“走遍了中国”吗？",
+        "sourceUrl": "https://mp.weixin.qq.com/s/VfkjMu_Rvi1WUIwUHGaEJQ",
+        "citation": "最后一次向西南",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hangzhou",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.16,
+          30.25
+        ]
+      },
+      "properties": {
+        "order": 21,
+        "placeName": "杭州",
+        "modernReference": "浙江杭州市区",
+        "sourceDateLabel": "1636",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "行路",
+        "note": "浙游阶段的都会节点；地图不复原城内路径。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷二上浙赣行旅",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jiangshan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.63,
+          28.74
+        ]
+      },
+      "properties": {
+        "order": 22,
+        "placeName": "江山",
+        "modernReference": "浙江江山市区（区域参照）",
+        "sourceDateLabel": "1636",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "行路",
+        "note": "浙赣交界附近的阶段锚点。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷二上浙赣行旅",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "hengyang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.58,
+          26.89
+        ]
+      },
+      "properties": {
+        "order": 23,
+        "placeName": "衡州",
+        "modernReference": "湖南衡阳湘江沿岸（区域参照）",
+        "sourceDateLabel": "1637",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "江路",
+        "note": "在湘江新塘附近遭劫；图上标示衡州地区，不定位遇盗原址。",
+        "sourceId": "text",
+        "sourceTitle": "《徐霞客游记》｜四库全书本",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記_(四庫全書本)",
+        "citation": "卷二下《楚游日记》",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "guilin",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.32,
+          25.27
+        ]
+      },
+      "properties": {
+        "order": 24,
+        "placeName": "桂林",
+        "modernReference": "广西桂林七星岩一带",
+        "sourceDateLabel": "1637",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "洞穴",
+        "note": "多次探察桂林岩洞，记录洞口、洞内形态以及水流。现代学科可将这些现象放入喀斯特地貌讨论。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《粤西游日记一》索引",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "liuzhou",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          109.41,
+          24.31
+        ]
+      },
+      "properties": {
+        "order": 25,
+        "placeName": "柳州",
+        "modernReference": "广西柳州市区",
+        "sourceDateLabel": "1637",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "地方社会",
+        "note": "游立鱼山、访柳侯庙，山水记录也涉及人物与地方记忆。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《粤西游日记二》索引",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nanning",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          108.32,
+          22.82
+        ]
+      },
+      "properties": {
+        "order": 26,
+        "placeName": "南宁",
+        "modernReference": "广西南宁市区",
+        "sourceDateLabel": "1637",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "地方社会",
+        "note": "在南宁停留并多次往返周边，示意图省略这些支线。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《粤西游日记二至四》索引",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nandan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.54,
+          24.98
+        ]
+      },
+      "properties": {
+        "order": 27,
+        "placeName": "南丹",
+        "modernReference": "广西南丹县城一带",
+        "sourceDateLabel": "1638",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "行路",
+        "note": "离开广西前的区域节点，日记还涉及矿产。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《粤西游日记四》索引",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huangguo",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.67,
+          25.99
+        ]
+      },
+      "properties": {
+        "order": 28,
+        "placeName": "白水河瀑布",
+        "modernReference": "贵州安顺黄果树瀑布",
+        "sourceDateLabel": "1638",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "山地水文",
+        "note": "记录水自崖上坠下的形态与声势，可与天台石梁飞瀑对读。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《黔游日记》索引",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "pan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.47,
+          25.71
+        ]
+      },
+      "properties": {
+        "order": 29,
+        "placeName": "亦资孔",
+        "modernReference": "贵州盘州一带（区域参照）",
+        "sourceDateLabel": "1638",
+        "phaseId": "southwest",
+        "evidenceType": "diary",
+        "theme": "驿路",
+        "note": "据入滇前一日记载标注，现代点仅辅助辨认盘州一带。",
+        "sourceId": "gate",
+        "sourceTitle": "宾川县融媒体中心｜胜境关、珠江源与鸡足山",
+        "sourceUrl": "https://news.qq.com/rain/a/20250613A077Q100",
+        "citation": "崇祯十一年五月初九",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gate",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          104.31,
+          25.67
+        ]
+      },
+      "properties": {
+        "order": 30,
+        "placeName": "胜境关",
+        "modernReference": "滇黔交界胜境关一带",
+        "sourceDateLabel": "1638",
+        "phaseId": "yunnan",
+        "evidenceType": "record",
+        "theme": "入滇",
+        "note": "崇祯十一年农历五月初十过关入滇；这一天是西南行与滇游两个叙事阶段的分界。",
+        "sourceId": "gate",
+        "sourceTitle": "宾川县融媒体中心｜胜境关、珠江源与鸡足山",
+        "sourceUrl": "https://news.qq.com/rain/a/20250613A077Q100",
+        "citation": "胜境关专题",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qujing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8,
+          25.5
+        ]
+      },
+      "properties": {
+        "order": 31,
+        "placeName": "曲靖",
+        "modernReference": "云南曲靖麒麟城区一带",
+        "sourceDateLabel": "1638",
+        "phaseId": "yunnan",
+        "evidenceType": "record",
+        "theme": "水系",
+        "note": "滇游首篇散佚，可用《盘江考》等追叙读南盘江水道。",
+        "sourceId": "gate",
+        "sourceTitle": "宾川县融媒体中心｜胜境关、珠江源与鸡足山",
+        "sourceUrl": "https://news.qq.com/rain/a/20250613A077Q100",
+        "citation": "曲靖与南盘江",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kunming",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.71,
+          25.04
+        ]
+      },
+      "properties": {
+        "order": 32,
+        "placeName": "云南府",
+        "modernReference": "云南昆明市区",
+        "sourceDateLabel": "1638",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "地方社会",
+        "note": "用现代昆明定位历史上的云南府；它是阅读滇中行程的区域支点。",
+        "sourceId": "gate",
+        "sourceTitle": "宾川县融媒体中心｜胜境关、珠江源与鸡足山",
+        "sourceUrl": "https://news.qq.com/rain/a/20250613A077Q100",
+        "citation": "曲靖至省城",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jizu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.38,
+          25.96
+        ]
+      },
+      "properties": {
+        "order": 33,
+        "placeName": "鸡足山",
+        "modernReference": "云南宾川鸡足山",
+        "sourceDateLabel": "崇祯十一年腊月、1639",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "山地与寺院",
+        "note": "两次到鸡足山，记录清泉、陡崖、寺院与碑刻，受托纂修山志。",
+        "sourceId": "jizu",
+        "sourceTitle": "江阴市徐霞客研究会｜《鸡足山，徐霞客万里遐征的最后身影》",
+        "sourceUrl": "https://www.cnxxk.com.cn/list_24/1527.html",
+        "citation": "两次考察与修志",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lijiang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.23,
+          26.88
+        ]
+      },
+      "properties": {
+        "order": 34,
+        "placeName": "丽江",
+        "modernReference": "云南丽江古城一带",
+        "sourceDateLabel": "1639",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "地方社会",
+        "note": "与木增交往，记当地物产、礼仪和山水。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《滇游日记六至七》索引",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "dali",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.17,
+          25.69
+        ]
+      },
+      "properties": {
+        "order": 35,
+        "placeName": "大理",
+        "modernReference": "云南大理古城一带",
+        "sourceDateLabel": "1639",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "山地水文",
+        "note": "苍山、洱海一带是向滇西展开考察的中间节点。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《滇游日记七至八》索引",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "baoshan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.17,
+          25.12
+        ]
+      },
+      "properties": {
+        "order": 36,
+        "placeName": "永昌",
+        "modernReference": "云南保山隆阳城区",
+        "sourceDateLabel": "1639",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "地貌与水利",
+        "note": "先从永昌西行赴腾越，后折回；记录洞穴、水利和地方物产。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《滇游日记九至十一》索引",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tengchong",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.5,
+          25.02
+        ]
+      },
+      "properties": {
+        "order": 37,
+        "placeName": "腾越",
+        "modernReference": "云南腾冲城区（区域参照）",
+        "sourceDateLabel": "1639",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "地热",
+        "note": "观察硫磺塘的蒸气、喷涌和泉水，区分热池、溪流与人力开凿的水池。",
+        "sourceId": "yunnan",
+        "sourceTitle": "《滇游日记十》｜己卯五月初七",
+        "sourceUrl": "https://zh.wikisource.org/zh-hans/徐霞客遊記/滇遊日記十",
+        "citation": "己卯五月初七",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fengqing",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.92,
+          24.59
+        ]
+      },
+      "properties": {
+        "order": 38,
+        "placeName": "顺宁",
+        "modernReference": "云南凤庆县城",
+        "sourceDateLabel": "1639",
+        "phaseId": "yunnan",
+        "evidenceType": "diary",
+        "theme": "江路",
+        "note": "永昌南行后到顺宁，再折向鸡足山；示意线省去中间绕行。",
+        "sourceId": "west",
+        "sourceTitle": "《徐霞客游记》西南各篇的行程索引",
+        "sourceUrl": "https://www.chizusekai.com/h-nd-694.html",
+        "citation": "《滇游日记十二》索引",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h-jizu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.38,
+          25.96
+        ]
+      },
+      "properties": {
+        "order": 39,
+        "placeName": "鸡足山",
+        "modernReference": "云南宾川鸡足山",
+        "sourceDateLabel": "1640",
+        "phaseId": "homeward",
+        "evidenceType": "record",
+        "theme": "东归",
+        "note": "病足后由木增派人护送东归；较长的中间路段不作复原。",
+        "sourceId": "jizu",
+        "sourceTitle": "江阴市徐霞客研究会｜《鸡足山，徐霞客万里遐征的最后身影》",
+        "sourceUrl": "https://www.cnxxk.com.cn/list_24/1527.html",
+        "citation": "鸡足山启程",
+        "showOverviewLabel": false
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "huanggang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.88,
+          30.45
+        ]
+      },
+      "properties": {
+        "order": 40,
+        "placeName": "黄冈",
+        "modernReference": "湖北黄冈黄州一带",
+        "sourceDateLabel": "1640",
+        "phaseId": "homeward",
+        "evidenceType": "record",
+        "theme": "东归",
+        "note": "陈函辉墓志载黄冈知县为其备舟。",
+        "sourceId": "home",
+        "sourceTitle": "江阴市徐霞客研究会｜《庚辰东归与霞客川游》",
+        "sourceUrl": "https://www.cnxxk.com.cn/list_24/2220.html",
+        "citation": "陈函辉墓志铭引文",
+        "showOverviewLabel": true
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "h-home",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.31,
+          31.76
+        ]
+      },
+      "properties": {
+        "order": 41,
+        "placeName": "江阴",
+        "modernReference": "江苏江阴霞客镇一带",
+        "sourceDateLabel": "1640 归 · 1641 卒",
+        "phaseId": "homeward",
+        "evidenceType": "record",
+        "theme": "归乡",
+        "note": "当年回到江阴，次年去世。游记由后人整理传世。",
+        "sourceId": "home",
+        "sourceTitle": "江阴市徐霞客研究会｜《庚辰东归与霞客川游》",
+        "sourceUrl": "https://www.cnxxk.com.cn/list_24/2220.html",
+        "citation": "吴国华《霞客生圹志》及钱谦益《徐霞客传》",
+        "showOverviewLabel": true
+      }
+    }
+  ]
+}

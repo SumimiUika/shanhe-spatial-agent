@@ -1,0 +1,26 @@
+[
+  {
+    "id": "book:ncl-1707549",
+    "title": "清钞本《徐霞客遊記》（国家图书馆藏）",
+    "dense_score": 0.9064980745315552,
+    "rerank_score": 1.6875
+  },
+  {
+    "id": "book:ssid-11199730",
+    "title": "《徐霞客遊記》钞刊本（书影首页）",
+    "dense_score": 0.763381838798523,
+    "rerank_score": 1.125
+  },
+  {
+    "id": "book:ssid-13321002",
+    "title": "清刊本《徐霞客遊記》上册（书影首页）",
+    "dense_score": 0.5881011486053467,
+    "rerank_score": 0.75
+  },
+  {
+    "id": "book:xiake-portrait",
+    "title": "徐霞客像",
+    "dense_score": 0.5750710368156433,
+    "rerank_score": 0.3125
+  }
+]

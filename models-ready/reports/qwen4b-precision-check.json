@@ -1,0 +1,18 @@
+{
+  "sample_count": 3,
+  "labeled_token_count": 120,
+  "bf16_reference_nll": 4.2499,
+  "settings": "unadapted bases, same teacher-forced inputs",
+  "qwen4b_int8": {
+    "top1_agreement_with_bf16_pct": 95.8,
+    "nll": 4.2016,
+    "nll_change_vs_bf16": -0.0483,
+    "mean_kl_from_bf16": 0.01491
+  },
+  "qwen4b": {
+    "top1_agreement_with_bf16_pct": 88.3,
+    "nll": 4.3028,
+    "nll_change_vs_bf16": 0.0529,
+    "mean_kl_from_bf16": 0.10104
+  }
+}

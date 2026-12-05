@@ -1,0 +1,1 @@
+{"kind": "dem", "source_asset_id": "guilin-dem", "bbox": [110.19, 25.2, 110.35, 25.34], "crs": "EPSG:4326", "width": 577, "height": 505, "valid_fraction": 1.0, "path": "raster-clips/clip-479139a8d457477c24ecd4ae.tif", "sha256": "9efcc775998ccbc136a02bc65116b762173420377e901895df4c0bb1aca5b911"}

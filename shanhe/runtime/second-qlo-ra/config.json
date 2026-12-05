@@ -1,0 +1,16 @@
+{
+  "variant": "qwen35",
+  "rank": 8,
+  "learning_rate": 0.0002,
+  "seed": 52,
+  "image_edge": 512,
+  "max_tokens": 1600,
+  "accumulate": 4,
+  "epochs": 1,
+  "gpu_budget_mib": 7552,
+  "data_sha256": "c6e2a5a97bee782358dc9523e737e48a4c2d84d50b1fd8bdaad0d396210caccd",
+  "model_path": "C:\\Users\\Administrator\\Documents\\ChatGPT\\图像推理agent\\models-ready\\training\\Qwen3.5-4B",
+  "rows": 40,
+  "image_rows": 19,
+  "initial_adapter_sha256": "1cf8b661b5f23d593ff1225b9fc466909fd1644273374668a2bddc5865ed09f6"
+}

@@ -1,0 +1,854 @@
+{
+  "guilin-map": {
+    "path": "guilin-map.png",
+    "sha256": "59efa83a738ea2bfee16b4093cf6f4ddf6861f45cc2cc66eadd4bbd5eb169e64",
+    "kind": "candidate_map",
+    "title": "桂林 · 游记点位候选",
+    "bbox": [
+      110.17,
+      25.17,
+      110.4,
+      25.38
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "jiulihu:1:桂林",
+        "label": "1 桂林",
+        "place": "桂林",
+        "pixel": [
+          575,
+          584
+        ],
+        "normalized_label_box": [
+          0.5258928571428572,
+          0.6311111111111111,
+          0.5848214285714286,
+          0.6644444444444444
+        ]
+      },
+      {
+        "id": "yuexi-1:516:武胜门",
+        "label": "2 武胜门",
+        "place": "武胜门",
+        "pixel": [
+          603,
+          462
+        ],
+        "normalized_label_box": [
+          0.5508928571428572,
+          0.4955555555555556,
+          0.6303571428571428,
+          0.5288888888888889
+        ]
+      }
+    ],
+    "point_ids": [
+      "jiulihu:1:桂林",
+      "chu:426:桂林",
+      "yuexi-1:131:桂林",
+      "yuexi-1:477:桂林",
+      "yuexi-1:509:按察司",
+      "yuexi-1:516:武胜门",
+      "yuexi-1:631:按察司",
+      "yuexi-1:1189:桂林",
+      "yuexi-1:1484:西清门",
+      "yuexi-2:211:桂林",
+      "yuexi-2:481:桂林"
+    ]
+  },
+  "huangshan-map": {
+    "path": "huangshan-map.png",
+    "sha256": "e8c4e39c6ef22e85c8712ca31e62761c7f14d5c1596d6b188b24b1485d521c77",
+    "kind": "candidate_map",
+    "title": "黄山 · 游记点位候选",
+    "bbox": [
+      117.87,
+      29.94,
+      118.54,
+      30.37
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "huangshan:16:汤口",
+        "label": "1 汤口",
+        "place": "汤口",
+        "pixel": [
+          536,
+          485
+        ],
+        "normalized_label_box": [
+          0.49107142857142855,
+          0.5211111111111111,
+          0.55,
+          0.5533333333333333
+        ]
+      },
+      {
+        "id": "huangshan:61:太平",
+        "label": "2 太平",
+        "place": "太平",
+        "pixel": [
+          622,
+          317
+        ],
+        "normalized_label_box": [
+          0.5678571428571428,
+          0.33444444444444443,
+          0.6267857142857143,
+          0.36777777777777776
+        ]
+      },
+      {
+        "id": "huangshan:109:太平县",
+        "label": "3 太平县",
+        "place": "太平县",
+        "pixel": [
+          419,
+          481
+        ],
+        "normalized_label_box": [
+          0.38660714285714287,
+          0.5166666666666667,
+          0.4660714285714286,
+          0.55
+        ]
+      }
+    ],
+    "point_ids": [
+      "huangshan:16:汤口",
+      "huangshan:61:太平",
+      "huangshan:109:太平县",
+      "huangshan:137:汤口",
+      "huangshan:137:芳村",
+      "huangshan:138:汤口",
+      "huangshan:138:芳村",
+      "huangshan-2:3:汤口",
+      "huangshan-2:85:太平县",
+      "taihua:33:莎萝坪",
+      "yuexi-2:224:太平",
+      "yuexi-3:170:太平",
+      "yuexi-3:228:太平",
+      "yuexi-3:236:太平",
+      "yuexi-3:237:太平",
+      "yuexi-3:268:太平",
+      "yuexi-3:763:太平",
+      "yuexi-3:1433:太平",
+      "yuexi-3:1475:太平",
+      "yuexi-4:27:太平"
+    ]
+  },
+  "tiantai-map": {
+    "path": "tiantai-map.png",
+    "sha256": "973f7e8e48ccdb8382e851f6070e2045628872cc15ff0073d7420031470b5d38",
+    "kind": "candidate_map",
+    "title": "天台 · 游记点位候选",
+    "bbox": [
+      120.8,
+      28.8,
+      121.53,
+      29.4
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "tiantai:0:宁海",
+        "label": "1 宁海",
+        "place": "宁海",
+        "pixel": [
+          914,
+          233
+        ],
+        "normalized_label_box": [
+          0.8285714285714286,
+          0.2411111111111111,
+          0.8875,
+          0.27444444444444444
+        ]
+      }
+    ],
+    "point_ids": [
+      "tiantai:0:宁海"
+    ]
+  },
+  "yandang-map": {
+    "path": "yandang-map.png",
+    "sha256": "975deb7b86e57f81427e00b2198274bbe2454aee911f3c968769c6b01f8cb223",
+    "kind": "candidate_map",
+    "title": "雁荡 · 游记点位候选",
+    "bbox": [
+      120.75,
+      28.0,
+      121.38,
+      28.79
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "yandang:0:黄岩",
+        "label": "1 黄岩",
+        "place": "黄岩",
+        "pixel": [
+          848,
+          221
+        ],
+        "normalized_label_box": [
+          0.7696428571428572,
+          0.22777777777777777,
+          0.8285714285714286,
+          0.2611111111111111
+        ]
+      },
+      {
+        "id": "yandang:100:乐清",
+        "label": "2 乐清",
+        "place": "乐清",
+        "pixel": [
+          471,
+          684
+        ],
+        "normalized_label_box": [
+          0.4330357142857143,
+          0.7422222222222222,
+          0.4919642857142857,
+          0.7755555555555556
+        ]
+      }
+    ],
+    "point_ids": [
+      "yandang:0:黄岩",
+      "yandang:100:乐清"
+    ]
+  },
+  "guilin-dem-preview": {
+    "path": "guilin-dem-preview.png",
+    "sha256": "c7969b311a406e43fbb4a71635c73277020f1380d8fed2481ec11a2332ba5b9d",
+    "width": 829,
+    "height": 757,
+    "kind": "elevation_preview",
+    "source_asset_id": "guilin-dem"
+  },
+  "guilin-hillshade": {
+    "path": "guilin-hillshade.png",
+    "sha256": "e5134ea3aa74e3b17f00498a828c6d0608e990f84f7dc85ee69ec58319f75856",
+    "width": 796,
+    "height": 800,
+    "analysis_crs": "EPSG:32649",
+    "kind": "hillshade",
+    "source_asset_id": "guilin-dem"
+  },
+  "guilin-dem": {
+    "path": "guilin-dem.tif",
+    "sha256": "81982d6b53d3c2468826bad47fba38734ec0d586651f536f768e0060c8c5805c",
+    "bbox": [
+      110.17,
+      25.17,
+      110.4,
+      25.38
+    ],
+    "crs": "EPSG:4326",
+    "pixel_size": [
+      0.0002777777777777778,
+      0.0002777777777777778
+    ],
+    "width": 829,
+    "height": 757,
+    "valid_fraction": 1.0,
+    "kind": "dem",
+    "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N25_00_E110_00_DEM/Copernicus_DSM_COG_10_N25_00_E110_00_DEM.tif",
+    "scene_id": "Copernicus_DSM_COG_10_N25_00_E110_00_DEM",
+    "nominal_resolution_m": 30,
+    "vertical_unit": "m",
+    "dataset": "Copernicus GLO-30 digital surface model",
+    "preview_id": "guilin-dem-preview",
+    "license": "https://registry.opendata.aws/copernicus-dem/#license",
+    "retrieved_at": "2026-12-04T09:03:05.749700+00:00"
+  },
+  "guilin-sentinel-preview": {
+    "path": "guilin-sentinel-preview.png",
+    "sha256": "83d49f50cf24686e02958527d8b70b3b0c2685f512ec0528851b5e62834f5b2a",
+    "width": 1120,
+    "height": 820,
+    "kind": "sentinel_rgb",
+    "source_asset_id": "guilin-sentinel"
+  },
+  "guilin-sentinel": {
+    "path": "guilin-sentinel.tif",
+    "sha256": "1998af4fe21dc98384150ffec84fae015a203334429c4a9e0265fdee58fe6bbc",
+    "bbox": [
+      110.17,
+      25.17,
+      110.4,
+      25.38
+    ],
+    "crs": "EPSG:32649",
+    "pixel_size": [
+      20.0,
+      19.988276670574443
+    ],
+    "width": 1165,
+    "height": 853,
+    "valid_fraction": 1.0,
+    "kind": "optical_raster",
+    "stac_item": "guilin-sentinel-item.json",
+    "scene_id": "S2B_49RDJ_20251227_0_L2A",
+    "source": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/49/R/DJ/2025/12/S2B_49RDJ_20251227_0_L2A/TCI.tif",
+    "date": "2025-12-27T03:20:54.799000Z",
+    "cloud_cover": 0.000525,
+    "nominal_resolution_m": 20,
+    "preview_id": "guilin-sentinel-preview",
+    "license": "https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice",
+    "retrieved_at": "2026-12-04T09:03:05.749700+00:00"
+  },
+  "lushan-map": {
+    "path": "lushan-map.png",
+    "sha256": "b921e4d6931f6f971e9e06da4f6d03fc230c5aa6a44572a65883bce2804e3f74",
+    "kind": "candidate_map",
+    "title": "庐山 · 游记点位候选",
+    "bbox": [
+      115.78,
+      29.49,
+      116.32,
+      29.9
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "lushan:0:九江",
+        "label": "1 九江",
+        "place": "九江",
+        "pixel": [
+          449,
+          386
+        ],
+        "normalized_label_box": [
+          0.4133928571428571,
+          0.4111111111111111,
+          0.47232142857142856,
+          0.4444444444444444
+        ]
+      },
+      {
+        "id": "lushan:74:湖口",
+        "label": "2 湖口",
+        "place": "湖口",
+        "pixel": [
+          834,
+          352
+        ],
+        "normalized_label_box": [
+          0.7571428571428571,
+          0.37333333333333335,
+          0.8160714285714286,
+          0.4066666666666667
+        ]
+      }
+    ],
+    "point_ids": [
+      "lushan:0:九江",
+      "lushan:5:九江",
+      "lushan:74:湖口"
+    ]
+  },
+  "songshan-map": {
+    "path": "songshan-map.png",
+    "sha256": "cbdefa9ebf47da2c977e34e1944d3c65a24ed8dbc386fed0b37a76a3165f85a8",
+    "kind": "candidate_map",
+    "title": "嵩山 · 游记点位候选",
+    "bbox": [
+      112.15,
+      34.28,
+      113.78,
+      34.82
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "songshan:5:河南",
+        "label": "1 河南",
+        "place": "河南",
+        "pixel": [
+          962,
+          210
+        ],
+        "normalized_label_box": [
+          0.7875,
+          0.21555555555555556,
+          0.8464285714285714,
+          0.25
+        ]
+      },
+      {
+        "id": "songshan:14:密县",
+        "label": "2 密县",
+        "place": "密县",
+        "pixel": [
+          676,
+          572
+        ],
+        "normalized_label_box": [
+          0.6160714285714286,
+          0.6177777777777778,
+          0.675,
+          0.6511111111111111
+        ]
+      },
+      {
+        "id": "songshan:172:大屯",
+        "label": "4 大屯",
+        "place": "大屯",
+        "pixel": [
+          648,
+          616
+        ],
+        "normalized_label_box": [
+          0.5910714285714286,
+          0.6666666666666666,
+          0.65,
+          0.7
+        ]
+      },
+      {
+        "id": "songshan:173:伊阙",
+        "label": "5 伊阙",
+        "place": "伊阙",
+        "pixel": [
+          240,
+          423
+        ],
+        "normalized_label_box": [
+          0.22678571428571428,
+          0.45222222222222225,
+          0.2857142857142857,
+          0.4855555555555556
+        ]
+      }
+    ],
+    "point_ids": [
+      "songshan:5:河南",
+      "songshan:14:密县",
+      "songshan:24:登封",
+      "songshan:172:大屯",
+      "songshan:173:伊阙"
+    ]
+  },
+  "taihua-map": {
+    "path": "taihua-map.png",
+    "sha256": "0c35b6214b55ba5a60b6000a30526eebc20cad65fa980452847ff80cb07b40fc",
+    "kind": "candidate_map",
+    "title": "太华 · 游记点位候选",
+    "bbox": [
+      109.75,
+      33.55,
+      110.9,
+      34.76
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "taihua:0:潼关",
+        "label": "1 潼关",
+        "place": "潼关",
+        "pixel": [
+          485,
+          200
+        ],
+        "normalized_label_box": [
+          0.4455357142857143,
+          0.20444444444444446,
+          0.5044642857142857,
+          0.23777777777777778
+        ]
+      },
+      {
+        "id": "taihua:3:武关",
+        "label": "2 武关",
+        "place": "武关",
+        "pixel": [
+          979,
+          775
+        ],
+        "normalized_label_box": [
+          0.8026785714285715,
+          0.8433333333333334,
+          0.8616071428571429,
+          0.8766666666666667
+        ]
+      },
+      {
+        "id": "taihua:13:青柯坪",
+        "label": "3 青柯坪",
+        "place": "青柯坪",
+        "pixel": [
+          393,
+          438
+        ],
+        "normalized_label_box": [
+          0.36339285714285713,
+          0.4688888888888889,
+          0.44285714285714284,
+          0.5022222222222222
+        ]
+      },
+      {
+        "id": "taihua:37:华阴",
+        "label": "4 华阴",
+        "place": "华阴",
+        "pixel": [
+          393,
+          237
+        ],
+        "normalized_label_box": [
+          0.36339285714285713,
+          0.24555555555555555,
+          0.42232142857142857,
+          0.2788888888888889
+        ]
+      },
+      {
+        "id": "taihua:49:洛南",
+        "label": "6 洛南",
+        "place": "洛南",
+        "pixel": [
+          589,
+          458
+        ],
+        "normalized_label_box": [
+          0.5383928571428571,
+          0.4911111111111111,
+          0.5973214285714286,
+          0.5244444444444445
+        ]
+      },
+      {
+        "id": "taihua:69:商州",
+        "label": "7 商州",
+        "place": "商州",
+        "pixel": [
+          302,
+          610
+        ],
+        "normalized_label_box": [
+          0.28214285714285714,
+          0.66,
+          0.3410714285714286,
+          0.6933333333333334
+        ]
+      }
+    ],
+    "point_ids": [
+      "taihua:0:潼关",
+      "taihua:3:武关",
+      "taihua:13:青柯坪",
+      "taihua:34:青柯坪",
+      "taihua:37:华阴",
+      "taihua:37:泓峪",
+      "taihua:49:洛南",
+      "taihua:49:华阴",
+      "taihua:54:洛南",
+      "taihua:69:商州",
+      "taihua:69:洛南",
+      "taihua:76:武关",
+      "taihua:76:商州",
+      "taihua:78:武关",
+      "taihua:78:商州",
+      "taihua:78:胡村",
+      "taihua:85:武关",
+      "taihua:86:商州",
+      "taihua:94:胡村"
+    ]
+  },
+  "liuzhou-map": {
+    "path": "liuzhou-map.png",
+    "sha256": "de74c973fd2405450f9bb9a4a0e779c23c6d6c7d2c335904bb554e1f479845db",
+    "kind": "candidate_map",
+    "title": "柳州 · 游记点位候选",
+    "bbox": [
+      109.22,
+      24.16,
+      109.66,
+      24.62
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "yuexi-4:1055:怀远镇",
+        "label": "1 怀远镇",
+        "place": "怀远镇",
+        "pixel": [
+          569,
+          380
+        ],
+        "normalized_label_box": [
+          0.5205357142857143,
+          0.40444444444444444,
+          0.6,
+          0.43777777777777777
+        ]
+      }
+    ],
+    "point_ids": [
+      "yuexi-4:1055:怀远镇",
+      "yuexi-4:1316:怀远镇",
+      "yuexi-4:1318:怀远镇",
+      "yuexi-4:1486:怀远镇"
+    ]
+  },
+  "kunming-map": {
+    "path": "kunming-map.png",
+    "sha256": "94a2b6eb3f2dd1bcaa1c505894732cb77a1156d1124becd124aef463bff95b77",
+    "kind": "candidate_map",
+    "title": "昆明 · 游记点位候选",
+    "bbox": [
+      102.48,
+      24.79,
+      102.99,
+      25.31
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "dian-3:755:富民",
+        "label": "1 富民",
+        "place": "富民",
+        "pixel": [
+          220,
+          205
+        ],
+        "normalized_label_box": [
+          0.20892857142857144,
+          0.21,
+          0.26785714285714285,
+          0.24333333333333335
+        ]
+      },
+      {
+        "id": "dian-3:755:昆明",
+        "label": "2 昆明",
+        "place": "昆明",
+        "pixel": [
+          551,
+          468
+        ],
+        "normalized_label_box": [
+          0.5044642857142857,
+          0.5022222222222222,
+          0.5633928571428571,
+          0.5355555555555556
+        ]
+      },
+      {
+        "id": "dian-3:855:富民县",
+        "label": "3 富民县",
+        "place": "富民县",
+        "pixel": [
+          344,
+          245
+        ],
+        "normalized_label_box": [
+          0.3196428571428571,
+          0.2544444444444444,
+          0.3991071428571429,
+          0.2877777777777778
+        ]
+      },
+      {
+        "id": "dian-4:34:晋宁州",
+        "label": "4 晋宁州",
+        "place": "晋宁州",
+        "pixel": [
+          698,
+          779
+        ],
+        "normalized_label_box": [
+          0.6357142857142857,
+          0.8466666666666667,
+          0.7151785714285714,
+          0.88
+        ]
+      },
+      {
+        "id": "dian-4:128:呈贡",
+        "label": "5 呈贡",
+        "place": "呈贡",
+        "pixel": [
+          756,
+          669
+        ],
+        "normalized_label_box": [
+          0.6875,
+          0.7255555555555555,
+          0.7464285714285714,
+          0.7588888888888888
+        ]
+      },
+      {
+        "id": "dian-4:148:高峣",
+        "label": "6 高峣",
+        "place": "高峣",
+        "pixel": [
+          380,
+          672
+        ],
+        "normalized_label_box": [
+          0.3517857142857143,
+          0.7288888888888889,
+          0.4107142857142857,
+          0.7622222222222222
+        ]
+      },
+      {
+        "id": "dian-4:798:沙朗",
+        "label": "8 沙朗",
+        "place": "沙朗",
+        "pixel": [
+          933,
+          201
+        ],
+        "normalized_label_box": [
+          0.8455357142857143,
+          0.20555555555555555,
+          0.9044642857142857,
+          0.2388888888888889
+        ]
+      }
+    ],
+    "point_ids": [
+      "dian-3:755:富民",
+      "dian-3:755:昆明",
+      "dian-3:855:富民县",
+      "dian-3:856:昆明",
+      "dian-3:879:昆明",
+      "dian-4:34:晋宁州",
+      "dian-4:128:呈贡",
+      "dian-4:129:呈贡",
+      "dian-4:148:高峣",
+      "dian-4:189:晋宁州",
+      "dian-4:200:富民",
+      "dian-4:421:富民",
+      "dian-4:499:昆明",
+      "dian-4:503:高峣",
+      "dian-4:583:会城",
+      "dian-4:665:富民",
+      "dian-4:790:富民",
+      "dian-4:798:沙朗",
+      "dian-4:815:富民",
+      "dian-4:822:沙朗",
+      "dian-4:823:昆明",
+      "dian-4:830:富民",
+      "dian-4:832:沙朗",
+      "dian-4:861:富民",
+      "dian-4:864:沙朗",
+      "dian-4:906:富民",
+      "dian-4:906:昆明",
+      "dian-4:923:富民县",
+      "dian-4:966:富民县"
+    ]
+  },
+  "jiangshan-map": {
+    "path": "jiangshan-map.png",
+    "sha256": "c0116a756542f2280743dd6da63fe033c2bf3640ba4ed99be932241e6aa177f1",
+    "kind": "candidate_map",
+    "title": "江山 · 游记点位候选",
+    "bbox": [
+      118.34,
+      28.45,
+      118.91,
+      28.99
+    ],
+    "crs": "EPSG:4326",
+    "source": "xuxiake-data/museum-xuxiake-candidates.geojson",
+    "labels": [
+      {
+        "id": "jiulihu:5:江山",
+        "label": "1 江山",
+        "place": "江山",
+        "pixel": [
+          491,
+          770
+        ],
+        "normalized_label_box": [
+          0.45089285714285715,
+          0.8377777777777777,
+          0.5098214285714285,
+          0.8711111111111111
+        ]
+      },
+      {
+        "id": "zhe:403:常山",
+        "label": "2 常山",
+        "place": "常山",
+        "pixel": [
+          417,
+          214
+        ],
+        "normalized_label_box": [
+          0.3848214285714286,
+          0.22,
+          0.44375,
+          0.25333333333333335
+        ]
+      }
+    ],
+    "point_ids": [
+      "jiulihu:5:江山",
+      "min:2:江山",
+      "min-2:5:江山",
+      "zhe:403:常山"
+    ]
+  },
+  "dali-dem-preview": {
+    "path": "dali-dem-preview.png",
+    "sha256": "fb1fe7d5e8014721ab559d268a73b436d17725fb91962e918ee47653be8986e4",
+    "width": 901,
+    "height": 829,
+    "kind": "elevation_preview",
+    "source_asset_id": "dali-dem"
+  },
+  "dali-hillshade": {
+    "path": "dali-hillshade.png",
+    "sha256": "4e3b8e4b69f22a5c18c8fe0fa0b3f606ea630fc0c395b625763340bcce43ed8e",
+    "width": 867,
+    "height": 880,
+    "analysis_crs": "EPSG:32647",
+    "kind": "hillshade",
+    "source_asset_id": "dali-dem"
+  },
+  "dali-dem": {
+    "path": "dali-dem.tif",
+    "sha256": "33718b67732ce2d147ff3a9bfcd16f552e1b6a6fcdd4e4df0d58c2d2c8afb5a2",
+    "bbox": [
+      100.05,
+      25.61,
+      100.3,
+      25.84
+    ],
+    "crs": "EPSG:4326",
+    "pixel_size": [
+      0.0002777777777777778,
+      0.0002777777777777778
+    ],
+    "width": 901,
+    "height": 829,
+    "valid_fraction": 1.0,
+    "kind": "dem",
+    "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N25_00_E100_00_DEM/Copernicus_DSM_COG_10_N25_00_E100_00_DEM.tif",
+    "scene_id": "Copernicus_DSM_COG_10_N25_00_E100_00_DEM",
+    "nominal_resolution_m": 30,
+    "vertical_unit": "m",
+    "dataset": "Copernicus GLO-30 digital surface model",
+    "preview_id": "dali-dem-preview",
+    "license": "https://registry.opendata.aws/copernicus-dem/#license",
+    "retrieved_at": "2026-12-04T09:09:14.991558+00:00"
+  }
+}

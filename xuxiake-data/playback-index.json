@@ -1,0 +1,5465 @@
+{
+  "schemaVersion": 1,
+  "pointSource": "museum-xuxiake-candidates.geojson",
+  "phases": [
+    {
+      "id": "mingshan",
+      "name": "名山游记",
+      "pointCount": 105,
+      "completeDateCount": 41,
+      "pointCountByDatePrecision": {
+        "day": 76,
+        "partial": 23,
+        "undated": 6
+      },
+      "frames": [
+        {
+          "dateLabel": "癸丑(1613) 三月晦",
+          "datePrecision": "day",
+          "year": 1613,
+          "pointIds": [
+            "tiantai:0:宁海"
+          ]
+        },
+        {
+          "dateLabel": "癸丑(1613) 四月初四日",
+          "datePrecision": "day",
+          "year": 1613,
+          "pointIds": [
+            "tiantai:59:桃源"
+          ]
+        },
+        {
+          "dateLabel": "癸丑(1613) 四月初五日",
+          "datePrecision": "day",
+          "year": 1613,
+          "pointIds": [
+            "tiantai:64:东阳"
+          ]
+        },
+        {
+          "dateLabel": "癸丑(1613) 四月初六日",
+          "datePrecision": "day",
+          "year": 1613,
+          "pointIds": [
+            "tiantai:87:桃源"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "yandang:0:黄岩"
+          ]
+        },
+        {
+          "dateLabel": "癸丑(1613) 十五日",
+          "datePrecision": "partial",
+          "year": 1613,
+          "pointIds": [
+            "yandang:100:乐清"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 初三日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:16:汤口"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 初六日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:61:太平"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 初七日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:109:太平县"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 十一日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:137:汤口"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 十一日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:137:芳村"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 十一日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:138:汤口"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 十一日",
+          "datePrecision": "partial",
+          "year": 1616,
+          "pointIds": [
+            "huangshan:138:芳村"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 二月二十一日",
+          "datePrecision": "day",
+          "year": 1616,
+          "pointIds": [
+            "wuyi:0:崇安"
+          ]
+        },
+        {
+          "dateLabel": "丙辰(1616) 二月二十三日",
+          "datePrecision": "day",
+          "year": 1616,
+          "pointIds": [
+            "wuyi:125:赤石街",
+            "wuyi:155:崇安"
+          ]
+        },
+        {
+          "dateLabel": "戊午(1618) 八月十八日",
+          "datePrecision": "day",
+          "year": 1618,
+          "pointIds": [
+            "lushan:0:九江",
+            "lushan:5:建昌",
+            "lushan:5:九江"
+          ]
+        },
+        {
+          "dateLabel": "戊午(1618) 八月二十一日",
+          "datePrecision": "day",
+          "year": 1618,
+          "pointIds": [
+            "lushan:74:建昌",
+            "lushan:74:湖口"
+          ]
+        },
+        {
+          "dateLabel": "戊午(1618) 九月初四日",
+          "datePrecision": "day",
+          "year": 1618,
+          "pointIds": [
+            "huangshan-2:3:汤口"
+          ]
+        },
+        {
+          "dateLabel": "戊午(1618) 九月初六日",
+          "datePrecision": "day",
+          "year": 1618,
+          "pointIds": [
+            "huangshan-2:85:太平县"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "jiulihu:1:桂林"
+          ]
+        },
+        {
+          "dateLabel": "庚申(1620) 五月二十三日",
+          "datePrecision": "day",
+          "year": 1620,
+          "pointIds": [
+            "jiulihu:5:江山"
+          ]
+        },
+        {
+          "dateLabel": "庚申(1620) 六月初九日",
+          "datePrecision": "day",
+          "year": 1620,
+          "pointIds": [
+            "jiulihu:45:莆田"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十九日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "songshan:5:河南"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十九日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "songshan:14:密县"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十九日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "songshan:24:登封"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 二十四日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "songshan:172:大屯"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 二十五日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "songshan:173:伊阙"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 二月晦",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:0:潼关",
+            "taihua:3:武关"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初一日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:13:青柯坪"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初二日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:33:莎萝坪",
+            "taihua:34:青柯坪"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初三日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:37:华阴",
+            "taihua:37:泓峪"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初四日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:49:洛南",
+            "taihua:49:华阴"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初五日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:54:洛南"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初六日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:69:商州",
+            "taihua:69:洛南"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初七日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:76:武关",
+            "taihua:76:商州",
+            "taihua:78:武关",
+            "taihua:78:商州",
+            "taihua:78:胡村"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初九日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:85:武关",
+            "taihua:86:商州"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 三月初十日",
+          "datePrecision": "day",
+          "year": 1623,
+          "pointIds": [
+            "taihua:93:淅川",
+            "taihua:94:胡村",
+            "taihua:96:均州"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十一日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:1:郧县"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十一日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:2:淅川"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十一日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:4:郧县"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十一日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:8:均州"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十三日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:22:草店"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十五日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:105:潼关"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十五日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:105:泓峪"
+          ]
+        },
+        {
+          "dateLabel": "癸亥(1623) 十五日",
+          "datePrecision": "partial",
+          "year": 1623,
+          "pointIds": [
+            "taihe:109:草店"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月十一日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:2:江山"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月十二日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:8:永丰"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月十三日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:13:浦城",
+            "min:14:永安",
+            "min:14:延平"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月十八日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:34:永安",
+            "min:34:沙县",
+            "min:36:延平",
+            "min:36:将乐",
+            "min:36:沙县",
+            "min:37:南平",
+            "min:37:顺昌"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月十九日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:43:将乐"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月二十四日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:87:永安"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月二十五日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:89:顺昌"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 三月二十七日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:105:永安",
+            "min:105:延平",
+            "min:105:漳州",
+            "min:107:延平"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 四月初一日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:120:漳平",
+            "min:128:海澄",
+            "min:129:延平"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 四月初三日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:142:海澄"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 四月初四日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:144:南靖"
+          ]
+        },
+        {
+          "dateLabel": "戊辰(1628) 四月初五日",
+          "datePrecision": "day",
+          "year": 1628,
+          "pointIds": [
+            "min:147:南平",
+            "min:147:海澄"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "min-2:0:漳州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "min-2:2:武林"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "min-2:4:龙游"
+          ]
+        },
+        {
+          "dateLabel": "庚午(1630) 三十日",
+          "datePrecision": "partial",
+          "year": 1630,
+          "pointIds": [
+            "min-2:5:江山"
+          ]
+        },
+        {
+          "dateLabel": "庚午(1630) 八月初二日",
+          "datePrecision": "day",
+          "year": 1630,
+          "pointIds": [
+            "min-2:17:二十八都",
+            "min-2:38:浦城"
+          ]
+        },
+        {
+          "dateLabel": "庚午(1630) 八月初十日",
+          "datePrecision": "day",
+          "year": 1630,
+          "pointIds": [
+            "min-2:90:沙县",
+            "min-2:90:南平",
+            "min-2:91:永安",
+            "min-2:91:浦城"
+          ]
+        },
+        {
+          "dateLabel": "庚午(1630) 八月十二日",
+          "datePrecision": "day",
+          "year": 1630,
+          "pointIds": [
+            "min-2:96:沙县"
+          ]
+        },
+        {
+          "dateLabel": "庚午(1630) 八月十三日",
+          "datePrecision": "day",
+          "year": 1630,
+          "pointIds": [
+            "min-2:109:永安"
+          ]
+        },
+        {
+          "dateLabel": "庚午(1630) 八月十八日",
+          "datePrecision": "day",
+          "year": 1630,
+          "pointIds": [
+            "min-2:186:漳州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "tiantai-2:59:桃源"
+          ]
+        },
+        {
+          "dateLabel": "壬申(1632) 三月十八日",
+          "datePrecision": "day",
+          "year": 1632,
+          "pointIds": [
+            "tiantai-2:115:宁海"
+          ]
+        },
+        {
+          "dateLabel": "壬申(1632) 四月二十八日",
+          "datePrecision": "day",
+          "year": 1632,
+          "pointIds": [
+            "yandang-2:1:黄岩",
+            "yandang-2:3:乐清"
+          ]
+        },
+        {
+          "dateLabel": "癸酉(1633) 初十日",
+          "datePrecision": "partial",
+          "year": 1633,
+          "pointIds": [
+            "hengshan:25:浑源州"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhe",
+      "name": "浙游日记",
+      "pointCount": 37,
+      "completeDateCount": 14,
+      "pointCountByDatePrecision": {
+        "day": 37,
+        "partial": 0,
+        "undated": 0
+      },
+      "frames": [
+        {
+          "dateLabel": "丙子(1636) 九月二十一日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:12:半塘"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 九月二十六日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:49:西塘",
+            "zhe:54:乌镇"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 九月二十八日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:65:杭城"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初二日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:100:余杭"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初三日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:104:临安",
+            "zhe:104:余杭",
+            "zhe:108:临安",
+            "zhe:108:於潜",
+            "zhe:110:临安",
+            "zhe:113:於潜",
+            "zhe:118:分水",
+            "zhe:120:余杭"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初四日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:124:於潜"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初五日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:177:桐庐",
+            "zhe:180:分水"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初七日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:199:兰溪"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初八日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:201:金华",
+            "zhe:202:郡城",
+            "zhe:202:兰溪",
+            "zhe:202:义乌",
+            "zhe:202:浦江",
+            "zhe:203:兰溪",
+            "zhe:203:永康",
+            "zhe:209:郡城"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:215:兰溪",
+            "zhe:242:郡城",
+            "zhe:252:兰溪",
+            "zhe:252:金华",
+            "zhe:252:义乌",
+            "zhe:252:浦江"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月初十日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:271:金华"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月十一日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:365:兰溪",
+            "zhe:365:金华",
+            "zhe:369:兰溪"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月十三日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:381:龙游"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月十六日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "zhe:403:常山"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jiangyou",
+      "name": "江右游日记",
+      "pointCount": 107,
+      "completeDateCount": 42,
+      "pointCountByDatePrecision": {
+        "day": 107,
+        "partial": 0,
+        "undated": 0
+      },
+      "frames": [
+        {
+          "dateLabel": "丙子(1636) 十月十七日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:24:广信"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月十八日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:26:河口",
+            "jiangyou:28:广信",
+            "jiangyou:36:河口"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月十九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:38:贵溪",
+            "jiangyou:48:兴安",
+            "jiangyou:55:弋阳",
+            "jiangyou:57:贵溪",
+            "jiangyou:58:弋阳"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十二日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:159:贵溪",
+            "jiangyou:160:弋阳"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十三日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:161:贵溪",
+            "jiangyou:194:弋阳"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十四日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:235:上清"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十五日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:245:桃源"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十六日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:287:贵溪"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十七日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:298:抚州"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十月二十九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:325:建昌"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月初九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:443:邵武"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十一日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:462:南丰",
+            "jiangyou:463:永丰",
+            "jiangyou:484:南丰",
+            "jiangyou:489:三江口"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十二日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:513:宜黄",
+            "jiangyou:514:进贤",
+            "jiangyou:520:建昌"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十三日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:524:宜黄",
+            "jiangyou:538:南丰",
+            "jiangyou:541:宜黄",
+            "jiangyou:541:七里坑"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十四日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:550:宜黄",
+            "jiangyou:551:南城"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十七日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:581:宜黄"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十八日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:594:南城",
+            "jiangyou:594:临川",
+            "jiangyou:596:南城",
+            "jiangyou:596:临川",
+            "jiangyou:597:宜黄"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月十九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:617:车上"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:627:抚州"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十一日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:646:贵溪"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十二日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:680:乐安",
+            "jiangyou:680:流坑",
+            "jiangyou:684:宜黄"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十三日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:698:崇仁"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十四日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:723:乐安",
+            "jiangyou:723:进贤",
+            "jiangyou:724:永丰",
+            "jiangyou:724:崇仁",
+            "jiangyou:724:吉水",
+            "jiangyou:725:乐安",
+            "jiangyou:725:永丰",
+            "jiangyou:725:崇仁",
+            "jiangyou:737:宜黄",
+            "jiangyou:737:乐安",
+            "jiangyou:737:崇仁",
+            "jiangyou:738:宜黄",
+            "jiangyou:738:建昌",
+            "jiangyou:741:乐安"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十五日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:760:流坑",
+            "jiangyou:762:永丰",
+            "jiangyou:762:宁都",
+            "jiangyou:763:流坑",
+            "jiangyou:763:茶园"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十六日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:770:乐安",
+            "jiangyou:772:永丰",
+            "jiangyou:772:宁都",
+            "jiangyou:774:乐安",
+            "jiangyou:777:茶园"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月二十八日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:781:永丰"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十一月三十日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:789:吉水"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月初一日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:807:吉郡",
+            "jiangyou:810:吉水"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月初二日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:827:白鹭洲"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月十二日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:862:水北"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月十九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:887:白鹭",
+            "jiangyou:906:白鹭洲"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月二十日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:912:白鹭"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月二十一日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:915:永新",
+            "jiangyou:915:安福",
+            "jiangyou:918:白鹭",
+            "jiangyou:919:白鹭洲"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月二十七日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:942:庐陵",
+            "jiangyou:942:泰和",
+            "jiangyou:944:庐陵",
+            "jiangyou:947:永新",
+            "jiangyou:948:茶陵"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月二十八日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:960:永新",
+            "jiangyou:960:庐陵"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月二十九日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:967:永新",
+            "jiangyou:1002:泰和",
+            "jiangyou:1003:茶陵州",
+            "jiangyou:1005:永新",
+            "jiangyou:1005:麻田"
+          ]
+        },
+        {
+          "dateLabel": "丙子(1636) 十二月三十日",
+          "datePrecision": "day",
+          "year": 1636,
+          "pointIds": [
+            "jiangyou:1007:永新"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月初一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "jiangyou:1048:安福"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月初五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "jiangyou:1153:永新",
+            "jiangyou:1153:安福"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月初七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "jiangyou:1187:白沙"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月初八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "jiangyou:1200:永新",
+            "jiangyou:1204:西塘"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月初十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "jiangyou:1227:永新",
+            "jiangyou:1227:桥头",
+            "jiangyou:1228:茶陵",
+            "jiangyou:1232:永新",
+            "jiangyou:1235:茶陵",
+            "jiangyou:1246:高陇"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chu",
+      "name": "楚游日记",
+      "pointCount": 144,
+      "completeDateCount": 52,
+      "pointCountByDatePrecision": {
+        "day": 144,
+        "partial": 0,
+        "undated": 0
+      },
+      "frames": [
+        {
+          "dateLabel": "丁丑(1637) 正月十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1:茶陵",
+            "chu:1:衡州",
+            "chu:1:攸县",
+            "chu:4:高陇",
+            "chu:6:茶陵"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:33:欧江"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:66:茶陵",
+            "chu:66:欧江",
+            "chu:67:茶陵",
+            "chu:67:欧江",
+            "chu:70:攸县",
+            "chu:88:茶陵州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:145:茶陵"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:271:攸县",
+            "chu:276:茶陵",
+            "chu:276:安福"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:280:攸县",
+            "chu:289:衡山县",
+            "chu:295:湘潭",
+            "chu:299:攸县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月二十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:312:衡山县",
+            "chu:326:湘潭"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月二十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:394:衡阳",
+            "chu:412:衡州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 正月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:422:古太坪",
+            "chu:426:桂林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月初一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:439:衡城",
+            "chu:443:北门",
+            "chu:448:衡城",
+            "chu:449:白鹭",
+            "chu:464:衡阳",
+            "chu:467:耒阳",
+            "chu:467:郴州",
+            "chu:467:永兴",
+            "chu:470:宜章",
+            "chu:470:郴州",
+            "chu:474:常宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月初五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:487:永州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月初七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:494:桃花源",
+            "chu:495:桃花冲",
+            "chu:495:桃花源",
+            "chu:498:桃花冲"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月初八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:524:衡州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:546:衡郡"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:600:衡州",
+            "chu:610:丽江"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:654:桃花冲",
+            "chu:655:祁阳",
+            "chu:655:东安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月二十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:684:桃花冲"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 二月二十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:705:衡城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月初一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:713:桃花冲",
+            "chu:717:道州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月初七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:744:衡阳",
+            "chu:745:祁阳",
+            "chu:745:常宁",
+            "chu:746:祁阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:807:道州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:876:永州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:882:双牌",
+            "chu:883:永州",
+            "chu:883:双牌",
+            "chu:884:永州",
+            "chu:885:双牌",
+            "chu:925:零陵",
+            "chu:927:道州",
+            "chu:928:零陵",
+            "chu:930:永州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月十六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:934:道州",
+            "chu:934:零陵"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月十七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:946:道州",
+            "chu:948:三江口",
+            "chu:950:道州",
+            "chu:954:江华",
+            "chu:954:永明",
+            "chu:959:道州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1013:永明"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1018:江华",
+            "chu:1019:道州",
+            "chu:1019:江华",
+            "chu:1020:道州",
+            "chu:1020:江华",
+            "chu:1020:营上",
+            "chu:1032:江华",
+            "chu:1039:贺县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月二十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1058:界牌"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月二十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1072:永州",
+            "chu:1079:道州",
+            "chu:1079:宁远",
+            "chu:1087:车头",
+            "chu:1094:宁远"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月二十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1128:车头",
+            "chu:1129:宁远"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月二十六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1215:道州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 三月三十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1313:江华",
+            "chu:1314:广西",
+            "chu:1317:蓝山县",
+            "chu:1318:江华",
+            "chu:1320:广西",
+            "chu:1320:贺县",
+            "chu:1321:宁远",
+            "chu:1322:永州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1353:宁远",
+            "chu:1357:永州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1378:蓝山县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1403:苍梧",
+            "chu:1407:临武"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1437:北门"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1456:临武"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1462:宜章",
+            "chu:1462:桂阳",
+            "chu:1469:临武",
+            "chu:1469:桂阳",
+            "chu:1476:水下",
+            "chu:1479:临武",
+            "chu:1479:宜章",
+            "chu:1482:锁石"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1559:宜章"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月初十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1621:郴州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1678:郴口"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1690:茶陵"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1714:耒阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1728:衡州",
+            "chu:1729:耒阳",
+            "chu:1729:衡阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1746:永州",
+            "chu:1746:柳州",
+            "chu:1747:永州",
+            "chu:1755:道州",
+            "chu:1755:九江",
+            "chu:1757:永州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月二十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1828:归阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月二十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1855:祁阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月二十七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1888:衡州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月二十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1900:祁阳",
+            "chu:1900:衡郡"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 四月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1908:零陵",
+            "chu:1909:祁阳",
+            "chu:1909:东安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 闰四月初二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1928:祁阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 闰四月初四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "chu:1950:东安",
+            "chu:1952:零陵",
+            "chu:1954:东安",
+            "chu:1955:石期"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yuexi",
+      "name": "粤西游日记",
+      "pointCount": 432,
+      "completeDateCount": 102,
+      "pointCountByDatePrecision": {
+        "day": 432,
+        "partial": 0,
+        "undated": 0
+      },
+      "frames": [
+        {
+          "dateLabel": "丁丑(1637) 闰四月初十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:24:全州",
+            "yuexi-1:25:兴安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 闰四月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:127:全州",
+            "yuexi-1:127:界首"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 闰四月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:131:桂林",
+            "yuexi-1:132:兴安",
+            "yuexi-1:133:全州",
+            "yuexi-1:136:兴安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月初二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:477:衡州",
+            "yuexi-1:477:桂林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月初四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:487:永州",
+            "yuexi-1:509:按察司",
+            "yuexi-1:516:武胜门"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月初八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:631:按察司",
+            "yuexi-1:653:北门"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1083:阳朔"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月二十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1119:恭城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月二十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1128:阳朔县",
+            "yuexi-1:1130:平乐"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月二十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1182:恭城",
+            "yuexi-1:1182:平乐",
+            "yuexi-1:1189:桂林",
+            "yuexi-1:1190:平乐"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月二十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1192:白沙",
+            "yuexi-1:1280:北门",
+            "yuexi-1:1282:阳朔县",
+            "yuexi-1:1284:北门"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月二十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1304:阳朔",
+            "yuexi-1:1321:恭城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 五月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1387:柳州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月初五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-1:1484:西清门",
+            "yuexi-1:1597:北门"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:8:柳州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月十七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:160:融县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:198:北门"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:208:融县",
+            "yuexi-2:208:柳城",
+            "yuexi-2:210:柳州府",
+            "yuexi-2:211:桂林",
+            "yuexi-2:211:阳朔",
+            "yuexi-2:214:柳城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月二十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:217:柳城县",
+            "yuexi-2:223:象州",
+            "yuexi-2:223:柳州府",
+            "yuexi-2:224:南宁",
+            "yuexi-2:224:庆远",
+            "yuexi-2:224:太平",
+            "yuexi-2:224:浔州",
+            "yuexi-2:224:思恩",
+            "yuexi-2:225:南宁",
+            "yuexi-2:225:富州",
+            "yuexi-2:226:南宁",
+            "yuexi-2:226:田州",
+            "yuexi-2:226:富州",
+            "yuexi-2:227:普安",
+            "yuexi-2:227:庆远",
+            "yuexi-2:227:忻城",
+            "yuexi-2:228:浔州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月二十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:239:融县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月二十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:259:东阳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月二十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:427:罗城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 六月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:481:桂林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月初七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:627:城南"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月初十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:662:柳城县",
+            "yuexi-2:663:庆远",
+            "yuexi-2:676:柳州府"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:681:浔州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:797:三江口"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:801:宾江",
+            "yuexi-2:803:象州",
+            "yuexi-2:804:宾江",
+            "yuexi-2:805:象州",
+            "yuexi-2:819:宾州",
+            "yuexi-2:819:普安",
+            "yuexi-2:819:泗城",
+            "yuexi-2:819:迁江",
+            "yuexi-2:822:庆远",
+            "yuexi-2:822:忻城",
+            "yuexi-2:823:迁江",
+            "yuexi-2:824:忻城",
+            "yuexi-2:824:迁江",
+            "yuexi-2:825:忻城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:829:象州",
+            "yuexi-2:833:浔州",
+            "yuexi-2:847:道州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:857:浔州",
+            "yuexi-2:861:平南",
+            "yuexi-2:863:苍梧"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:939:浔州",
+            "yuexi-2:956:平南"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:959:郁林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1003:浔州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1043:兴业",
+            "yuexi-2:1043:灵山",
+            "yuexi-2:1046:兴业",
+            "yuexi-2:1052:陆川",
+            "yuexi-2:1053:北流"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1058:廉州",
+            "yuexi-2:1060:郁林",
+            "yuexi-2:1064:苍梧",
+            "yuexi-2:1073:廉州",
+            "yuexi-2:1074:陆川"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 七月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1141:北流",
+            "yuexi-2:1141:横林",
+            "yuexi-2:1144:北流",
+            "yuexi-2:1145:横林",
+            "yuexi-2:1146:北流",
+            "yuexi-2:1172:郁林",
+            "yuexi-2:1172:廉州",
+            "yuexi-2:1173:北流",
+            "yuexi-2:1174:郁林",
+            "yuexi-2:1175:北流"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月初三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1321:容县",
+            "yuexi-2:1324:北流",
+            "yuexi-2:1324:高州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月初七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1459:武林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月初九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1476:横州",
+            "yuexi-2:1480:兴业",
+            "yuexi-2:1480:灵山",
+            "yuexi-2:1481:北流县",
+            "yuexi-2:1481:高州",
+            "yuexi-2:1486:横林",
+            "yuexi-2:1487:北流",
+            "yuexi-2:1488:横林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1497:白沙",
+            "yuexi-2:1518:贵县",
+            "yuexi-2:1522:浔州",
+            "yuexi-2:1522:容县",
+            "yuexi-2:1523:北流县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1530:贵县"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1582:横州",
+            "yuexi-2:1589:贵县",
+            "yuexi-2:1596:横州",
+            "yuexi-2:1598:贵县",
+            "yuexi-2:1603:横州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1620:衡州",
+            "yuexi-2:1624:南宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1679:永淳"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 八月二十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1703:南宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 九月初九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-2:1717:思恩",
+            "yuexi-2:1720:武缘道",
+            "yuexi-2:1724:宾州",
+            "yuexi-2:1725:南宁",
+            "yuexi-2:1725:思恩",
+            "yuexi-2:1728:武缘",
+            "yuexi-2:1729:武缘道"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 九月二十五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:41:杨美"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 九月二十六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:68:思明",
+            "yuexi-3:71:宣化",
+            "yuexi-3:82:南宁",
+            "yuexi-3:82:杨美"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 九月二十七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:98:江州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 九月二十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:170:太平"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 九月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:179:驮卢",
+            "yuexi-3:180:崇善"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月初一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:184:驮卢"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月初二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:211:江州",
+            "yuexi-3:215:南宁",
+            "yuexi-3:228:太平",
+            "yuexi-3:228:思明",
+            "yuexi-3:228:左州",
+            "yuexi-3:230:归顺",
+            "yuexi-3:231:富州",
+            "yuexi-3:234:驮卢",
+            "yuexi-3:235:龙州",
+            "yuexi-3:235:驮卢",
+            "yuexi-3:235:左州",
+            "yuexi-3:236:太平",
+            "yuexi-3:236:崇善",
+            "yuexi-3:237:太平",
+            "yuexi-3:237:龙州",
+            "yuexi-3:239:思明",
+            "yuexi-3:240:南宁",
+            "yuexi-3:240:思明"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月初四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:248:崇善",
+            "yuexi-3:248:左州",
+            "yuexi-3:268:太平",
+            "yuexi-3:269:龙州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:387:崇善"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:438:下雷",
+            "yuexi-3:438:安平",
+            "yuexi-3:439:下雷",
+            "yuexi-3:439:安平",
+            "yuexi-3:441:下雷",
+            "yuexi-3:443:崇善",
+            "yuexi-3:448:安平"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:512:下雷",
+            "yuexi-3:525:南宁",
+            "yuexi-3:526:归顺",
+            "yuexi-3:527:镇安",
+            "yuexi-3:527:田州",
+            "yuexi-3:527:下雷",
+            "yuexi-3:529:归顺",
+            "yuexi-3:530:镇安",
+            "yuexi-3:536:归顺",
+            "yuexi-3:536:镇安",
+            "yuexi-3:537:归顺",
+            "yuexi-3:538:田州",
+            "yuexi-3:539:归顺",
+            "yuexi-3:540:镇安",
+            "yuexi-3:541:归顺",
+            "yuexi-3:541:镇安",
+            "yuexi-3:542:下雷"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:549:镇安",
+            "yuexi-3:551:归顺",
+            "yuexi-3:551:镇安",
+            "yuexi-3:552:归顺",
+            "yuexi-3:553:镇安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:620:安平",
+            "yuexi-3:622:下雷",
+            "yuexi-3:622:安平"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十七日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:653:下雷",
+            "yuexi-3:665:安平",
+            "yuexi-3:666:归顺",
+            "yuexi-3:671:安平",
+            "yuexi-3:672:镇安",
+            "yuexi-3:673:归顺",
+            "yuexi-3:673:镇安",
+            "yuexi-3:673:田州",
+            "yuexi-3:674:归顺",
+            "yuexi-3:674:镇安",
+            "yuexi-3:674:田州",
+            "yuexi-3:675:归顺",
+            "yuexi-3:675:镇安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:680:归顺",
+            "yuexi-3:681:富州",
+            "yuexi-3:684:下雷",
+            "yuexi-3:685:莆田",
+            "yuexi-3:693:下雷",
+            "yuexi-3:697:安平",
+            "yuexi-3:699:南宁",
+            "yuexi-3:700:田州",
+            "yuexi-3:702:镇安",
+            "yuexi-3:703:田州",
+            "yuexi-3:704:归顺",
+            "yuexi-3:704:镇安",
+            "yuexi-3:704:田州",
+            "yuexi-3:720:归顺",
+            "yuexi-3:720:镇安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月二十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:724:归顺",
+            "yuexi-3:725:镇安",
+            "yuexi-3:725:下雷",
+            "yuexi-3:726:归顺",
+            "yuexi-3:726:龙州",
+            "yuexi-3:727:南宁",
+            "yuexi-3:727:下雷",
+            "yuexi-3:728:归顺",
+            "yuexi-3:728:镇安",
+            "yuexi-3:728:田州",
+            "yuexi-3:728:思恩府",
+            "yuexi-3:729:镇安",
+            "yuexi-3:729:南宁",
+            "yuexi-3:729:田州",
+            "yuexi-3:729:下雷",
+            "yuexi-3:729:思恩府",
+            "yuexi-3:731:归顺",
+            "yuexi-3:731:镇安",
+            "yuexi-3:731:富州",
+            "yuexi-3:733:归顺",
+            "yuexi-3:733:镇安",
+            "yuexi-3:733:田州",
+            "yuexi-3:733:富州",
+            "yuexi-3:733:云南"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十月三十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:737:归顺",
+            "yuexi-3:741:下雷",
+            "yuexi-3:750:镇安",
+            "yuexi-3:751:归顺",
+            "yuexi-3:763:南宁",
+            "yuexi-3:763:太平",
+            "yuexi-3:764:镇安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月初三日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:850:向武州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月初九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:904:归顺",
+            "yuexi-3:904:镇安",
+            "yuexi-3:905:归顺",
+            "yuexi-3:905:南宁",
+            "yuexi-3:905:下雷",
+            "yuexi-3:906:归顺",
+            "yuexi-3:906:镇安",
+            "yuexi-3:907:宾州",
+            "yuexi-3:908:归顺",
+            "yuexi-3:908:镇安",
+            "yuexi-3:909:田州",
+            "yuexi-3:909:泗城",
+            "yuexi-3:910:归顺",
+            "yuexi-3:910:富州",
+            "yuexi-3:910:广南",
+            "yuexi-3:911:富州",
+            "yuexi-3:914:归顺",
+            "yuexi-3:916:镇安",
+            "yuexi-3:932:归顺",
+            "yuexi-3:936:镇安",
+            "yuexi-3:939:田州",
+            "yuexi-3:939:泗城"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月初十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:943:归顺",
+            "yuexi-3:943:富州",
+            "yuexi-3:944:南丹",
+            "yuexi-3:945:归顺",
+            "yuexi-3:945:田州",
+            "yuexi-3:945:泗城",
+            "yuexi-3:946:田州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月十八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1013:土上林",
+            "yuexi-3:1014:向武州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月十九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1168:镇安",
+            "yuexi-3:1168:永康"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1188:镇安",
+            "yuexi-3:1188:下雷",
+            "yuexi-3:1191:土上林"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十一月二十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1230:果化"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月初二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1433:南宁",
+            "yuexi-3:1433:太平",
+            "yuexi-3:1433:隆安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月初四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1466:南宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月初五日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1475:太平",
+            "yuexi-3:1475:隆安",
+            "yuexi-3:1477:归顺",
+            "yuexi-3:1477:镇安",
+            "yuexi-3:1477:宣化",
+            "yuexi-3:1479:上林",
+            "yuexi-3:1479:隆安",
+            "yuexi-3:1481:武缘",
+            "yuexi-3:1481:隆安",
+            "yuexi-3:1481:宣化",
+            "yuexi-3:1501:南宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月初八日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1572:杨美"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月初九日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-3:1591:南宁",
+            "yuexi-3:1591:隆安"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月十四日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-4:23:武缘",
+            "yuexi-4:27:南宁",
+            "yuexi-4:27:太平",
+            "yuexi-4:30:南宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月十六日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-4:39:思恩",
+            "yuexi-4:43:南宁"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月二十日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-4:99:宾州",
+            "yuexi-4:102:南宁",
+            "yuexi-4:102:宾州",
+            "yuexi-4:105:南宁",
+            "yuexi-4:113:武缘"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月二十一日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-4:126:南宁",
+            "yuexi-4:133:武缘",
+            "yuexi-4:140:上林县",
+            "yuexi-4:141:宾州",
+            "yuexi-4:143:南宁",
+            "yuexi-4:144:宾州",
+            "yuexi-4:144:上林县",
+            "yuexi-4:150:宾州",
+            "yuexi-4:151:上林",
+            "yuexi-4:153:宾州"
+          ]
+        },
+        {
+          "dateLabel": "丁丑(1637) 十二月二十二日",
+          "datePrecision": "day",
+          "year": 1637,
+          "pointIds": [
+            "yuexi-4:189:隆安",
+            "yuexi-4:193:上林",
+            "yuexi-4:193:武缘",
+            "yuexi-4:194:上林",
+            "yuexi-4:194:武缘",
+            "yuexi-4:195:宾州",
+            "yuexi-4:197:上林",
+            "yuexi-4:201:迁江",
+            "yuexi-4:201:上林",
+            "yuexi-4:213:三里城",
+            "yuexi-4:214:南丹卫"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二月十三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:312:上林县",
+            "yuexi-4:313:洋渡",
+            "yuexi-4:313:上林县",
+            "yuexi-4:320:洋渡",
+            "yuexi-4:432:上林",
+            "yuexi-4:491:迁江",
+            "yuexi-4:508:周安",
+            "yuexi-4:524:泗城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二月十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:542:迁江",
+            "yuexi-4:557:周安",
+            "yuexi-4:570:宾州",
+            "yuexi-4:570:周安",
+            "yuexi-4:574:上林县",
+            "yuexi-4:576:宾州",
+            "yuexi-4:577:周安",
+            "yuexi-4:582:宾州",
+            "yuexi-4:582:周安",
+            "yuexi-4:582:南丹卫",
+            "yuexi-4:584:上林县",
+            "yuexi-4:590:周安"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二月十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:599:普安",
+            "yuexi-4:599:沾益",
+            "yuexi-4:600:阿迷",
+            "yuexi-4:600:弥勒",
+            "yuexi-4:604:庆远",
+            "yuexi-4:604:忻城",
+            "yuexi-4:608:龙头村",
+            "yuexi-4:616:庆远",
+            "yuexi-4:616:忻城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二月十六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:620:龙头村",
+            "yuexi-4:622:忻城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二月十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:663:庆远"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二月二十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:853:全州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月初三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1014:河池所"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月初六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1036:南丹",
+            "yuexi-4:1036:思恩"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月初七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1039:阿迷州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月初九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1053:庆远",
+            "yuexi-4:1055:怀远镇",
+            "yuexi-4:1064:柳州",
+            "yuexi-4:1168:郡城",
+            "yuexi-4:1272:宜山县",
+            "yuexi-4:1279:南丹",
+            "yuexi-4:1279:象州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月初十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1316:怀远镇",
+            "yuexi-4:1318:庆远",
+            "yuexi-4:1318:怀远镇"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月十一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1338:河池所"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月十三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1408:南丹",
+            "yuexi-4:1408:荔波",
+            "yuexi-4:1409:思恩",
+            "yuexi-4:1411:荔波",
+            "yuexi-4:1419:南丹"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1423:荔波",
+            "yuexi-4:1451:南丹"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月十六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1486:怀远镇",
+            "yuexi-4:1487:河池州",
+            "yuexi-4:1487:宜山县",
+            "yuexi-4:1490:南丹",
+            "yuexi-4:1509:河池"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1537:河池州",
+            "yuexi-4:1537:河池",
+            "yuexi-4:1539:河池州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1556:南丹",
+            "yuexi-4:1556:河池",
+            "yuexi-4:1561:南丹"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月二十二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1678:河池州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月二十三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1690:泗城",
+            "yuexi-4:1692:河池州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月二十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1707:南丹"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月二十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1738:芒场",
+            "yuexi-4:1740:南丹",
+            "yuexi-4:1743:芒场"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月二十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "yuexi-4:1824:南丹"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qian",
+      "name": "黔游日记",
+      "pointCount": 85,
+      "completeDateCount": 24,
+      "pointCountByDatePrecision": {
+        "day": 85,
+        "partial": 0,
+        "undated": 0
+      },
+      "frames": [
+        {
+          "dateLabel": "戊寅(1638) 三月二十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:63:都匀",
+            "qian-1:84:南丹",
+            "qian-1:98:荔波",
+            "qian-1:98:上司"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月二十九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:106:独山州",
+            "qian-1:106:上司",
+            "qian-1:117:独山州",
+            "qian-1:118:荔波",
+            "qian-1:130:独山州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 三月三十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:146:荔波",
+            "qian-1:146:罗城",
+            "qian-1:166:独山州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月初一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:206:兴安",
+            "qian-1:206:包阳",
+            "qian-1:224:都匀郡城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月初三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:250:都匀"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月初八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:258:贵州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月初十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:260:龙里"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:262:贵州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:288:泗城",
+            "qian-1:288:定番州",
+            "qian-1:292:广顺州",
+            "qian-1:293:定番州",
+            "qian-1:293:广顺州",
+            "qian-1:293:龙里"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:296:青崖",
+            "qian-1:310:定番州",
+            "qian-1:310:青崖",
+            "qian-1:313:广顺",
+            "qian-1:314:定番州",
+            "qian-1:314:广顺州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:364:龙里"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:382:青崖",
+            "qian-1:384:定番州",
+            "qian-1:384:青崖",
+            "qian-1:384:广顺",
+            "qian-1:387:青崖",
+            "qian-1:388:定番州",
+            "qian-1:391:泗城",
+            "qian-1:391:龙里",
+            "qian-1:393:独山州",
+            "qian-1:393:兴安",
+            "qian-1:393:龙里",
+            "qian-1:393:广顺",
+            "qian-1:394:贵州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:399:广顺州",
+            "qian-1:400:普定",
+            "qian-1:400:广顺",
+            "qian-1:400:安顺",
+            "qian-1:401:普安",
+            "qian-1:401:平坝",
+            "qian-1:402:普安",
+            "qian-1:410:广顺州",
+            "qian-1:432:平坝",
+            "qian-1:457:省城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月十九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:482:靖州",
+            "qian-1:483:庆远",
+            "qian-1:495:贵州",
+            "qian-1:499:平坝"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月二十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:579:普定"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月二十一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:598:安顺"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月二十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-1:711:查城",
+            "qian-1:716:独山州",
+            "qian-1:716:都匀",
+            "qian-1:719:查城",
+            "qian-1:721:田州",
+            "qian-1:721:普安",
+            "qian-1:721:广西",
+            "qian-1:722:普安",
+            "qian-1:722:广西",
+            "qian-1:722:安隆",
+            "qian-1:723:查城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月二十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:13:阿迷",
+            "qian-2:41:丽江"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月二十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:175:普安"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 四月二十九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:232:黄草坝",
+            "qian-2:238:普安城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 五月初一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:274:普安",
+            "qian-2:282:黄草坝"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 五月初二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:328:普安城",
+            "qian-2:333:黄草坝",
+            "qian-2:333:泗城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 五月初三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:378:北门"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 五月初九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "qian-2:398:普安",
+            "qian-2:434:火烧铺"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dian",
+      "name": "滇游日记",
+      "pointCount": 713,
+      "completeDateCount": 114,
+      "pointCountByDatePrecision": {
+        "day": 596,
+        "partial": 62,
+        "undated": 55
+      },
+      "frames": [
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:29:永昌"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:29:大理"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:45:阿迷州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:46:维摩"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:47:广西"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:48:阿迷"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:49:临安"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:50:阿迷"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:54:临安"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:77:石屏州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:79:临安"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:79:广南"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:85:临安"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:88:广西府"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:88:临安府"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:88:弥勒州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-1:88:蒙自县"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月初十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:8:广西府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月十二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:46:弥勒",
+            "dian-2:47:黄草坝",
+            "dian-2:47:罗平",
+            "dian-2:48:田州",
+            "dian-2:48:广南",
+            "dian-2:49:黄草坝",
+            "dian-2:51:广西府",
+            "dian-2:56:弥勒州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月十三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:62:临安",
+            "dian-2:63:石屏州",
+            "dian-2:64:临安",
+            "dian-2:64:阿迷",
+            "dian-2:65:弥勒",
+            "dian-2:66:广西府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月十六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:100:师宗",
+            "dian-2:114:路南",
+            "dian-2:121:师宗"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:176:罗平",
+            "dian-2:179:师宗",
+            "dian-2:179:罗平",
+            "dian-2:181:师宗",
+            "dian-2:182:罗平"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:219:师宗",
+            "dian-2:243:罗平",
+            "dian-2:249:道州",
+            "dian-2:259:罗平",
+            "dian-2:268:田州",
+            "dian-2:268:师宗",
+            "dian-2:268:广西府",
+            "dian-2:271:罗平",
+            "dian-2:272:师宗",
+            "dian-2:276:罗平",
+            "dian-2:281:师宗",
+            "dian-2:293:黄草坝",
+            "dian-2:293:师宗",
+            "dian-2:293:罗平",
+            "dian-2:293:桃源",
+            "dian-2:293:陆凉",
+            "dian-2:294:罗平",
+            "dian-2:294:广西府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月二十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:388:啰平",
+            "dian-2:398:师宗",
+            "dian-2:398:陆凉",
+            "dian-2:399:罗平",
+            "dian-2:399:普安",
+            "dian-2:412:黄草坝",
+            "dian-2:412:广南"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月二十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:417:普安",
+            "dian-2:417:广南",
+            "dian-2:431:黄草坝"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月二十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:502:广西",
+            "dian-2:502:云南",
+            "dian-2:502:江底",
+            "dian-2:502:广南府",
+            "dian-2:502:罗平州",
+            "dian-2:503:普安",
+            "dian-2:505:田州",
+            "dian-2:505:黄草坝",
+            "dian-2:506:泗城",
+            "dian-2:506:广南",
+            "dian-2:506:安隆",
+            "dian-2:509:泗城",
+            "dian-2:509:迁江",
+            "dian-2:510:泗城",
+            "dian-2:512:富州",
+            "dian-2:512:广南",
+            "dian-2:513:田州",
+            "dian-2:514:广南",
+            "dian-2:517:广西",
+            "dian-2:517:云南",
+            "dian-2:518:临安府",
+            "dian-2:518:阿迷州",
+            "dian-2:519:归顺",
+            "dian-2:519:南宁",
+            "dian-2:519:下雷",
+            "dian-2:519:广西",
+            "dian-2:520:归顺",
+            "dian-2:521:广西",
+            "dian-2:521:庆远",
+            "dian-2:521:独山州",
+            "dian-2:523:南宁",
+            "dian-2:523:田州",
+            "dian-2:523:黄草坝",
+            "dian-2:523:普安",
+            "dian-2:524:田州",
+            "dian-2:527:归顺",
+            "dian-2:527:田州",
+            "dian-2:527:富州",
+            "dian-2:527:广南",
+            "dian-2:531:黄草坝",
+            "dian-2:531:泗城",
+            "dian-2:531:安隆",
+            "dian-2:536:黄草坝",
+            "dian-2:536:广西",
+            "dian-2:536:罗平州",
+            "dian-2:538:广西",
+            "dian-2:538:澂江府",
+            "dian-2:539:广西",
+            "dian-2:539:临安府",
+            "dian-2:540:石屏",
+            "dian-2:540:通海",
+            "dian-2:541:师宗",
+            "dian-2:541:江川",
+            "dian-2:542:黄草坝",
+            "dian-2:542:安隆",
+            "dian-2:548:师宗",
+            "dian-2:548:阿迷",
+            "dian-2:548:江底",
+            "dian-2:548:啰平",
+            "dian-2:548:通海",
+            "dian-2:549:江底"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 八月二十九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-2:561:富州",
+            "dian-2:561:杨林",
+            "dian-2:562:庆远",
+            "dian-2:562:重庆",
+            "dian-2:594:归顺",
+            "dian-2:594:黄草坝",
+            "dian-2:594:普安",
+            "dian-2:617:黄草坝"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月初二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:22:江底",
+            "dian-3:28:黄草坝"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月初三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:51:江底"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月初五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:128:罗平"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月初六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:208:陆凉",
+            "dian-3:215:罗平",
+            "dian-3:215:陆凉",
+            "dian-3:225:越州",
+            "dian-3:226:师宗",
+            "dian-3:226:陆凉",
+            "dian-3:226:弥勒",
+            "dian-3:226:路南",
+            "dian-3:243:曲靖",
+            "dian-3:243:越州",
+            "dian-3:264:曲靖",
+            "dian-3:267:越州",
+            "dian-3:289:曲靖",
+            "dian-3:289:炎方",
+            "dian-3:290:曲靖",
+            "dian-3:290:越州",
+            "dian-3:298:曲靖",
+            "dian-3:298:越州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月初八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:306:弥勒",
+            "dian-3:309:曲靖",
+            "dian-3:309:南城",
+            "dian-3:323:沾益州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月十一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:335:寻甸"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月十二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:345:曲靖",
+            "dian-3:348:沾益州",
+            "dian-3:348:宜良",
+            "dian-3:348:炎方",
+            "dian-3:349:浔州",
+            "dian-3:349:火烧铺",
+            "dian-3:350:曲靖",
+            "dian-3:351:寻甸",
+            "dian-3:352:曲靖",
+            "dian-3:352:炎方",
+            "dian-3:358:曲靖",
+            "dian-3:388:姚安",
+            "dian-3:400:曲靖",
+            "dian-3:400:马龙"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:408:曲靖",
+            "dian-3:408:马龙",
+            "dian-3:410:河南",
+            "dian-3:413:曲靖",
+            "dian-3:413:靖州",
+            "dian-3:414:沾益州",
+            "dian-3:418:沾益",
+            "dian-3:437:寻甸",
+            "dian-3:437:马龙",
+            "dian-3:442:寻甸"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:455:曲靖",
+            "dian-3:455:沾益",
+            "dian-3:455:炎方",
+            "dian-3:458:丽江",
+            "dian-3:458:嵩明"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月二十二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:492:寻甸",
+            "dian-3:492:东川",
+            "dian-3:516:桃源",
+            "dian-3:535:平彞",
+            "dian-3:536:南宁",
+            "dian-3:536:寻甸",
+            "dian-3:536:马龙",
+            "dian-3:536:平彞",
+            "dian-3:537:南宁",
+            "dian-3:537:寻甸",
+            "dian-3:537:曲靖",
+            "dian-3:537:马龙",
+            "dian-3:537:平彞"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月二十三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:560:路南",
+            "dian-3:567:寻甸",
+            "dian-3:567:平彞",
+            "dian-3:575:寻甸",
+            "dian-3:575:平彞",
+            "dian-3:587:寻甸",
+            "dian-3:587:东川",
+            "dian-3:590:寻甸",
+            "dian-3:591:马龙",
+            "dian-3:591:嵩明",
+            "dian-3:591:东川",
+            "dian-3:592:杨林",
+            "dian-3:592:马龙",
+            "dian-3:599:杨林",
+            "dian-3:599:马龙",
+            "dian-3:607:沾益",
+            "dian-3:607:东川",
+            "dian-3:608:沾益",
+            "dian-3:624:杨林",
+            "dian-3:637:寻甸",
+            "dian-3:640:杨林",
+            "dian-3:640:马龙",
+            "dian-3:640:武定",
+            "dian-3:642:寻甸",
+            "dian-3:646:马龙",
+            "dian-3:646:东川",
+            "dian-3:646:元谋",
+            "dian-3:646:河口"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月二十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:690:杨林",
+            "dian-3:691:羊街子",
+            "dian-3:693:寻甸",
+            "dian-3:693:武定",
+            "dian-3:695:羊街子",
+            "dian-3:696:牛街子"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月二十六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:708:寻甸",
+            "dian-3:708:云南",
+            "dian-3:709:寻甸",
+            "dian-3:709:嵩明"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月二十八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:746:杨林",
+            "dian-3:751:嵩明",
+            "dian-3:754:寻甸",
+            "dian-3:754:邵甸",
+            "dian-3:754:嵩明",
+            "dian-3:755:寻甸",
+            "dian-3:755:富民",
+            "dian-3:755:昆明",
+            "dian-3:756:嵩明",
+            "dian-3:757:杨林",
+            "dian-3:757:邵甸",
+            "dian-3:758:杨林",
+            "dian-3:782:邵甸",
+            "dian-3:783:杨林",
+            "dian-3:783:邵甸"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 九月二十九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-3:814:杨林",
+            "dian-3:827:邵甸",
+            "dian-3:834:杨林",
+            "dian-3:834:邵甸",
+            "dian-3:834:宜良",
+            "dian-3:834:澂江府",
+            "dian-3:843:邵甸",
+            "dian-3:853:嵩明州",
+            "dian-3:855:富民县",
+            "dian-3:855:甸尾",
+            "dian-3:856:嵩明",
+            "dian-3:856:昆明",
+            "dian-3:856:甸尾",
+            "dian-3:870:邵甸",
+            "dian-3:879:阿迷",
+            "dian-3:879:昆明"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-4:6:省城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初二日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:11:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:17:丽江"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:18:阿迷"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:18:江川"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:18:澂江"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:21:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:23:腾越"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:25:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:33:归化"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:34:晋宁州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 初四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:35:阿迷"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:64:陆凉"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:66:浪穹"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:70:贵州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:80:归化"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:91:昆阳"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:119:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:119:归化"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:119:昆阳"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:119:澂江"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:121:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:123:江川"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:127:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:128:归化"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:128:呈贡"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:129:宜良"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:129:呈贡"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:130:归化"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:131:澂江府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:132:邵甸"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:136:宜良"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:137:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:139:昆阳"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:139:宜良"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:139:安宁州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:139:江川"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:139:澂江"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:148:高峣"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:157:邵武"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:166:广南"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:173:归顺"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:179:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:189:晋宁州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十三日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:192:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:200:富民"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:200:武定"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:200:安宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:201:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:211:牛恋"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:217:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:220:昆阳"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十四日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:250:茶埠墩"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十五日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:253:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十五日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:276:茶埠墩"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十六日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:355:安宁州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十六日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:421:富民"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十七日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:491:安宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十八日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:499:昆明"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十八日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:499:安宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十八日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:503:高峣"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十九日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:583:会城"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 二十九日",
+          "datePrecision": "partial",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:590:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十一月初三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:618:寻甸府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十一月初四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:630:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十一月初五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:637:永昌",
+            "dian-4:637:腾越",
+            "dian-4:638:宾川",
+            "dian-4:640:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十一月初七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:661:宾川",
+            "dian-4:665:富民",
+            "dian-4:689:晋宁"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十一月初八日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:790:富民",
+            "dian-4:793:武定",
+            "dian-4:798:沙朗",
+            "dian-4:815:富民",
+            "dian-4:822:沙朗",
+            "dian-4:823:昆明",
+            "dian-4:830:富民",
+            "dian-4:832:沙朗",
+            "dian-4:861:富民",
+            "dian-4:864:沙朗",
+            "dian-4:906:富民",
+            "dian-4:906:昆明"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十一月初十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-4:922:桥头",
+            "dian-4:923:富民县",
+            "dian-4:937:安宁",
+            "dian-4:965:桥头",
+            "dian-4:966:富民县",
+            "dian-4:967:武定"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月初一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:2:姚安府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月初五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:7:大姚",
+            "dian-5:7:马街",
+            "dian-5:9:元谋县",
+            "dian-5:9:黄瓜园",
+            "dian-5:11:马街",
+            "dian-5:12:元谋县",
+            "dian-5:13:大姚县",
+            "dian-5:14:嵩明州",
+            "dian-5:18:姚安府",
+            "dian-5:21:黄瓜园",
+            "dian-5:28:大姚县",
+            "dian-5:31:丽江"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月初六日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:70:武定",
+            "dian-5:70:大姚",
+            "dian-5:70:元谋",
+            "dian-5:70:姚安",
+            "dian-5:71:元谋"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月初九日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:158:大姚"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月初十日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:167:姚安",
+            "dian-5:171:姚安府"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月十三日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:230:镇南州"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月十四日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:242:大姚"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月十五日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:287:普淜",
+            "dian-5:299:云南"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月二十一日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:362:宾居",
+            "dian-5:371:牛井街"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月二十二日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:381:牛井",
+            "dian-5:381:牛井街",
+            "dian-5:382:牛井"
+          ]
+        },
+        {
+          "dateLabel": "戊寅(1638) 十二月二十七日",
+          "datePrecision": "day",
+          "year": 1638,
+          "pointIds": [
+            "dian-5:540:宾川",
+            "dian-5:540:邓川",
+            "dian-5:541:北胜",
+            "dian-5:543:丽江",
+            "dian-5:544:鹤庆",
+            "dian-5:558:丽江府",
+            "dian-5:558:云南县"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 正月初十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-6:245:丽江",
+            "dian-6:283:邓川州"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 正月十八日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-6:382:赵州"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 正月二十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-6:463:丽江",
+            "dian-6:463:邓川州",
+            "dian-6:478:大理",
+            "dian-6:494:鹤庆",
+            "dian-6:494:邓川"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 正月二十三日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-6:499:鹤庆",
+            "dian-6:499:北衙",
+            "dian-6:577:鹤庆"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 正月二十五日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-6:664:丽江",
+            "dian-6:664:鹤庆",
+            "dian-6:671:丽江"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月初九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:124:丽郡"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月初十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:143:鹤庆"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月十一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:226:丽江",
+            "dian-7:226:鹤庆",
+            "dian-7:227:丽江",
+            "dian-7:227:鹤庆"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:320:北门"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月十四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:404:剑川州",
+            "dian-7:422:丽江",
+            "dian-7:422:鹤庆",
+            "dian-7:422:浪穹",
+            "dian-7:435:金华"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月十五日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:551:鹤庆",
+            "dian-7:551:大理"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月十七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:601:剑川州",
+            "dian-7:606:永昌",
+            "dian-7:606:云龙州",
+            "dian-7:607:鹤庆",
+            "dian-7:607:大理",
+            "dian-7:607:浪穹"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月十八日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:633:牛街子",
+            "dian-7:635:鹤庆",
+            "dian-7:635:浪穹",
+            "dian-7:639:三营",
+            "dian-7:645:大屯",
+            "dian-7:660:浪穹"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 二月二十三日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-7:708:三营"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月初一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:2:凤羽",
+            "dian-8:7:桃花源",
+            "dian-8:9:凤羽"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月初三日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:26:邓川州",
+            "dian-8:31:茶陵"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月初四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:59:凤羽"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月初八日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:74:浪穹"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月初九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:96:邓川",
+            "dian-8:98:邓川州"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月初十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:113:凤羽",
+            "dian-8:122:邓川州",
+            "dian-8:155:上关",
+            "dian-8:155:下关",
+            "dian-8:156:上关"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月十一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:163:凤羽",
+            "dian-8:164:邓川",
+            "dian-8:166:上关",
+            "dian-8:175:三里城"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:215:郡城",
+            "dian-8:266:大理"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月十三日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:272:云南",
+            "dian-8:298:大理"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月十七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:333:永昌"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 三月二十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-8:346:赵州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:365:蒙化"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:365:赵州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:369:顺宁"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:432:凤羽"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:432:剑川"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:433:永昌"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:433:大理"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:475:剑川"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:479:鹤庆"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:479:丽江府"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:480:剑川"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:504:胜备村"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:505:蒙化"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:506:胜备村"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:570:顺宁"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:570:永平"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:590:顺宁"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:622:云龙州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:674:永平"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:674:云龙州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:676:永昌"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:677:云龙州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:顺宁"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:丽江"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:大理"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:云龙州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:龙州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:车里"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:683:威远"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:684:赵州"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:684:楚雄"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:685:蒙化"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:686:楚雄"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:688:景东"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:689:顺宁"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:690:车里"
+          ]
+        },
+        {
+          "dateLabel": null,
+          "datePrecision": "undated",
+          "year": null,
+          "pointIds": [
+            "dian-8:714:永昌"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 四月初十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-9:48:蒲缥"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 四月十三日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-9:177:芹菜塘",
+            "dian-9:193:东街"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 四月十六日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-9:217:陇川",
+            "dian-9:218:永昌",
+            "dian-9:230:陇川",
+            "dian-9:230:神护",
+            "dian-9:240:腾越",
+            "dian-9:240:芒市",
+            "dian-9:243:峨昌",
+            "dian-9:245:腾越",
+            "dian-9:245:峨昌",
+            "dian-9:247:陇川",
+            "dian-9:248:腾越",
+            "dian-9:248:芒市",
+            "dian-9:248:峨昌",
+            "dian-9:255:芒市"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 四月十八日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-9:320:神护",
+            "dian-9:376:腾越",
+            "dian-9:376:重庆",
+            "dian-9:382:陇川",
+            "dian-9:416:固栋",
+            "dian-9:500:滇滩",
+            "dian-9:525:明光",
+            "dian-9:532:滇滩",
+            "dian-9:540:固栋",
+            "dian-9:553:滇滩",
+            "dian-9:559:固栋",
+            "dian-9:560:滇滩",
+            "dian-9:561:明光",
+            "dian-9:573:滇滩",
+            "dian-9:588:固栋",
+            "dian-9:647:明光",
+            "dian-9:680:桥头",
+            "dian-9:698:芒市",
+            "dian-9:715:固栋",
+            "dian-9:770:腾越"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月初四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:26:绮罗",
+            "dian-10:33:永安"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月初六日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:109:南丹"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月初七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:149:腾越"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月十九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:218:东街",
+            "dian-10:236:芹菜塘"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月二十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:307:蒲缥"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月二十六日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:388:丽江"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 五月三十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:419:永安"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 六月初二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:454:郡城",
+            "dian-10:458:瓦渡"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 六月初三日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:509:顺宁"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 六月十四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-10:677:云龙州",
+            "dian-10:704:瓦渡",
+            "dian-10:714:腾越"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月初四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:6:南城"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月初五日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:46:石甸"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月初七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:126:永昌",
+            "dian-11:126:云南"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月初十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:264:猛赖"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月十一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:303:麓川"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月十五日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:460:石屏"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月十七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:494:郡城"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月二十七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:546:顺宁"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月二十九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:559:石甸"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 七月三十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-11:575:顺宁",
+            "dian-11:626:鸡飞"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:1:石甸",
+            "dian-12:2:永昌",
+            "dian-12:4:顺宁",
+            "dian-12:4:永昌",
+            "dian-12:5:顺宁",
+            "dian-12:5:永昌",
+            "dian-12:7:姚关",
+            "dian-12:9:永昌",
+            "dian-12:18:顺宁",
+            "dian-12:18:右甸",
+            "dian-12:24:鸡飞",
+            "dian-12:27:右甸",
+            "dian-12:57:石甸",
+            "dian-12:77:右甸",
+            "dian-12:88:顺宁",
+            "dian-12:88:永昌",
+            "dian-12:88:右甸",
+            "dian-12:89:鸡飞",
+            "dian-12:91:顺宁"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:107:右甸"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初五日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:137:云州",
+            "dian-12:143:顺宁",
+            "dian-12:149:右甸",
+            "dian-12:163:腾越",
+            "dian-12:163:永平"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初六日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:168:顺宁"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:181:右甸",
+            "dian-12:183:云州旧城",
+            "dian-12:193:顺宁",
+            "dian-12:193:永昌",
+            "dian-12:193:鸡飞",
+            "dian-12:208:右甸",
+            "dian-12:210:顺宁",
+            "dian-12:210:右甸",
+            "dian-12:210:云州旧城",
+            "dian-12:212:顺宁",
+            "dian-12:216:云州",
+            "dian-12:217:永昌",
+            "dian-12:217:腾越",
+            "dian-12:218:郡城",
+            "dian-12:222:旧城"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初八日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:225:蒙化",
+            "dian-12:225:云州",
+            "dian-12:226:顺宁"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:260:旧城",
+            "dian-12:306:云州",
+            "dian-12:310:顺宁",
+            "dian-12:311:云州",
+            "dian-12:312:顺宁",
+            "dian-12:313:蒙化",
+            "dian-12:313:云州",
+            "dian-12:313:景东",
+            "dian-12:313:耿马",
+            "dian-12:314:云州",
+            "dian-12:314:景东",
+            "dian-12:316:云州",
+            "dian-12:316:旧城",
+            "dian-12:316:耿马",
+            "dian-12:317:云州"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月初十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:323:旧城",
+            "dian-12:328:顺宁",
+            "dian-12:329:云州",
+            "dian-12:329:旧城"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月十一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:356:顺宁"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:363:蒙化"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月十四日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:369:永昌",
+            "dian-12:371:顺宁",
+            "dian-12:372:永昌",
+            "dian-12:372:蒙化",
+            "dian-12:372:永平",
+            "dian-12:376:顺宁",
+            "dian-12:376:云州",
+            "dian-12:377:腾越",
+            "dian-12:389:顺宁",
+            "dian-12:390:右甸",
+            "dian-12:393:顺宁",
+            "dian-12:396:永昌",
+            "dian-12:396:蒙化",
+            "dian-12:396:右甸",
+            "dian-12:396:永平",
+            "dian-12:398:云州",
+            "dian-12:399:顺宁",
+            "dian-12:399:蒙化",
+            "dian-12:399:云州",
+            "dian-12:399:景东",
+            "dian-12:399:公郎"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月十六日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:486:蒙化",
+            "dian-12:499:公郎",
+            "dian-12:510:顺宁",
+            "dian-12:510:蒙化"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月十七日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:538:下关",
+            "dian-12:541:甸尾",
+            "dian-12:542:蒙化",
+            "dian-12:560:大理",
+            "dian-12:561:蒙化",
+            "dian-12:561:景东",
+            "dian-12:562:蒙化",
+            "dian-12:563:永昌",
+            "dian-12:563:蒙化",
+            "dian-12:563:景东",
+            "dian-12:564:蒙化",
+            "dian-12:565:顺宁",
+            "dian-12:565:永昌",
+            "dian-12:565:蒙化",
+            "dian-12:565:临安",
+            "dian-12:565:澂江",
+            "dian-12:565:楚雄",
+            "dian-12:567:寻甸",
+            "dian-12:567:曲靖",
+            "dian-12:567:大理",
+            "dian-12:567:剑川",
+            "dian-12:568:蒙化"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月十九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:597:迷渡",
+            "dian-12:608:蒙化",
+            "dian-12:608:迷渡",
+            "dian-12:608:景东",
+            "dian-12:608:威远",
+            "dian-12:613:迷渡",
+            "dian-12:621:大理",
+            "dian-12:625:迷渡",
+            "dian-12:626:旧城",
+            "dian-12:627:蒙化",
+            "dian-12:627:云南县"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月二十日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:637:迷渡",
+            "dian-12:643:鹤庆",
+            "dian-12:670:宾川"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月二十一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:689:宾居",
+            "dian-12:698:大理",
+            "dian-12:698:宾居",
+            "dian-12:700:宾川",
+            "dian-12:711:宾居"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月二十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-12:719:宾川",
+            "dian-12:719:牛井街"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 八月二十五日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-13:4:丽江"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 九月初二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-13:29:丽江府"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 九月初六日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-13:36:永昌",
+            "dian-13:37:云南",
+            "dian-13:38:片角"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 九月初九日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-13:43:大理",
+            "dian-13:44:丽江",
+            "dian-13:51:片角"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 九月十一日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-13:148:鹤庆"
+          ]
+        },
+        {
+          "dateLabel": "己卯(1639) 九月十二日",
+          "datePrecision": "day",
+          "year": 1639,
+          "pointIds": [
+            "dian-13:180:永昌",
+            "dian-13:190:昆阳",
+            "dian-13:191:迷渡"
+          ]
+        }
+      ]
+    }
+  ]
+}

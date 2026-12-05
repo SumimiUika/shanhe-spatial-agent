@@ -1,0 +1,1 @@
+{"kind": "optical_raster", "source_asset_id": "guilin-sentinel", "bbox": [110.19, 25.2, 110.35, 25.34], "crs": "EPSG:32649", "width": 810, "height": 631, "valid_fraction": 1.0, "path": "raster-clips/clip-23af1ad4c2edb0532f50b574.tif", "sha256": "7c34c95a565a3262d1ac871726c0ed772dcfe5a99ec5abbafeb9d8482c42abf5"}

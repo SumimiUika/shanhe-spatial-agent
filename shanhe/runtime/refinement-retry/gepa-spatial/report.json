@@ -1,0 +1,10 @@
+{
+  "family": "spatial",
+  "metric_budget": 24,
+  "execution_evaluations": 21,
+  "baseline_instruction": "Choose the correct geographic tool and arguments given the available evidence. Use meters for distance.",
+  "selected_instruction": "Choose the correct geographic tool and arguments given the available evidence. Use meters for distance.",
+  "baseline": 1.0,
+  "optimized": 1.0,
+  "test_examples": 5
+}

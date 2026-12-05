@@ -1,0 +1,503 @@
+{
+  "metadata": {
+    "sourceUrl": "https://www.xuxiake.wiki/mileage",
+    "retrievedOn": "2026-12-04",
+    "recordCount": 61,
+    "sourceTotalLi": 22726,
+    "sourceTravelCount": 5168,
+    "groupCount": 8,
+    "chapterCount": 41,
+    "rankedDayCount": 12,
+    "note": "沿用公开页面的分段、逐篇汇总及日条目排行。里数按源站规则从文本抽取，方位记述另计。"
+  },
+  "records": [
+    {
+      "level": "分段",
+      "label": "名山",
+      "li": 3882.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 333,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "浙游",
+      "li": 1042.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 92,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "江右",
+      "li": 2532.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 379,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "楚游",
+      "li": 3502.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 409,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "粤西",
+      "li": 5096.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 1343,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "黔游",
+      "li": 846.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 319,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "滇游",
+      "li": 5562.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 2256,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "分段",
+      "label": "杂著",
+      "li": 264.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": 37,
+      "sourceUrl": "https://www.xuxiake.wiki/mileage"
+    },
+    {
+      "level": "逐篇",
+      "label": "游天台山日记",
+      "li": 228.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/tiantai"
+    },
+    {
+      "level": "逐篇",
+      "label": "游雁宕山日记",
+      "li": 85.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandang"
+    },
+    {
+      "level": "逐篇",
+      "label": "游白岳山日记",
+      "li": 35.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/baiyue"
+    },
+    {
+      "level": "逐篇",
+      "label": "游黄山日记",
+      "li": 131.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/huangshan"
+    },
+    {
+      "level": "逐篇",
+      "label": "游武彝山日记",
+      "li": 35.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/wuyi"
+    },
+    {
+      "level": "逐篇",
+      "label": "游庐山日记",
+      "li": 45.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/lushan"
+    },
+    {
+      "level": "逐篇",
+      "label": "后游黄山日记",
+      "li": 121.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/huangshan-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "游九鲤湖日记",
+      "li": 27.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiulihu"
+    },
+    {
+      "level": "逐篇",
+      "label": "游嵩山日记",
+      "li": 300.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/songshan"
+    },
+    {
+      "level": "逐篇",
+      "label": "游太华山日记",
+      "li": 588.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua"
+    },
+    {
+      "level": "逐篇",
+      "label": "游太和山日记",
+      "li": 189.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihe"
+    },
+    {
+      "level": "逐篇",
+      "label": "闽游日记",
+      "li": 954.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min"
+    },
+    {
+      "level": "逐篇",
+      "label": "后闽游日记",
+      "li": 348.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "后游天台山日记",
+      "li": 245.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/tiantai-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "后游雁宕山日记",
+      "li": 102.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandang-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "游五台山日记",
+      "li": 204.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/wutai"
+    },
+    {
+      "level": "逐篇",
+      "label": "游恒山日记",
+      "li": 243.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/hengshan"
+    },
+    {
+      "level": "逐篇",
+      "label": "浙游日记",
+      "li": 1041.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/zhe"
+    },
+    {
+      "level": "逐篇",
+      "label": "江右游日记",
+      "li": 2532.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiangyou"
+    },
+    {
+      "level": "逐篇",
+      "label": "楚游日记",
+      "li": 3501.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu"
+    },
+    {
+      "level": "逐篇",
+      "label": "粤西游日记一",
+      "li": 804.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-1"
+    },
+    {
+      "level": "逐篇",
+      "label": "粤西游日记二",
+      "li": 2038.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "粤西游日记三",
+      "li": 1174.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-3"
+    },
+    {
+      "level": "逐篇",
+      "label": "粤西游日记四",
+      "li": 1079.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-4"
+    },
+    {
+      "level": "逐篇",
+      "label": "黔游日记一",
+      "li": 627.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-1"
+    },
+    {
+      "level": "逐篇",
+      "label": "黔游日记二",
+      "li": 219.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "游太华山记",
+      "li": 47.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua-ji"
+    },
+    {
+      "level": "逐篇",
+      "label": "游颜洞记",
+      "li": 32.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandong"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记二",
+      "li": 721.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-2"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记三",
+      "li": 490.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-3"
+    },
+    {
+      "level": "逐篇",
+      "label": "盘江考",
+      "li": 185.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/panjiang"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记四",
+      "li": 324.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-4"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记五",
+      "li": 640.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-5"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记六",
+      "li": 284.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-6"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记七",
+      "li": 434.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-7"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记八",
+      "li": 626.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-8"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记九",
+      "li": 435.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-9"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记十",
+      "li": 505.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-10"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记十一",
+      "li": 347.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-11"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记十二",
+      "li": 711.0,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-12"
+    },
+    {
+      "level": "逐篇",
+      "label": "滇游日记十三",
+      "li": 41.5,
+      "sourceDateLabel": null,
+      "sourceRecordCount": null,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-13"
+    },
+    {
+      "level": "日条目排行",
+      "label": "楚游日记",
+      "li": 283.0,
+      "sourceDateLabel": "丁丑(1637) 三月十五日",
+      "sourceRecordCount": 15,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu#d-89"
+    },
+    {
+      "level": "日条目排行",
+      "label": "滇游日记九",
+      "li": 267.0,
+      "sourceDateLabel": "己卯(1639) 四月十八日",
+      "sourceRecordCount": 164,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-9#d-21"
+    },
+    {
+      "level": "日条目排行",
+      "label": "滇游日记二",
+      "li": 255.0,
+      "sourceDateLabel": "戊寅(1638) 八月二十八日",
+      "sourceRecordCount": 8,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-2#d-45"
+    },
+    {
+      "level": "日条目排行",
+      "label": "闽游日记",
+      "li": 197.0,
+      "sourceDateLabel": "戊辰(1628) 四月初三日",
+      "sourceRecordCount": 6,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min#d-20"
+    },
+    {
+      "level": "日条目排行",
+      "label": "楚游日记",
+      "li": 180.0,
+      "sourceDateLabel": "丁丑(1637) 四月十四日",
+      "sourceRecordCount": 3,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu#d-143"
+    },
+    {
+      "level": "日条目排行",
+      "label": "游太华山日记",
+      "li": 170.0,
+      "sourceDateLabel": "癸亥(1623) 三月初九日",
+      "sourceRecordCount": 3,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua#d-11"
+    },
+    {
+      "level": "日条目排行",
+      "label": "粤西游日记四",
+      "li": 164.0,
+      "sourceDateLabel": "戊寅(1638) 二月十五日",
+      "sourceRecordCount": 9,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-4#d-68"
+    },
+    {
+      "level": "日条目排行",
+      "label": "江右游日记",
+      "li": 160.0,
+      "sourceDateLabel": "丙子(1636) 十月十七日",
+      "sourceRecordCount": 13,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiangyou#d-0"
+    },
+    {
+      "level": "日条目排行",
+      "label": "楚游日记",
+      "li": 160.0,
+      "sourceDateLabel": "丁丑(1637) 四月十五日",
+      "sourceRecordCount": 4,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu#d-144"
+    },
+    {
+      "level": "日条目排行",
+      "label": "楚游日记",
+      "li": 155.0,
+      "sourceDateLabel": "丁丑(1637) 四月十三日",
+      "sourceRecordCount": 2,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu#d-142"
+    },
+    {
+      "level": "日条目排行",
+      "label": "黔游日记一",
+      "li": 148.0,
+      "sourceDateLabel": "戊寅(1638) 四月十七日",
+      "sourceRecordCount": 7,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-1#d-33"
+    },
+    {
+      "level": "日条目排行",
+      "label": "滇游日记十二",
+      "li": 141.5,
+      "sourceDateLabel": "己卯(1639) 八月十六日",
+      "sourceRecordCount": 19,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-12#d-120"
+    }
+  ]
+}

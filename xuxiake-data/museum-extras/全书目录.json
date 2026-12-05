@@ -1,0 +1,477 @@
+{
+  "metadata": {
+    "sourceUrl": "https://www.xuxiake.wiki/toc",
+    "retrievedOn": "2026-12-04",
+    "recordCount": 52
+  },
+  "records": [
+    {
+      "order": 1,
+      "chapterId": "tiantai",
+      "chapter": "游天台山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1613",
+      "characterCount": 1783,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/tiantai"
+    },
+    {
+      "order": 2,
+      "chapterId": "yandang",
+      "chapter": "游雁宕山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1613",
+      "characterCount": 1658,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandang"
+    },
+    {
+      "order": 3,
+      "chapterId": "baiyue",
+      "chapter": "游白岳山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1616",
+      "characterCount": 1274,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/baiyue"
+    },
+    {
+      "order": 4,
+      "chapterId": "huangshan",
+      "chapter": "游黄山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1616",
+      "characterCount": 2253,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/huangshan"
+    },
+    {
+      "order": 5,
+      "chapterId": "wuyi",
+      "chapter": "游武彝山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1616",
+      "characterCount": 2688,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/wuyi"
+    },
+    {
+      "order": 6,
+      "chapterId": "lushan",
+      "chapter": "游庐山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1618",
+      "characterCount": 2484,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/lushan"
+    },
+    {
+      "order": 7,
+      "chapterId": "huangshan-2",
+      "chapter": "后游黄山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1618",
+      "characterCount": 1380,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/huangshan-2"
+    },
+    {
+      "order": 8,
+      "chapterId": "jiulihu",
+      "chapter": "游九鲤湖日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1620",
+      "characterCount": 1872,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiulihu"
+    },
+    {
+      "order": 9,
+      "chapterId": "songshan",
+      "chapter": "游嵩山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1623",
+      "characterCount": 2988,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/songshan"
+    },
+    {
+      "order": 10,
+      "chapterId": "taihua",
+      "chapter": "游太华山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1623",
+      "characterCount": 1338,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua"
+    },
+    {
+      "order": 11,
+      "chapterId": "taihe",
+      "chapter": "游太和山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1623",
+      "characterCount": 1914,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihe"
+    },
+    {
+      "order": 12,
+      "chapterId": "min",
+      "chapter": "闽游日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1628",
+      "characterCount": 2280,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min"
+    },
+    {
+      "order": 13,
+      "chapterId": "min-2",
+      "chapter": "后闽游日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1630",
+      "characterCount": 3364,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/min-2"
+    },
+    {
+      "order": 14,
+      "chapterId": "tiantai-2",
+      "chapter": "后游天台山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1632",
+      "characterCount": 2413,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/tiantai-2"
+    },
+    {
+      "order": 15,
+      "chapterId": "yandang-2",
+      "chapter": "后游雁宕山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1632",
+      "characterCount": 3806,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandang-2"
+    },
+    {
+      "order": 16,
+      "chapterId": "wutai",
+      "chapter": "游五台山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1633",
+      "characterCount": 1657,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/wutai"
+    },
+    {
+      "order": 17,
+      "chapterId": "hengshan",
+      "chapter": "游恒山日记",
+      "group": "名山游记",
+      "sourceYearLabel": "1633",
+      "characterCount": 1598,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/hengshan"
+    },
+    {
+      "order": 18,
+      "chapterId": "zhe",
+      "chapter": "浙游日记",
+      "group": "浙游日记",
+      "sourceYearLabel": "1636",
+      "characterCount": 7556,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/zhe"
+    },
+    {
+      "order": 19,
+      "chapterId": "jiangyou",
+      "chapter": "江右游日记",
+      "group": "江右游日记",
+      "sourceYearLabel": "1636–1637",
+      "characterCount": 25120,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jiangyou"
+    },
+    {
+      "order": 20,
+      "chapterId": "chu",
+      "chapter": "楚游日记",
+      "group": "楚游日记",
+      "sourceYearLabel": "1637",
+      "characterCount": 41042,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/chu"
+    },
+    {
+      "order": 21,
+      "chapterId": "yuexi-1",
+      "chapter": "粤西游日记一",
+      "group": "粤西游日记",
+      "sourceYearLabel": "1637",
+      "characterCount": 36414,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-1"
+    },
+    {
+      "order": 22,
+      "chapterId": "yuexi-2",
+      "chapter": "粤西游日记二",
+      "group": "粤西游日记",
+      "sourceYearLabel": "1637",
+      "characterCount": 36487,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-2"
+    },
+    {
+      "order": 23,
+      "chapterId": "yuexi-3",
+      "chapter": "粤西游日记三",
+      "group": "粤西游日记",
+      "sourceYearLabel": "1637",
+      "characterCount": 32918,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-3"
+    },
+    {
+      "order": 24,
+      "chapterId": "yuexi-4",
+      "chapter": "粤西游日记四",
+      "group": "粤西游日记",
+      "sourceYearLabel": "1637–1638",
+      "characterCount": 39020,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yuexi-4"
+    },
+    {
+      "order": 25,
+      "chapterId": "qian-1",
+      "chapter": "黔游日记一",
+      "group": "黔游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 15362,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-1"
+    },
+    {
+      "order": 26,
+      "chapterId": "qian-2",
+      "chapter": "黔游日记二",
+      "group": "黔游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 10118,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/qian-2"
+    },
+    {
+      "order": 27,
+      "chapterId": "dian-1",
+      "chapter": "滇游日记一",
+      "group": "滇游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 1911,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-1"
+    },
+    {
+      "order": 28,
+      "chapterId": "taihua-ji",
+      "chapter": "游太华山记",
+      "group": "杂著考略",
+      "sourceYearLabel": "1623",
+      "characterCount": 1459,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/taihua-ji"
+    },
+    {
+      "order": 29,
+      "chapterId": "dianzhong-huamu",
+      "chapter": "滇中花木记",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 152,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dianzhong-huamu"
+    },
+    {
+      "order": 30,
+      "chapterId": "yandong",
+      "chapter": "游颜洞记",
+      "group": "杂著考略",
+      "sourceYearLabel": "1638",
+      "characterCount": 945,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yandong"
+    },
+    {
+      "order": 31,
+      "chapterId": "suibi",
+      "chapter": "随笔两则",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 1292,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/suibi"
+    },
+    {
+      "order": 32,
+      "chapterId": "dian-2",
+      "chapter": "滇游日记二",
+      "group": "滇游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 12068,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-2"
+    },
+    {
+      "order": 33,
+      "chapterId": "dian-3",
+      "chapter": "滇游日记三",
+      "group": "滇游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 18604,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-3"
+    },
+    {
+      "order": 34,
+      "chapterId": "panjiang",
+      "chapter": "盘江考",
+      "group": "杂著考略",
+      "sourceYearLabel": "1638",
+      "characterCount": 2153,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/panjiang"
+    },
+    {
+      "order": 35,
+      "chapterId": "dian-4",
+      "chapter": "滇游日记四",
+      "group": "滇游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 21075,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-4"
+    },
+    {
+      "order": 36,
+      "chapterId": "dian-5",
+      "chapter": "滇游日记五",
+      "group": "滇游日记",
+      "sourceYearLabel": "1638",
+      "characterCount": 14367,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-5"
+    },
+    {
+      "order": 37,
+      "chapterId": "dian-6",
+      "chapter": "滇游日记六",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 16770,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-6"
+    },
+    {
+      "order": 38,
+      "chapterId": "dian-7",
+      "chapter": "滇游日记七",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 16190,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-7"
+    },
+    {
+      "order": 39,
+      "chapterId": "dian-8",
+      "chapter": "滇游日记八",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 20623,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-8"
+    },
+    {
+      "order": 40,
+      "chapterId": "dian-9",
+      "chapter": "滇游日记九",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 18905,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-9"
+    },
+    {
+      "order": 41,
+      "chapterId": "dian-10",
+      "chapter": "滇游日记十",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 15153,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-10"
+    },
+    {
+      "order": 42,
+      "chapterId": "dian-11",
+      "chapter": "滇游日记十一",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 12865,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-11"
+    },
+    {
+      "order": 43,
+      "chapterId": "yongchang",
+      "chapter": "永昌志略",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 475,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/yongchang"
+    },
+    {
+      "order": 44,
+      "chapterId": "jinteng",
+      "chapter": "近腾诸彝说略",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 416,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jinteng"
+    },
+    {
+      "order": 45,
+      "chapterId": "dian-12",
+      "chapter": "滇游日记十二",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 19022,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-12"
+    },
+    {
+      "order": 46,
+      "chapterId": "dian-13",
+      "chapter": "滇游日记十三",
+      "group": "滇游日记",
+      "sourceYearLabel": "1639",
+      "characterCount": 5074,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/dian-13"
+    },
+    {
+      "order": 47,
+      "chapterId": "jishan-zhimu",
+      "chapter": "鸡山志目",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 277,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jishan-zhimu"
+    },
+    {
+      "order": 48,
+      "chapterId": "jishan-1",
+      "chapter": "鸡山志略一",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 941,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jishan-1"
+    },
+    {
+      "order": 49,
+      "chapterId": "jishan-2",
+      "chapter": "鸡山志略二",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 952,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/jishan-2"
+    },
+    {
+      "order": 50,
+      "chapterId": "lijiang",
+      "chapter": "丽江纪略",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 141,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/lijiang"
+    },
+    {
+      "order": 51,
+      "chapterId": "fawang",
+      "chapter": "法王缘起",
+      "group": "杂著考略",
+      "sourceYearLabel": "1639",
+      "characterCount": 249,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/fawang"
+    },
+    {
+      "order": 52,
+      "chapterId": "sujiang",
+      "chapter": "溯江纪源",
+      "group": "杂著考略",
+      "sourceYearLabel": "1638",
+      "characterCount": 1322,
+      "sourceUrl": "https://www.xuxiake.wiki/chapters/sujiang"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "sourceUrl": "https://www.xuxiake.wiki/figures",
+    "retrievedOn": "2026-12-04",
+    "recordCount": 7
+  },
+  "records": [
+    {
+      "personId": "jingwen",
+      "person": "静闻",
+      "indexedSentenceCount": 220,
+      "chapterCount": 11,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/jingwen"
+    },
+    {
+      "personId": "gupu",
+      "person": "顾仆",
+      "indexedSentenceCount": 228,
+      "chapterCount": 21,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/gupu"
+    },
+    {
+      "personId": "mugong",
+      "person": "木公",
+      "indexedSentenceCount": 26,
+      "chapterCount": 5,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/mugong"
+    },
+    {
+      "personId": "hongbian",
+      "person": "弘辨",
+      "indexedSentenceCount": 22,
+      "chapterCount": 5,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/hongbian"
+    },
+    {
+      "personId": "anren",
+      "person": "安仁",
+      "indexedSentenceCount": 18,
+      "chapterCount": 8,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/anren"
+    },
+    {
+      "personId": "tiji",
+      "person": "体极",
+      "indexedSentenceCount": 15,
+      "chapterCount": 4,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/tiji"
+    },
+    {
+      "personId": "tangdalai",
+      "person": "唐大来",
+      "indexedSentenceCount": 11,
+      "chapterCount": 2,
+      "sourceUrl": "https://www.xuxiake.wiki/figures/tangdalai"
+    }
+  ]
+}
