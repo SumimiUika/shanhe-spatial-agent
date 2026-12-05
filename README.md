@@ -10,6 +10,15 @@
 
 [汇报讲稿 Word](shanhe/presentation/山河有迹-演示讲稿.docx) · [汇报讲稿 PDF](shanhe/presentation/山河有迹-演示讲稿.pdf) · [PPT 制作指南](shanhe/presentation/山河有迹-PPT制作指南.md)
 
+## 用 AI 做 PPT 或写报告
+
+把本页链接和你的页数、时长或课程要求一起发给 AI。用仓库里的讲稿、逐页指南、截图和项目说明即可整理汇报材料，无需启动工作台或接入项目模型。
+
+- **做 PPT。** 让 AI 先读逐页制作指南和讲稿，按要求安排每页标题、要点、截图或图表，以及对应讲述内容。指南给出 16 页的顺序、时间和素材链接。[PPT 制作指南](shanhe/presentation/山河有迹-PPT制作指南.md) · [讲稿 Markdown](shanhe/presentation/山河有迹-演示讲稿.md) · [截图](shanhe/presentation/screenshots/)
+- **写报告。** 让 AI 按课程要求整理数据来源、系统架构、智能体分工和实测结果。数据与结论沿用项目说明里的来源和评测记录，现场回放展示的步骤可按案例回查。[项目说明 Markdown](shanhe/presentation/山河有迹-项目说明.md) · [案例与证据参考](DEPLOYMENT.md#工作流与案例)
+
+如果 AI 读不到私库，下载发布页里的 PPT 指南、讲稿和项目说明上传给它。想让 AI 使用仓库里的截图和相对链接，下载源码 ZIP 后交给它整个解压目录。[发布页](../../releases/tag/v0.1.0) · [最新源码 ZIP](../../archive/refs/heads/main.zip)
+
 ## 快速启动
 
 ### 给你电脑上的 AI
