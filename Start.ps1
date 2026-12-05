@@ -13,6 +13,7 @@ param(
     [ValidateSet('qwen35', 'qwen3vl')][string]$Variant = 'qwen35',
     [string]$RetrievalPython,
     [string]$RetrievalModels,
+    [switch]$Demo,
     [switch]$Check
 )
 
@@ -21,6 +22,12 @@ $Project = $PSScriptRoot
 $Settings = @{
     PYTHONUTF8 = '1'
     SHANHE_PORT = [string]$Port
+}
+if ($Demo) {
+    if ($Model -or $SmallModel -or $OllamaUrl -or $Adapter -or $TrainingPython -or $Base -or $RetrievalPython -or $RetrievalModels) {
+        throw 'Run -Demo by itself for model-free playback, or omit it to configure models.'
+    }
+    $Settings.SHANHE_DEMO_ONLY = '1'
 }
 
 function Resolve-Python([string]$Value) {

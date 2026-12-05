@@ -12,33 +12,29 @@
 
 ## 快速启动
 
-用有仓库访问权限的 GitHub 账号克隆仓库，进入包含 `Start.ps1` 的目录。历史语料和原课堂网页随源码提供。应用初次安装需要 Python 3.11 或更新版本和 pip，地图、游记查询及回放可在本机运行。
+### 给你电脑上的 AI
 
-```text
-gh auth login
-gh repo clone SumimiUika/shanhe-spatial-agent
-cd shanhe-spatial-agent
-```
+把本页链接发给能操作你电脑终端的 AI，再附上一句：**请按这个仓库的 README，在我的电脑上启动无模型演示，保持服务运行，并在本机浏览器打开工作台。** AI 可以沿用你已登录且有私库权限的 GitHub 账号，也可以在你解压的[演示源码 ZIP](../../archive/refs/heads/main.zip)目录里直接运行。网页聊天 AI 若无法访问私库或操作你的终端，用下面的命令在自己电脑上启动即可。
 
-也可从仓库页面下载源码 ZIP，解压后进入项目目录。
+### 无模型演示
 
-**Windows**
+用源码 ZIP 或 `gh repo clone SumimiUika/shanhe-spatial-agent` 获取项目，进入包含 `Start.ps1` 的目录。初次启动需要 Python 3.11 或更新版本，应用依赖由 Windows 启动器自动安装。用 **Windows** 自带的 PowerShell 执行：
 
 ```powershell
-pwsh -File .\Start.ps1
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Start.ps1 -Demo
 ```
-
-Windows PowerShell 也可执行 `powershell -File .\Start.ps1`。启动器会使用已有应用解释器或创建项目内的隔离环境。可用 `-Check` 检查当前配置，用 `-Port 8765` 指定端口。
 
 **macOS / Linux**
 
 ```bash
 python3 -m venv .venv
 ./.venv/bin/python -m pip install -r shanhe/app/requirements.txt
-./.venv/bin/python -m shanhe.app.server
+SHANHE_DEMO_ONLY=1 ./.venv/bin/python -m shanhe.app.server
 ```
 
-打开 [http://127.0.0.1:8765/](http://127.0.0.1:8765/)。先播放「全卷总览」，搜索「天都峰」，再打开「实测回放」。仓库随附桂林与大理案例使用的栅格和影像工件。
+服务启动后，在**启动它的那台电脑**打开 [http://127.0.0.1:8765/](http://127.0.0.1:8765/)。端口占用时，Windows 可加 `-Port 8766`，macOS 或 Linux 可在启动命令前加 `SHANHE_PORT=8766`，再打开实际端口。
+
+演示模式未接入模型，无需安装 Ollama、下载权重或使用显卡。可以播放「全卷总览」和逐日路线，搜索「天都峰」、点地名和原句，或打开黄山、桂林、大理的「实测回放」。回放使用之前实际运行保存的记录，可以暂停看分派、检索、工具调用、影像与核验结果，方便截图。对于新的问题，接入自己的模型后再启动即时分析。[模型接入方式](DEPLOYMENT.md#本地模型与检索) · [可直接下载的演示和截图](#山河有迹)
 
 ## 三个实测案例
 
@@ -62,7 +58,7 @@ python3 -m venv .venv
 
 | 目标 | 需要的环境 | 入口 |
 | --- | --- | --- |
-| 播放、查原句、看实测协作 | 普通电脑与应用 Python | `Start.ps1` 或 `python -m shanhe.app.server` |
+| 播放、查原句、看实测协作 | 普通电脑与应用 Python | `Start.ps1 -Demo` 或 `SHANHE_DEMO_ONLY=1 python -m shanhe.app.server` |
 | 发起本地模型分析 | 当前系统支持的 Ollama 与可加载的视觉模型 | [Ollama 启动、模型标签和端口](DEPLOYMENT.md#本地模型与检索) |
 | 启用训练过的 4B、继续训练或跑留出评测 | 支持 BF16 的 NVIDIA CUDA 设备、匹配驱动及独立训练环境 | [CUDA 环境、基座和检查点](DEPLOYMENT.md#训练与留出评测) |
 

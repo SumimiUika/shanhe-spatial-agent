@@ -4,7 +4,7 @@
 
 ## 运行与核对
 
-1. 新克隆后按 [README](README.md#快速启动) 启动工作台。浏览器访问 `/api/health` 应看到 `data: true`。从「游记对读」检索「天都峰」，点原文出处并定位地图。
+1. 新克隆后按 [无模型演示](README.md#无模型演示) 在自己电脑启动。浏览器访问 `/api/health` 应看到 `data: true` 和 `demo_only: true`。从「游记对读」检索「天都峰」，点原文出处并定位地图。
 2. 从「实测回放」打开「黄山重游」，依次看分派、RAG、工具和核验。桂林和大理的影像和高程随仓库提供，`/api/artifacts/guilin-hillshade` 应返回影像。在大理回放中可点九种智能体，检查调用与交接的记录。
 3. 启用 Ollama 后，健康接口的 `model_available` 应为 `true`。发起实测问题可使用 `python -m shanhe.live_demo --case huangshan`。页面展示实时交接，命令打印运行 ID，访问 `/api/runs/<运行ID>/replay` 可取得可重放记录。
 

@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parents[2]
 WEB = ROOT / "shanhe" / "web"
 DATA = Path(os.getenv("SHANHE_DATA_ROOT", ROOT / "xuxiake-data")).resolve()
 RUNTIME = Path(os.getenv("SHANHE_RUNTIME", ROOT / "shanhe" / "runtime")).resolve()
+DEMO_ONLY = os.getenv("SHANHE_DEMO_ONLY") == "1"
 os.environ.setdefault("SHANHE_DATA_ROOT", str(DATA))
 os.environ.setdefault("SHANHE_ASSET_DIR", str(RUNTIME / "geo"))
 POOL = ThreadPoolExecutor(max_workers=1, thread_name_prefix="geo-agent")
@@ -47,7 +48,7 @@ def get_retriever(semantic=False):
     from shanhe.retrieval import Retriever
 
     neural = None
-    if semantic and (python := os.environ.get("SHANHE_RETRIEVAL_PYTHON")):
+    if semantic and not DEMO_ONLY and (python := os.environ.get("SHANHE_RETRIEVAL_PYTHON")):
         from .neural_bridge import NeuralProcess
 
         models = os.environ.get("SHANHE_RETRIEVAL_MODELS", str(RUNTIME / "retrieval-models"))
@@ -271,6 +272,9 @@ def search(q: str = Query(min_length=1, max_length=200)):
 
 @app.get("/api/health")
 def health():
+    if DEMO_ONLY:
+        return {"data": DATA.is_dir(), "demo_only": True, "ollama": False,
+                "model_available": False, "adapter_ready": False}
     from urllib.request import ProxyHandler, build_opener
     endpoint = os.getenv("SHANHE_OLLAMA_URL", "http://127.0.0.1:11435")
     adapter = os.environ.get("SHANHE_SMALL_ADAPTER")
@@ -301,6 +305,8 @@ def artifact(asset_id: str):
 
 @app.post("/api/runs", status_code=202)
 def run(request: RunRequest):
+    if DEMO_ONLY:
+        raise HTTPException(503, "演示模式未接入模型。可打开实测回放查看已保存的运行过程。")
     bbox = request.bbox
     if bbox is not None and (len(bbox) != 4 or not (-180 <= bbox[0] < bbox[2] <= 180 and -90 <= bbox[1] < bbox[3] <= 90)):
         raise HTTPException(422, "范围需要四个有效的 WGS84 经纬度值。")

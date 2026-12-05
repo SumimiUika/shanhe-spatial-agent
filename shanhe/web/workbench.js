@@ -21,6 +21,7 @@ let replayToken = 0;
 let replayPaused = false;
 let resumeReplay;
 let analysisRunning = false;
+let demoOnly = false;
 let currentTrace, caseEvidence = {};
 const stageHistory = new Map();
 const roleHistory = new Map();
@@ -809,7 +810,7 @@ function resetFlow() {
 
 function setBusy(busy, mode) {
   analysisRunning = busy;
-  $("start").disabled = busy;
+  $("start").disabled = busy || demoOnly;
   for (const button of replayButtons) button.disabled = busy;
   $("cancel").hidden = !busy;
   $("cancel").textContent = mode === "replay" ? "结束回放" : "取消";
@@ -1036,7 +1037,13 @@ function initialize() {
     }
   }).catch(error => {$("reading").textContent = error.message;});
   api("/api/health").then(status => {
-    $("health").textContent = status.model_available ? "本地模型就绪 · " + status.model + (status.adapter_ready ? " · 4B adapter 可加载" : "") : "史料与地图可用 · 启动本地模型后运行分析";
+    demoOnly = Boolean(status.demo_only);
+    $("start").disabled = analysisRunning || demoOnly;
+    if (demoOnly) {
+      $("health").textContent = "演示模式 · 未接入模型 · 可播放路线、查原文和查看实测回放";
+    } else {
+      $("health").textContent = status.model_available ? "本地模型就绪 · " + status.model + (status.adapter_ready ? " · 4B adapter 可加载" : "") : "史料与地图可用 · 启动本地模型后运行分析";
+    }
   }).catch(() => {$("health").textContent = "本地服务连接失败";});
   new ResizeObserver(draw).observe(svg);
 }
