@@ -163,15 +163,20 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Start.ps1 -Model 'qwen3.5:
 
 ## 新增案例、工具或智能体
 
+在自己的可写副本里修改。Git 用户可开一个分支，使用 ZIP 的组员直接编辑解压后的文件。先在该目录启动一次无模型演示，找到准备修改的页面或案例，再根据下面的入口改动。
+
 | 改动 | 入口 | 验证 |
 | --- | --- | --- |
-| 界面、地图、播放 | `shanhe/web/index.html`、`style.css`、`workbench.js` | 回归总览与逐日播放、查询定位、窄屏布局 |
-| 实测案例 | `shanhe/live_demo.py`、`shanhe/build_presentation_replay.py`、`shanhe/web/demo-replays.json` | 保存一次真实运行，确认回放可打开原句、工件和核验记录 |
+| 界面、地图、播放 | `shanhe/web/index.html`、`shanhe/web/style.css`、`shanhe/web/workbench.js` | 播放总览及逐日路线，检查地点定位和窄屏布局 |
+| 游记、地点与引用 | `xuxiake-data/README.md`、`xuxiake-data/` | 按数据说明更新资料，使用同一组篇章、原句和地点 ID 串起地图、查询和证据 |
+| 实测案例 | `shanhe/live_demo.py`、`shanhe/build_presentation_replay.py`、`shanhe/web/demo-replays.json` | 跑一次实际任务，保留结果和运行记录，再做成可暂停的回放 |
 | GIS 工具或数据 | `shanhe/geo/tools.py`、`shanhe/geo/prepare.py`、`shanhe/app/tools.py` | 检查资产 ID、来源、边界、坐标系、单位、NoData 及重复执行结果 |
 | Agent 或能力路由 | `shanhe/app/flow.py`、`shanhe/skills.py`、`shanhe/skills/` | 检查输入输出、共享状态、证据交接和核验返工 |
 | 检索 | `shanhe/retrieval.py`、`shanhe/neural_retrieval.py`、`shanhe/retrieval_eval.py` | 用原句与地名检验命中，检查图像返回和来源回链 |
 | 训练样本和评分 | `shanhe/trajectories.py`、`shanhe/train/replay_worker.py`、`shanhe/train/benchmark.py` | 固定留出集，执行模型给出的工具决策，记录通过率、耗时和显存 |
 
-新增地方案例时先写清研究问题，补齐篇章和原句 ID、年日、地点候选及 WGS84 范围。按资产目录登记原始数据、产品时间和来源，再跑研究问题，按运行 ID 导出协作记录。让接手人从报告结论点回原句或工件，并能用相同边界复算。
+**新增一个地方案例。** 写清研究问题，补齐篇章和原句 ID、年日、地点候选及 WGS84 范围。按资产目录登记数据、时间和来源。接入模型后，在工作台提问并保存这次运行 ID，从 `/api/runs/<运行ID>/replay` 取回完整记录。参考 `demo-replays.json` 现有案例的 `region`、`steps` 和 `report` 结构整理回放，给新案例取独立 ID，并在 `shanhe/web/index.html` 加一个 `data-replay` 取同一 ID 的按钮。重新打开无模型演示，确认按钮可以播放，结论能点回原句或影像工件。
+
+**改完后重新启动自己改过的版本。** 停止旧服务，从修改后的仓库根目录按 [无模型演示](README.md#无模型演示) 重启，再打开终端显示的本机地址。先播全卷、查「天都峰」、打开一例回放，再操作刚改动的功能。修改了智能体、模型或神经检索时，再按[本地模型与检索](#本地模型与检索)启动，提交一个新问题，检查证据、工具和报告能否衔接。交给组员时附上改动位置、运行命令和新增资料的来源；新案例连同回放 JSON、相关图层和工件一起交接。
 
 数据目录的 [来源与维护说明](xuxiake-data/README.md) 记录原课堂项目与外部语料出处。需要引用数据、界面或实验结果时可沿记录核对具体版本和原始来源。
